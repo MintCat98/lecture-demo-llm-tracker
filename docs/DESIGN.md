@@ -266,6 +266,7 @@ Korean copy follows Toss's voice & tone guidelines.
 - Column title = keyword (`header-lg`) + post count (`label-md`, `on-surface-muted`).
 - When keywords are selected, only their columns remain. With no selection, all columns show.
 - Card order within a column follows the deal sort: ending soonest (end date ↑) / most recently started (start date ↓).
+- Above the board, next to the deal sort, one `body-sm` muted line shows how many posts each stage leaves: "수집 52건 → 키워드 34건 → AI 20건". The AI part appears only while the LLM filter is on.
 
 ### Deal Card
 - Structure (top to bottom): source label (`뽐뿌` / `뉴스`, `label-md`) → title (`header-md`, max 2 lines) → dates (start/end, if available) → link to original.
@@ -295,10 +296,10 @@ Korean copy follows Toss's voice & tone guidelines.
   - Evidence: 2–3 titles of posts that would be removed, in `body-sm`, `on-surface-muted`, so the user can judge for themselves.
   - Buttons: [닫기] on the left, [적용하기] (Apply) on the right. Both `button-secondary`; the only mint button on the screen stays the LLM filter.
 - Background `surface`, no border. No exclamation icons or yellow — it must not look like a warning.
-- Pressing [적용하기] reruns the filter and looks for the next suggestion based on the new results. Show "다시 살펴보고 있어요" only while this is in progress.
+- Pressing [적용하기] applies the word and shows the next suggestion, if any. An exclusion word hides matching posts right away; both kinds of word also change the search query used by the next collection.
 - Applied exclusion words appear in small text inside the tag chip: `청소기 −해외` (`label-md`, `on-surface-subtle`). Clicking it removes just the exclusion word.
-- Search-query suggestions change what gets collected (`keywords.json` in the repo): cause "'모니터' 뉴스 8개 중 6개가 관심사와 달랐어요", suggestion "검색어를 '모니터 특가'로 바꿔서 모을까요?". [적용하기] commits the new query; the next scheduled collection picks it up. When the page is not connected to GitHub, show [GitHub 연결하기] in place of [적용하기]. Never make the page look like it can do something it can't.
-- An applied query appears in the tag chip the same way as an exclusion word: `모니터 +특가`. Clicking it resets the query to the keyword.
+- Include-word suggestions change only what gets collected (`keywords.json` in the repo): cause "'모니터' 뉴스 8개 중 6개가 관심사와 달랐어요", suggestion "검색어를 '모니터 특가'로 바꿔서 모을까요?". When the page is not connected to GitHub, show [GitHub 연결하기] in place of [적용하기]. Never make the page look like it can do something it can't.
+- An applied include word appears in the tag chip the same way as an exclusion word: `모니터 +특가 −해외`. Clicking `+특가` resets the query to the keyword; clicking `−해외` removes that one exclusion word. Together they are the keyword's stage-1 filter, and the search query is generated from it (`모니터 특가 -해외`).
 
 ### GitHub Connection
 - One `label-sm` line under "마지막 수집", with an ink + underline text button. Not connected: "GitHub에 연결하면 이 키워드로 뉴스도 모아요 · GitHub 연결하기". Connected: "GitHub 연결됨 · owner/repo · 연결 끊기".
@@ -325,7 +326,7 @@ Persist the following in browser storage (localStorage) so they survive closing 
 | Deal sort mode | End date ↑, start date ↓ |
 | Tag box expanded | More/Less state |
 | LLM filter results | Per post + keyword: the verdict and the hash of `prompt.md` it was judged with (so the same post isn't judged twice, and everything is judged again after the prompt changes) |
-| Approved exclusion words | Per-keyword exclusion list |
+| Approved exclusion words | Per-keyword exclusion list (also part of the search query in `keywords.json` when connected) |
 | Dismissed suggestions | So the same suggestion doesn't reappear |
 
 ## Do's and Don'ts
