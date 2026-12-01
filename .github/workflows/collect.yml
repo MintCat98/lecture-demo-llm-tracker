@@ -3,9 +3,8 @@ name: collect
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"   # 15분마다 (GitHub이 붐비는 정각은 피해서)
-  push:
-    paths: ["keywords.json"]        # 페이지에서 키워드를 바꾸면(keywords.json commit) 바로 실행
-  workflow_dispatch:                # Actions 탭에서 버튼으로 실행
+                                    # 페이지에서 바꾼 키워드(keywords.json)는 다음 정기 실행 때 한 번에 반영
+  workflow_dispatch:                # Actions 탭에서 버튼으로 실행 (기다리지 않고 바로 모으고 싶을 때)
 
 permissions:
   contents: write                   # data/data.json을 commit할 권한

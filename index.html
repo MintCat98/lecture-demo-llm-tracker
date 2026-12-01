@@ -263,7 +263,8 @@ function set(patch) { Object.assign(state, patch); noteKeywordChange(); persist(
 
 /* ────────────────────────── GitHub 동기화 ──────────────────────────
  * 화면의 키워드(와 검색어)가 저장소의 keywords.json과 달라지면 잠시 뒤 commit해요.
- * 그 commit이 수집 workflow를 돌리고, data.json에 새 검색어가 반영되면 화면을 새로 그려요.
+ * 수집은 바로 돌지 않아요. 다음 정기 수집(15분마다)이 그동안 바뀐 키워드를 한 번에 반영하고,
+ * data.json에 새 검색어가 반영되면 화면을 새로 그려요.
  * 연결하지 않았으면 아무것도 보내지 않고, 키워드는 이 브라우저의 화면 필터로만 써요. */
 let REMOTE = null;          // 저장소의 keywords.json 목록 [{ keyword, query }] (연결했을 때만)
 let syncTimer = null, scheduledSig = null, failedSig = null, syncing = false;
@@ -328,21 +329,28 @@ async function pushKeywords() {
   }
 }
 
-// 수집이 끝나 data.json에 지금 검색어가 반영될 때까지 20초마다 확인해요 (최대 5분)
+// 다음 정기 수집이 끝나 data.json에 지금 검색어가 반영될 때까지 1분마다 확인해요 (최대 40분: 15분 주기 + GitHub이 밀리는 시간)
 const collected = () => !!DATA_QUERIES
   && JSON.stringify([...new Set(kwList().map((x) => x.query))].sort()) === JSON.stringify(DATA_QUERIES.slice().sort());
 function waitForCollect() {
   clearTimeout(pollTimer);
   const gen = ++pollGen;
-  const until = Date.now() + 5 * 60000;
+  const until = Date.now() + 40 * 60000;
   const tick = async () => {
     await loadData();
     if (gen !== pollGen || state.sync !== 'collecting') return;
     if (collected()) { set({ sync: 'idle' }); return; }
     if (Date.now() > until) { set({ sync: 'late' }); return; }
-    pollTimer = setTimeout(tick, 20000);
+    pollTimer = setTimeout(tick, 60000);
   };
   tick();
+}
+
+// 페이지를 다시 열었을 때: 저장은 됐는데 아직 수집에 반영되지 않은 키워드가 있으면 이어서 기다려요
+function resumeWait() {
+  if (!GH.isConnected() || !REMOTE || state.dirty || state.sync !== 'idle' || !DATA_QUERIES || collected()) return;
+  set({ sync: 'collecting' });
+  waitForCollect();
 }
 
 function stopSync() {
@@ -593,8 +601,8 @@ function renderGhLine() {
   let html;
   if (!GH.isConnected()) html = `GitHub에 연결하면 이 키워드로 뉴스도 모아요 ${btn('gh-open', 'GitHub 연결하기')}`;
   else if (state.sync === 'saving') html = '키워드를 저장하고 있어요';
-  else if (state.sync === 'collecting') html = '새 키워드로 소식을 모으고 있어요. 1–2분쯤 걸려요';
-  else if (state.sync === 'late') html = `새 소식이 아직 오지 않았어요. 저장소의 Actions 탭에서 collect가 돌았는지 확인해요 ${btn('gh-check', '다시 확인하기')}`;
+  else if (state.sync === 'collecting') html = '바뀐 키워드는 다음 수집 때 한 번에 반영해요. 15분쯤 걸릴 수 있어요';
+  else if (state.sync === 'late') html = `바뀐 키워드가 아직 반영되지 않았어요. 저장소의 Actions 탭에서 collect가 돌았는지 확인해요 ${btn('gh-check', '다시 확인하기')}`;
   else if (state.sync === 'error') html = `GitHub에 저장하지 못했어요 · ${esc(state.syncError)} ${btn('gh-retry', '다시 시도하기')} ${btn('gh-off', '연결 끊기')}`;
   else html = `GitHub 연결됨 · ${esc(GH.repoName())} ${btn('gh-off', '연결 끊기')}`;
   if (html === ghLineHtml) return;   // 같은 내용이면 다시 그리지 않아요 (버튼 포커스 유지)
@@ -614,7 +622,7 @@ function renderDialog() {
       <form class="dialog" id="gh-form" role="dialog" aria-modal="true" aria-labelledby="dlg-t" aria-describedby="dlg-d">
         <div style="display:flex;flex-direction:column;gap:4px">
           <h2 id="dlg-t">GitHub 저장소에 연결할까요?</h2>
-          <p id="dlg-d">키워드를 바꾸면 저장소의 keywords.json에 저장하고, 그 키워드로 뉴스를 다시 모아요. 토큰은 이 브라우저에만 저장해요</p>
+          <p id="dlg-d">키워드를 바꾸면 저장소의 keywords.json에 저장하고, 다음 수집 때부터 그 키워드로 뉴스를 모아요. 토큰은 이 브라우저에만 저장해요</p>
         </div>
         <div class="fields">
           <label class="field">저장소
@@ -736,7 +744,7 @@ async function judge(pending, ready) {
 /* ────────────────────────── 검색어 추천 (키워드 개선 에이전트) ──────────────────────────
  * 관찰: 키워드마다 LLM이 남긴 뉴스와 걸러낸 뉴스 제목을 보여주고
  * 제안: 검색어에 덧붙일 단어 하나를 추천받아요 (ai/suggest-prompt.md, ai/suggest-schema.json)
- * 실행: 사용자가 [적용하기]를 누르면 검색어를 바꿔 저장소에 저장 → 다시 수집 (승인 없이는 아무것도 안 바꿔요)
+ * 실행: 사용자가 [적용하기]를 누르면 검색어를 바꿔 저장소에 저장 → 다음 정기 수집 때 반영 (승인 없이는 아무것도 안 바꿔요)
  * 작은 모델이라 틀릴 수 있어서, 추천받은 단어는 코드로 한 번 더 확인하고 아니면 버려요. */
 const DEAL_WORDS = { discount: '할인', discounts: '할인', sale: '세일', sales: '세일', 'special price': '특가', deal: '특가', deals: '특가', coupon: '쿠폰', 'lowest price': '최저가', event: '행사' };
 const suggestTargets = () => state.keywords.filter((kw) => !(sugKey(kw) in state.sugCache) && removedNews(kw).length >= 2);
@@ -826,7 +834,7 @@ document.addEventListener('click', (e) => {
     const s = currentSuggestion();
     if (!s || s.id !== el.dataset.id) return;
     if (s.query) {
-      set({ queries: { ...state.queries, [s.kw]: s.query } });   // set → keywords.json 저장 → 새 검색어로 다시 수집
+      set({ queries: { ...state.queries, [s.kw]: s.query } });   // set → keywords.json 저장 → 다음 정기 수집 때 새 검색어로 모아요
     } else {
       const ex = { ...state.excludes, [s.kw]: (state.excludes[s.kw] || []).concat(s.word) };
       set({ excludes: ex, reapplying: true });
@@ -904,8 +912,7 @@ window.addEventListener('resize', () => { updateArrows(); updateMore(); });
 document.fonts && document.fonts.ready.then(() => { updateArrows(); updateMore(); });
 
 render();
-loadKeywords();
-loadData();
+Promise.all([loadKeywords(), loadData()]).then(resumeWait);
 AI.showDiagnosis(aiDiag);
 </script>
 </body>

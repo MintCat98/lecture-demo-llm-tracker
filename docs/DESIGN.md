@@ -297,12 +297,12 @@ Korean copy follows Toss's voice & tone guidelines.
 - Background `surface`, no border. No exclamation icons or yellow — it must not look like a warning.
 - Pressing [적용하기] reruns the filter and looks for the next suggestion based on the new results. Show "다시 살펴보고 있어요" only while this is in progress.
 - Applied exclusion words appear in small text inside the tag chip: `청소기 −해외` (`label-md`, `on-surface-subtle`). Clicking it removes just the exclusion word.
-- Search-query suggestions change what gets collected (`keywords.json` in the repo): cause "'모니터' 뉴스 8개 중 6개가 관심사와 달랐어요", suggestion "검색어를 '모니터 특가'로 바꿔서 모을까요?". [적용하기] commits the new query and reruns collection. When the page is not connected to GitHub, show [GitHub 연결하기] in place of [적용하기]. Never make the page look like it can do something it can't.
+- Search-query suggestions change what gets collected (`keywords.json` in the repo): cause "'모니터' 뉴스 8개 중 6개가 관심사와 달랐어요", suggestion "검색어를 '모니터 특가'로 바꿔서 모을까요?". [적용하기] commits the new query; the next scheduled collection picks it up. When the page is not connected to GitHub, show [GitHub 연결하기] in place of [적용하기]. Never make the page look like it can do something it can't.
 - An applied query appears in the tag chip the same way as an exclusion word: `모니터 +특가`. Clicking it resets the query to the keyword.
 
 ### GitHub Connection
 - One `label-sm` line under "마지막 수집", with an ink + underline text button. Not connected: "GitHub에 연결하면 이 키워드로 뉴스도 모아요 · GitHub 연결하기". Connected: "GitHub 연결됨 · owner/repo · 연결 끊기".
-- The same line shows sync progress only while it is happening: "키워드를 저장하고 있어요" → "새 키워드로 소식을 모으고 있어요. 1–2분쯤 걸려요". No "saved" confirmation afterwards.
+- The same line shows sync progress only while it is happening: "키워드를 저장하고 있어요" → "바뀐 키워드는 다음 수집 때 한 번에 반영해요. 15분쯤 걸릴 수 있어요" (keyword changes never trigger collection on their own; they wait for the next 15-minute run). No "saved" confirmation afterwards.
 - Failures say what to check and offer [다시 시도하기]; the page never retries on its own.
 - Connect dialog: 저장소 (`owner/repo`, prefilled on GitHub Pages) and 토큰 (password field), [닫기] on the left, [연결하기] on the right — both `button-secondary`.
 

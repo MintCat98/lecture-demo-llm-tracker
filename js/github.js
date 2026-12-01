@@ -1,7 +1,7 @@
 /*
  * GitHub 저장소 연결 (GitHub REST API)
  * 페이지에서 키워드를 바꾸면 저장소의 keywords.json을 대신 고쳐(commit) 준다.
- * 그 commit이 수집 workflow(.github/workflows/collect.yml)를 바로 실행한다.
+ * 수집 workflow(.github/workflows/collect.yml)는 다음 정기 실행(15분마다) 때 바뀐 키워드로 모은다.
  *
  * 연결: <script src="js/github.js"></script> → 전역 GH 사용
  *
