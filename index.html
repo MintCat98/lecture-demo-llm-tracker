@@ -223,12 +223,21 @@ async function loadData() {
   render();
 }
 
-/* 키워드 개선 에이전트 제안.
- * 제외어 제안은 아직 더미예요. 검색어 제안은 LLM이 만들어요 (아래 suggestQueries → state.sugCache). */
-const SUGGESTIONS = [
-  { id:'s-vacuum-overseas', kw:'청소기', word:'해외', canApply:true,
-    cause:'‘청소기’에 해외 직구 기사가 섞여 있어요', title:'제외어 ‘해외’를 추가하면 3개가 빠져요' }
-];
+/* 키워드 개선 에이전트: LLM이 1단계(키워드) 필터에 넣을 포함어·제외어를 추천해요 (아래 suggestFilters → state.sugCache).
+ * 아래 둘은 ai/suggest-prompt.md, ai/suggest-schema.json을 못 읽었을 때 쓰는 기본값이에요 (같은 내용의 요약). */
+const SUGGEST_SCHEMA = {
+  type: 'object',
+  properties: { add_word: { type: 'string' }, exclude_word: { type: 'string' }, reason: { type: 'string' } },
+  required: ['add_word', 'exclude_word', 'reason']
+};
+const SUGGEST_PROMPT = [
+  'You improve a keyword filter for one shopper in Korea who only wants news about discounts, sales, and deals on the Keyword.',
+  'Kept headlines are real deals. Removed headlines are not deals.',
+  'add_word: ONE word describing a price cut (discount, sale, special price, coupon) to add to the search query. Not a word already in the query.',
+  'exclude_word: ONE word that appears in the removed headlines but not in the kept headlines (launch, overseas, earnings, review).',
+  'Never use the keyword, a brand, a store, or a product name. Write "none" when no word fits.',
+  'Give the reason in one short sentence.'
+].join('\n');
 
 /* Prompt API(ai.js)와 Translator API(translator-ko.js)가 둘 다 있어야 판단할 수 있어요. */
 const LLM_SUPPORTED = AI.isSupported() && KoTranslate.isSupported();
@@ -247,10 +256,10 @@ const state = {
   aiCache: saved.aiCache || {},                              // AI 판단 결과 { '글id|키워드': { ok: true(맞음) | false(안 맞음), hash: 판단할 때 쓴 prompt.md의 해시 } }
   excludes: saved.excludes || {},                              // 1단계 필터의 제외어 { 키워드: [제외어] }
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
-  sugCache: saved.sugCache || {},                              // { '키워드|검색어': { query: 추천 검색어 } | false(추천 없음) }
+  sugCache: saved.sugCache || {},                              // LLM 추천 { '키워드|검색어': { add: 포함어 | null, exclude: 제외어 | null } | false(추천 없음) }
   dirty: !!saved.dirty,                                        // 저장소에 아직 저장하지 못한 키워드 변경이 있는지
   // 저장하지 않는 상태
-  llm: 'idle', judged: 0, reapplying: false, dialog: null, flash: null, open: {}, drag: null,
+  llm: 'idle', judged: 0, dialog: null, flash: null, open: {}, drag: null,
   sync: 'idle',        // idle | saving | collecting | late | error  (GitHub 동기화)
   syncError: null,
   ghDialog: null       // GitHub 연결 창 { repo, token, busy, error }
@@ -459,39 +468,35 @@ function dealsFor(kw) {
   else items.sort(newer);
   return items;
 }
-function currentSuggestion() {
-  if (state.llm !== 'on' || state.reapplying) return null;
-  for (const s of SUGGESTIONS) {
-    if (state.dismissed.includes(s.id)) continue;
-    if (!state.keywords.includes(s.kw)) continue;
-    if (s.word && (state.excludes[s.kw] || []).includes(s.word)) continue;
-    const evidence = s.evidence
-      ? s.evidence.filter((t) => allDeals().some((d) => d.title === t))
-      : allDeals().filter((d) => d.kw === s.kw && d.title.includes(s.word)).map((d) => d.title);
-    if (!evidence.length) continue;   // 실제 데이터에 근거가 없으면 제안하지 않아요
-    return { ...s, evidence: evidence.slice(0, 3) };
-  }
-  return querySuggestion();
-}
-
-/* 검색어 제안: LLM이 추천해 둔 검색어(state.sugCache)를 지금 데이터로 다시 확인해서 보여줘요 */
+/* 필터 제안: LLM이 추천해 둔 포함어·제외어(state.sugCache)를 지금 데이터로 다시 확인해서 한 번에 하나씩 보여줘요 */
 const sugKey = (kw) => kw + '|' + queryOf(kw);
-const newsOf = (kw) => allDeals().filter((d) => d.kw === kw && d.src === '뉴스' && !isExcluded(d));
+const sugOf = (kw) => { const c = state.sugCache[sugKey(kw)]; return c === false || (c && 'add' in c) ? c : undefined; };   // 예전 형식은 없는 것으로 봐요
+const passedOf = (kw) => allDeals().filter((d) => d.kw === kw && !isExcluded(d));   // 그 키워드의 1단계 필터를 통과한 글
+const newsOf = (kw) => passedOf(kw).filter((d) => d.src === '뉴스');
 const removedNews = (kw) => newsOf(kw).filter((d) => verdict(d.id) === false);
-function querySuggestion() {
+function currentSuggestion() {
+  if (state.llm !== 'on') return null;
   for (const kw of state.keywords) {
-    const hit = state.sugCache[sugKey(kw)];
+    const hit = sugOf(kw);
     if (!hit) continue;
-    const id = `q:${kw}:${hit.query}`;
-    if (state.dismissed.includes(id)) continue;
     const news = newsOf(kw), removed = removedNews(kw);
     if (removed.length < 2) continue;
-    return {
-      id, kw, query: hit.query, canApply: GH.isConnected(), needsGithub: !GH.isConnected(),
-      cause: `‘${kw}’ 뉴스 ${news.length}개 중 ${removed.length}개가 관심사와 달랐어요`,
-      title: `검색어를 ‘${hit.query}’${ro(hit.query)} 바꿔서 모을까요?`,
-      evidence: removed.slice(0, 3).map((d) => d.title)
-    };
+    const cause = `‘${kw}’ 뉴스 ${news.length}개 중 ${removed.length}개가 관심사와 달랐어요`;
+    if (hit.exclude) {   // 제외어: 화면에서 바로 빠지고, 검색어에도 -단어로 붙어요
+      const id = `x:${kw}:${hit.exclude}`;
+      const gone = passedOf(kw).filter((d) => norm(d.title).includes(norm(hit.exclude)));
+      if (gone.length && !state.dismissed.includes(id)) {
+        return { id, kw, exclude: hit.exclude, canApply: true, cause,
+          title: `제외어 ‘${hit.exclude}’${obj(hit.exclude)} 추가하면 ${gone.length}개가 빠져요`, evidence: gone.slice(0, 3).map((d) => d.title) };
+      }
+    }
+    if (hit.add) {       // 포함어: 검색어만 바꾸는 것이라 저장소에 연결돼 있어야 해요
+      const query = `${baseQuery(kw)} ${hit.add}`, id = `q:${kw}:${query}`;
+      if (!state.dismissed.includes(id)) {
+        return { id, kw, query, canApply: GH.isConnected(), needsGithub: !GH.isConnected(), cause,
+          title: `검색어를 ‘${query}’${ro(query)} 바꿔서 모을까요?`, evidence: removed.slice(0, 3).map((d) => d.title) };
+      }
+    }
   }
   return null;
 }
@@ -533,8 +538,6 @@ function renderTagBox() {
   if (state.llm === 'judging') {
     const total = allDeals().length;
     right += `<div class="status" role="status"><span>새 소식 ${total}개를 살펴보고 있어요</span><div class="bar"><div style="width:${Math.round(state.judged / total * 100)}%"></div></div></div>`;
-  } else if (state.reapplying) {
-    right += `<div class="status" role="status"><span>다시 살펴보고 있어요</span></div>`;
   }
   if (!LLM_SUPPORTED) {
     right += `<p class="note">Chrome에서 열면 관심사에 맞는 글만 골라볼 수 있어요</p>`;
@@ -763,7 +766,7 @@ async function judge(ready) {
     }
     set({ llm: 'on', judged: allDeals().length });
     if (suggestTargets().length) {
-      try { await ready; await suggestQueries(); } catch (e) { console.warn('검색어 추천을 건너뛰어요:', e); }   // 에이전트 단계: 결과를 보고 검색어를 제안
+      try { await ready; await suggestFilters(); } catch (e) { console.warn('필터 추천을 건너뛰어요:', e); }   // 에이전트 단계: 결과를 보고 1단계 필터를 제안
     }
     await AI.showDiagnosis(aiDiag);
     aiDiag.textContent += ` · ${counts}`;
@@ -776,18 +779,20 @@ async function judge(ready) {
   }
 }
 
-/* ────────────────────────── 검색어 추천 (키워드 개선 에이전트) ──────────────────────────
- * 관찰: 키워드마다 LLM이 남긴 뉴스와 걸러낸 뉴스 제목을 보여주고
- * 제안: 검색어에 덧붙일 단어 하나를 추천받아요 (ai/suggest-prompt.md, ai/suggest-schema.json)
- * 실행: 사용자가 [적용하기]를 누르면 검색어를 바꿔 저장소에 저장 → 다음 정기 수집 때 반영 (승인 없이는 아무것도 안 바꿔요)
+/* ────────────────────────── 필터 추천 (키워드 개선 에이전트) ──────────────────────────
+ * 관찰: 키워드마다 LLM이 남긴 글과 걸러낸 글 제목을 보여주고
+ * 제안: 1단계(키워드) 필터에 넣을 포함어 하나, 제외어 하나를 추천받아요 (ai/suggest-prompt.md, ai/suggest-schema.json)
+ * 실행: 사용자가 [적용하기]를 누르면 필터를 고치고, 그 필터로 검색어를 만들어 저장소에 저장 → 다음 정기 수집 때 그 검색어로 모아요
+ *       (승인 없이는 아무것도 안 바꿔요). 모인 글은 마지막에 다시 LLM이 걸러요
  * 작은 모델이라 틀릴 수 있어서, 추천받은 단어는 코드로 한 번 더 확인하고 아니면 버려요. */
 const DEAL_WORDS = { discount: '할인', discounts: '할인', sale: '세일', sales: '세일', 'special price': '특가', deal: '특가', deals: '특가', coupon: '쿠폰', 'lowest price': '최저가', event: '행사' };
-const suggestTargets = () => state.keywords.filter((kw) => !(sugKey(kw) in state.sugCache) && removedNews(kw).length >= 2);
+const suggestTargets = () => state.keywords.filter((kw) => sugOf(kw) === undefined && removedNews(kw).length >= 2);
+const cleanEn = (en) => { const c = String(en || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim(); return c === 'none' ? '' : c; };
 
-// LLM이 준 영어 단어 → 검색어에 붙일 한국어 단어. 쓸 수 없으면 null
+// LLM이 준 영어 단어 → 검색어에 붙일 한국어 포함어. 쓸 수 없으면 null
 async function toDealWord(en, query, keptTitles) {
-  const clean = String(en || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
-  if (!clean || clean === 'none') return null;
+  const clean = cleanEn(en);
+  if (!clean) return null;
   let word = DEAL_WORDS[clean];
   if (!word) {
     // 목록에 없는 말은 한국어로 번역한 뒤, LLM이 남긴 글 제목에 실제로 나올 때만 받아들여요
@@ -798,13 +803,24 @@ async function toDealWord(en, query, keptTitles) {
   return norm(query).includes(norm(word)) ? null : word;   // 이미 검색어에 있는 말이면 버려요
 }
 
-async function suggestQueries() {
+// LLM이 준 영어 단어 → 한국어 제외어. 쓸 수 없으면 null
+async function toExcludeWord(en, kw, keptTitles, removedTitles) {
+  const clean = cleanEn(en);
+  if (!clean) return null;
+  const word = (await KoTranslate.toKorean(clean)).replace(/[^0-9A-Za-z가-힣 ]/g, '').trim();
+  if (!/^[0-9A-Za-z가-힣]{2,8}$/.test(word)) return null;        // 검색어에 -단어로 붙일 수 있게 한 단어만
+  if (norm(queryOf(kw)).includes(norm(word))) return null;         // 키워드·포함어에 들어 있거나 이미 제외어인 말
+  const count = (titles) => titles.filter((t) => t.includes(norm(word))).length;
+  return count(removedTitles) > count(keptTitles) ? word : null;   // 걸러진 글 제목에 실제로 나오고, 남은 글보다 걸러진 글에 더 많을 때만
+}
+
+async function suggestFilters() {
   const targets = suggestTargets();
   if (!targets.length) return;
-  showAiStatus('검색어를 살펴보고 있어요');
-  const session = await AI.createSession(await AI.loadPrompt('ai/suggest-prompt.md', { fallback: AI.DEFAULT_SUGGEST_PROMPT }));
-  const schema = await AI.loadSchema('ai/suggest-schema.json', AI.SUGGEST_SCHEMA);
-  const keptTitles = allDeals().filter((d) => verdict(d.id) === true).map((d) => norm(d.title));
+  showAiStatus('키워드 필터를 살펴보고 있어요');
+  const session = await AI.createSession(await AI.loadPrompt('ai/suggest-prompt.md', { fallback: SUGGEST_PROMPT }));
+  const schema = await AI.loadSchema('ai/suggest-schema.json', SUGGEST_SCHEMA);
+  const allKept = allDeals().filter((d) => !isExcluded(d) && verdict(d.id) === true).map((d) => norm(d.title));
   const bullets = (titles) => (titles.length ? titles.map((t) => '- ' + t).join('\n') : '- (none)');
   try {
     for (const kw of targets) {
@@ -820,10 +836,12 @@ async function suggestQueries() {
           `Kept headlines (real deals):\n${bullets(titles.slice(0, kept.length))}`,
           `Removed headlines (not deals):\n${bullets(titles.slice(kept.length))}`,
         ].join('\n'), schema);
-        const word = out.change ? await toDealWord(out.add_word, query, keptTitles) : null;
-        set({ sugCache: { ...state.sugCache, [key]: word ? { query: `${query} ${word}` } : false } });
+        const titlesOf = (ok) => passedOf(kw).filter((d) => verdict(d.id) === ok).map((d) => norm(d.title));
+        const add = await toDealWord(out.add_word, query, allKept);
+        const exclude = await toExcludeWord(out.exclude_word, kw, titlesOf(true), titlesOf(false));
+        set({ sugCache: { ...state.sugCache, [key]: add || exclude ? { add, exclude } : false } });
       } catch (e) {
-        console.warn('검색어 추천 실패 (다음에 다시 물어봐요):', kw, e);
+        console.warn('필터 추천 실패 (다음에 다시 물어봐요):', kw, e);
       }
     }
   } finally {
@@ -872,13 +890,12 @@ document.addEventListener('click', (e) => {
   else if (act === 'sug-apply') {
     const s = currentSuggestion();
     if (!s || s.id !== el.dataset.id) return;
-    if (s.query) {
-      set({ queries: { ...state.queries, [s.kw]: s.query } });   // set → keywords.json 저장 → 다음 정기 수집 때 새 검색어로 모아요
-    } else {
-      const ex = { ...state.excludes, [s.kw]: (state.excludes[s.kw] || []).concat(s.word) };
-      set({ excludes: ex, reapplying: true });
-      setTimeout(() => set({ reapplying: false }), 1400);
-    }
+    const rest = sugOf(s.kw);
+    // 필터를 고치면 검색어가 바뀌어요 → set이 keywords.json에 저장하고, 다음 정기 수집 때 그 검색어로 모아요
+    if (s.exclude) state.excludes = { ...state.excludes, [s.kw]: (state.excludes[s.kw] || []).concat(s.exclude) };
+    else state.queries = { ...state.queries, [s.kw]: s.query };
+    // 같은 키워드에 남은 제안(포함어 또는 제외어)은 바뀐 검색어 밑으로 옮겨 둬요
+    set({ sugCache: { ...state.sugCache, [sugKey(s.kw)]: s.exclude ? { add: rest.add, exclude: null } : { add: null, exclude: rest.exclude } } });
   }
   else if (act === 'dialog-close' || (act === 'dialog-close-bg' && e.target === el)) set({ dialog: null });
   else if (act === 'dialog-delete') {

@@ -1,9 +1,9 @@
 {
   "type": "object",
   "properties": {
-    "change":   { "type": "boolean" },
-    "add_word": { "type": "string" },
-    "reason":   { "type": "string" }
+    "add_word":     { "type": "string" },
+    "exclude_word": { "type": "string" },
+    "reason":       { "type": "string" }
   },
-  "required": ["change", "add_word", "reason"]
+  "required": ["add_word", "exclude_word", "reason"]
 }
