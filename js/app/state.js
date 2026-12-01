@@ -24,6 +24,8 @@ const state = {
   llm: 'idle', judged: 0, dialog: null, flash: null, open: {}, drag: null,
   sync: 'idle',        // idle | saving | collecting | late | error  (GitHub 동기화)
   syncError: null,
+  collect: 'idle',     // idle | running | none | late | error  ("지금 수집하기"로 돌린 수집. none = 끝났는데 새 소식이 없음)
+  collectError: null,
   ghDialog: null,      // GitHub 연결 창 { repo, token, busy, error }
   agent: null          // 키워드 개선 에이전트의 진행 상황 (agent.js). 돌리지 않았으면 null
 };

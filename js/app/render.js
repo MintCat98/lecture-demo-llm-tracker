@@ -195,13 +195,18 @@ const ghLine = document.getElementById('gh-line');
 let ghLineHtml = null;
 function renderGhLine() {
   const btn = (act, label) => `<button type="button" class="link-btn" data-act="${act}">${label}</button>`;
+  const run = btn('gh-run', '지금 수집하기');   // 정기 수집을 기다리지 않고 바로 한 번 돌려요 (sync.js collectNow)
   let html;
   if (!GH.isConnected()) html = `GitHub에 연결하면 이 키워드로 뉴스도 모아요 ${btn('gh-open', 'GitHub 연결하기')}`;
   else if (state.sync === 'saving') html = '키워드를 저장하고 있어요';
-  else if (state.sync === 'collecting') html = '바뀐 키워드는 다음 수집 때 한 번에 반영해요. 15분쯤 걸릴 수 있어요';
-  else if (state.sync === 'late') html = `바뀐 키워드가 아직 반영되지 않았어요. 저장소의 Actions 탭에서 collect가 돌았는지 확인해요 ${btn('gh-check', '다시 확인하기')}`;
   else if (state.sync === 'error') html = `GitHub에 저장하지 못했어요 · ${esc(state.syncError)} ${btn('gh-retry', '다시 시도하기')} ${btn('gh-off', '연결 끊기')}`;
-  else html = `GitHub 연결됨 · ${esc(GH.repoName())} ${btn('gh-off', '연결 끊기')}`;
+  else if (state.collect === 'running') html = '소식을 모으고 있어요. 1분쯤 걸려요';
+  else if (state.collect === 'error') html = `소식을 모으지 못했어요 · ${esc(state.collectError)} ${btn('gh-run', '다시 수집하기')} ${btn('gh-off', '연결 끊기')}`;
+  else if (state.collect === 'late') html = `아직 모으고 있어요. 저장소의 Actions 탭에서 collect가 끝났는지 확인해요 ${btn('gh-run', '다시 수집하기')}`;
+  else if (state.collect === 'none') html = '방금 모았어요. 새 소식은 아직 없어요';
+  else if (state.sync === 'collecting') html = `바뀐 키워드는 다음 수집 때 한 번에 반영해요. 15분쯤 걸릴 수 있어요 ${run}`;
+  else if (state.sync === 'late') html = `바뀐 키워드가 아직 반영되지 않았어요 ${run} ${btn('gh-check', '다시 확인하기')}`;
+  else html = `GitHub 연결됨 · ${esc(GH.repoName())} ${run} ${btn('gh-off', '연결 끊기')}`;
   if (html === ghLineHtml) return;   // 같은 내용이면 다시 그리지 않아요 (버튼 포커스 유지)
   ghLineHtml = html;
   ghLine.innerHTML = html;
@@ -225,7 +230,7 @@ function renderDialog() {
           <label class="field">저장소
             <input name="repo" type="text" autocomplete="off" spellcheck="false" placeholder="owner/repo" value="${esc(g.repo)}">
           </label>
-          <label class="field">토큰 (이 저장소만, Contents: Read and write)
+          <label class="field">토큰 (이 저장소만, Contents·Actions: Read and write)
             <input name="token" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(g.token)}">
           </label>
           ${g.error ? `<p class="field-err" role="alert">${esc(g.error)}</p>` : ''}

@@ -53,8 +53,9 @@ document.addEventListener('click', (e) => {
   }
   else if (act === 'gh-open') set({ ghDialog: { repo: GH.detectRepo(), token: '', busy: false, error: '' } });
   else if (act === 'gh-close') set({ ghDialog: null });
-  else if (act === 'gh-off') { GH.disconnect(); stopSync(); set({ sync: 'idle', syncError: null, dirty: false }); }
+  else if (act === 'gh-off') { GH.disconnect(); stopSync(); set({ sync: 'idle', syncError: null, dirty: false, collect: 'idle', collectError: null }); }
   else if (act === 'gh-check') { set({ sync: 'collecting' }); waitForCollect(); }
+  else if (act === 'gh-run') collectNow();   // 지금 수집하기: 수집 workflow를 바로 한 번 돌려요
   else if (act === 'gh-retry') {
     failedSig = null;
     set({ sync: 'idle', syncError: null });   // set → 저장할 변경이 남아 있으면 다시 예약돼요

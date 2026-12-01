@@ -12,13 +12,16 @@
  *   GH.disconnect()                        저장한 토큰 지우기
  *   await GH.readJson(path)                저장소의 JSON 파일을 최신 내용으로 읽기 (Pages 배포를 기다리지 않음)
  *   await GH.saveKeywords(list, message)   keywords.json을 commit. list = [{ keyword, query }]
+ *   await GH.runCollect()                  수집 workflow를 지금 한 번 돌리고 끝날 때까지 기다림 → 'success' | 'failure' | 'timeout' …
  *
- * 토큰: fine-grained personal access token, 이 저장소 하나만 선택, Contents = Read and write
+ * 토큰: fine-grained personal access token, 이 저장소 하나만 선택, Contents = Read and write, Actions = Read and write
+ *       (Actions 권한은 runCollect에만 필요. 없으면 키워드 저장은 되고 "지금 수집하기"만 안 됨)
  */
 (() => {
   const API = 'https://api.github.com';
   const STORE_KEY = 'update-tracker:github';
   const KEYWORDS_FILE = 'keywords.json';
+  const WORKFLOW_FILE = 'collect.yml';
 
   let conn = (() => {
     try {
@@ -66,6 +69,7 @@
       err.status = res.status;
       throw err;
     }
+    if (res.status === 204) return null;   // 내용 없이 성공 (workflow 실행 요청)
     return raw ? res.text() : res.json();
   }
 
@@ -131,5 +135,30 @@
     }
   }
 
-  self.GH = { detectRepo, isConnected, repoName, connect, disconnect, readJson, saveKeywords };
+  // 정기 실행(cron)을 기다리지 않고 수집 workflow를 지금 한 번 돌려요 (Actions 탭의 Run workflow 버튼과 같은 요청).
+  // 그 실행이 끝나면 결과(conclusion: 'success', 'failure' …)를, 너무 오래 걸리면 'timeout'을 돌려줘요.
+  async function runCollect({ every = 5000, timeout = 5 * 60000 } = {}) {
+    if (!conn) throw new Error('GitHub에 연결돼 있지 않아요');
+    const c = conn;
+    const base = `/repos/${c.owner}/${c.repo}/actions/workflows/${WORKFLOW_FILE}`;
+    const latest = async () => (await api(`${base}/runs?event=workflow_dispatch&per_page=1`, { token: c.token })).workflow_runs[0];
+    let before;
+    try {
+      before = await latest();   // 요청 전의 마지막 실행. 이것보다 새 실행이 내가 돌린 실행
+      await api(`${base}/dispatches`, { method: 'POST', body: { ref: c.branch }, token: c.token });
+    } catch (err) {
+      if (err.status === 403) throw new Error('토큰에 Actions 권한이 없어요. GitHub의 토큰 설정에서 Actions를 Read and write로 바꿔요');
+      if (err.status === 404) throw new Error(`저장소에서 .github/workflows/${WORKFLOW_FILE}을 찾지 못했어요`);
+      throw err;
+    }
+    for (const until = Date.now() + timeout; Date.now() < until;) {
+      await new Promise((done) => setTimeout(done, every));
+      if (conn !== c) return 'cancelled';             // 그 사이 연결을 끊었어요
+      const run = await latest().catch(() => null);   // 확인이 한 번 실패해도 다음에 다시 물어봐요
+      if (run && (!before || run.id > before.id) && run.status === 'completed') return run.conclusion;
+    }
+    return 'timeout';
+  }
+
+  self.GH = { detectRepo, isConnected, repoName, connect, disconnect, readJson, saveKeywords, runCollect };
 })();

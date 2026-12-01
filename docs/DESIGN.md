@@ -147,7 +147,7 @@ components:
 A personal tracker that gathers hot-deal and sale news matching the user's keywords on a single screen. White background with black text by default; mint (`#73F3C3`) is the only accent. The user does exactly three things here: **manage keywords, filter by keyword, and jump to the original post.** Every element is judged by whether it helps one of those three actions.
 
 - Target: desktop browser (Chrome), served from localhost or GitHub Pages.
-- Data: the page reads `data.json`, which GitHub Actions refreshes every 15 minutes. The only thing the page writes is `keywords.json` (the collection keywords), and only after the user connects a GitHub token.
+- Data: the page reads `data.json`, which GitHub Actions refreshes every 15 minutes. The only thing the page writes is `keywords.json` (the collection keywords), and only after the user connects a GitHub token. With that token the page can also start the collect workflow on demand (지금 수집하기).
 - The LLM filter (Chrome built-in LLM) runs when the user presses a button. Automatic runs are out of scope because the LLM only runs inside the browser and the first model download requires a user gesture.
 - Out of scope: notifications, dark mode, workarounds for pages that can't be collected via RSS, automatic LLM runs.
 - UI copy is Korean. Korean strings in this document are the actual UI text and should be used as written.
@@ -307,6 +307,7 @@ Korean copy follows Toss's voice & tone guidelines.
 ### GitHub Connection
 - One `label-sm` line under "마지막 수집", with an ink + underline text button. Not connected: "GitHub에 연결하면 이 키워드로 뉴스도 모아요 · GitHub 연결하기". Connected: "GitHub 연결됨 · owner/repo · 연결 끊기".
 - The same line shows sync progress only while it is happening: "키워드를 저장하고 있어요" → "바뀐 키워드는 다음 수집 때 한 번에 반영해요. 15분쯤 걸릴 수 있어요" (keyword changes never trigger collection on their own; they wait for the next 15-minute run). No "saved" confirmation afterwards.
+- **지금 수집하기** (text button on the same line, connected only): starts the collect workflow right away instead of waiting for the 15-minute run, which GitHub sometimes delays or skips. Shown next to the connected text and next to the "바뀐 키워드는 다음 수집 때…" progress text. While it runs: "소식을 모으고 있어요. 1분쯤 걸려요". New posts simply appear with "마지막 수집: 방금"; if nothing new came in, say so for a few seconds — "방금 모았어요. 새 소식은 아직 없어요" — because the screen would otherwise not change. Failure: "소식을 모으지 못했어요 · (what to check)" with [다시 수집하기].
 - Failures say what to check and offer [다시 시도하기]; the page never retries on its own.
 - Connect dialog: 저장소 (`owner/repo`, prefilled on GitHub Pages) and 토큰 (password field), [닫기] on the left, [연결하기] on the right — both `button-secondary`.
 

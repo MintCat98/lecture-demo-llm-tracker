@@ -21,7 +21,7 @@
    - 점수는 정답지 대신 AI 판단을 기준으로 냅니다: 키워드 필터를 통과한 글 가운데 AI가 남긴 글의 비율(10점 만점).
    - `자동 승인`을 켜 두면 `승인하기`를 기다리지 않고 제안을 바로 적용합니다. GitHub에 연결돼 있으면 그 제외어가 `keywords.json`에도 바로 저장되니, 결과를 믿을 수 있을 때만 켜세요.
 
-기다리지 않고 바로 모으고 싶으면 저장소의 Actions 탭 → collect → Run workflow를 누릅니다.
+기다리지 않고 바로 모으고 싶으면 페이지 위쪽의 `지금 수집하기`를 누릅니다. (GitHub의 정기 실행은 밀리거나 건너뛸 때가 있습니다.) 수집이 끝나면 새 소식이 바로 나타납니다. 토큰에 Actions 권한이 없으면 저장소의 Actions 탭 → collect → Run workflow로도 돌릴 수 있습니다.
 
 연결하지 않아도 키워드 추가·삭제는 되지만, 이미 모인 글을 화면에서 거르기만 합니다.
 
@@ -30,6 +30,7 @@
 GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token
 
 - Repository access: **Only select repositories** → 이 저장소 하나만
-- Permissions → Repository permissions → **Contents: Read and write** (다른 권한은 필요 없음)
+- Permissions → Repository permissions → **Contents: Read and write** (키워드 저장), **Actions: Read and write** (`지금 수집하기`)
+- 이미 만든 토큰은 새로 만들지 않고 토큰 설정에서 Actions 권한만 추가하면 됩니다.
 
 토큰은 브라우저(localStorage)에만 저장됩니다. 같은 계정의 다른 GitHub Pages 사이트도 같은 저장 공간을 쓰므로, 꼭 이 저장소 전용 토큰으로 만드세요.

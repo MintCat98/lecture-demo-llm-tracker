@@ -10,11 +10,13 @@
  *   noteKeywordChange()     set()이 부를 때마다 저장할 게 생겼는지 확인하고 저장을 예약
  *   await loadKeywords()    keywords.json을 읽어 화면 키워드에 반영
  *   await afterConnect()    연결 직후 처리
+ *   await collectNow()      정기 수집을 기다리지 않고 지금 한 번 돌려요 ("지금 수집하기")
  *   waitForCollect(), resumeWait(), stopSync()
  */
 let REMOTE = null;          // 저장소의 keywords.json 목록 [{ keyword, query }] (연결했을 때만)
 let syncTimer = null, scheduledSig = null, failedSig = null, syncing = false;
 let pollGen = 0, pollTimer = null;
+let runGen = 0, runTimer = null;
 
 const kwList = () => state.keywords.map((k) => ({ keyword: k, query: queryOf(k) }));
 const sig = (list) => JSON.stringify(list.map((x) => [x.keyword, x.query]).sort());   // 순서만 바뀐 건 같은 것으로 봐요
@@ -98,10 +100,43 @@ function resumeWait() {
   waitForCollect();
 }
 
+// "지금 수집하기": 정기 수집(15분마다)이 밀리거나 안 돌 때, 수집 workflow를 바로 한 번 돌리고 끝나면 data.json을 다시 읽어요.
+// 토큰에 Actions 권한(Read and write)이 있어야 해요.
+async function collectNow() {
+  if (!GH.isConnected() || state.collect === 'running') return;
+  const gen = ++runGen;
+  clearTimeout(runTimer);
+  set({ collect: 'running', collectError: null });
+  if (state.dirty) {                  // 아직 저장하지 않은 키워드가 있으면 먼저 저장해서 이번 수집에 반영해요
+    await pushKeywords();
+    if (gen !== runGen) return;
+    if (state.sync === 'error') { set({ collect: 'idle' }); return; }
+  }
+  const before = DATA_UPDATED;
+  let result;
+  try {
+    result = await GH.runCollect();
+  } catch (e) {
+    if (gen === runGen) set({ collect: 'error', collectError: e.message });
+    return;
+  }
+  if (gen !== runGen) return;
+  if (result === 'timeout') { set({ collect: 'late' }); return; }
+  if (result !== 'success') { set({ collect: 'error', collectError: '저장소의 Actions 탭에서 collect 기록을 확인해요' }); return; }
+  await loadData();
+  if (gen !== runGen) return;
+  const patch = state.sync === 'collecting' && collected() ? { sync: 'idle' } : {};   // 기다리던 키워드가 반영됐어요
+  if (DATA_UPDATED !== before) { set({ ...patch, collect: 'idle' }); return; }         // 새 소식은 "마지막 수집: 방금"으로 보여요
+  set({ ...patch, collect: 'none' });                                                  // 새 소식이 없으면 화면이 그대로라 잠깐 알려줘요
+  runTimer = setTimeout(() => { if (gen === runGen && state.collect === 'none') set({ collect: 'idle' }); }, 6000);
+}
+
 function stopSync() {
   clearTimeout(syncTimer);
   clearTimeout(pollTimer);
+  clearTimeout(runTimer);
   pollGen++;
+  runGen++;
   REMOTE = null;
   scheduledSig = failedSig = null;
 }
