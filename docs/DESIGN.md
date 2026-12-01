@@ -288,18 +288,20 @@ Korean copy follows Toss's voice & tone guidelines.
 - Posts already judged use the cached result and are not judged again.
 - In browsers without the Chrome built-in LLM, show only the keyword-filter results plus a one-line notice.
 
-### Keyword Suggestion (keyword-improvement agent)
-- Appears one at a time directly below the tag box, only after the LLM filter finishes and only when it finds something to improve. If it finds nothing, nothing appears.
-- Structure: cause → suggestion → evidence → buttons.
-  - Cause: "'청소기'에 해외 직구 기사가 섞여 있어요" (`body-md`)
-  - Suggestion: "제외어 '해외'를 추가하면 3개가 빠져요" (`header-md`). Always state how many posts would be removed.
+### Keyword-Improvement Agent
+- Started by the **에이전트 실행** button (`button-secondary`) in the tag box, to the left of the LLM filter button. Disabled while a run is in progress. The only mint button on the screen stays the LLM filter.
+- The agent panel appears directly below the tag box while a run is open. Background `surface`, no border. No exclamation icons or yellow — it must not look like a warning.
+- Structure: status line → current step → evidence → log, with buttons at the bottom right.
+  - Status line (`body-md`): "에이전트 2/3회차 · 점수 6/10 → 8/10 (키워드 5건 중 AI가 남긴 글 4건)". The score is the share of posts passing the keyword filter that the AI kept, out of 10 — there is no answer sheet, so the AI verdicts stand in for it.
+  - Current step (`header-md`): "제외어 '해외'를 추가하면 3건이 빠져요". Always state how many posts would be removed. Progress uses the same line: "다음 행동을 고르고 있어요", "키워드와 AI 판단을 다시 돌리고 있어요".
+  - Chosen action (`body-sm`, `on-surface-muted`): the action, value and reason exactly as the agent returned them — "행동 add_exclude · 값 '해외' · 이유: …".
   - Evidence: 2–3 titles of posts that would be removed, in `body-sm`, `on-surface-muted`, so the user can judge for themselves.
-  - Buttons: [닫기] on the left, [적용하기] (Apply) on the right. Both `button-secondary`; the only mint button on the screen stays the LLM filter.
-- Background `surface`, no border. No exclamation icons or yellow — it must not look like a warning.
-- Pressing [적용하기] applies the word and shows the next suggestion, if any. An exclusion word hides matching posts right away; both kinds of word also change the search query used by the next collection.
+  - Log (`body-sm`): one entry per round with the action, the outcome (승인 / 거절 / 버림 / 멈춤), the score change and the reason — "2회차 · add_exclude '출시' · 승인 · 점수 2/10 → 4/10".
+  - Buttons: [거절하기] on the left, [승인하기] on the right while a proposal is waiting; [닫기] once the run has stopped. All `button-secondary`.
+- Nothing changes without [승인하기]. Approving adds the exclusion word, hides matching posts right away, and reruns keyword → AI judgment.
+- The run stops when the score is 9/10 or higher, after 3 rounds, or when the agent chooses stop. The stop reason replaces the current step: "3번을 채워서 멈췄어요".
 - Applied exclusion words appear in small text inside the tag chip: `청소기 −해외` (`label-md`, `on-surface-subtle`). Clicking it removes just the exclusion word.
-- Include-word suggestions change only what gets collected (`keywords.json` in the repo): cause "'모니터' 뉴스 8개 중 6개가 관심사와 달랐어요", suggestion "검색어를 '모니터 특가'로 바꿔서 모을까요?". When the page is not connected to GitHub, show [GitHub 연결하기] in place of [적용하기]. Never make the page look like it can do something it can't.
-- An applied include word appears in the tag chip the same way as an exclusion word: `모니터 +특가 −해외`. Clicking `+특가` resets the query to the keyword; clicking `−해외` removes that one exclusion word. Together they are the keyword's stage-1 filter, and the search query is generated from it (`모니터 특가 -해외`).
+- Include words set in `keywords.json` appear the same way: `모니터 +특가 −해외`. Clicking `+특가` resets the query to the keyword. Together they are the keyword's stage-1 filter, and the search query is generated from it (`모니터 특가 -해외`).
 
 ### GitHub Connection
 - One `label-sm` line under "마지막 수집", with an ink + underline text button. Not connected: "GitHub에 연결하면 이 키워드로 뉴스도 모아요 · GitHub 연결하기". Connected: "GitHub 연결됨 · owner/repo · 연결 끊기".
@@ -320,14 +322,12 @@ Persist the following in browser storage (localStorage) so they survive closing 
 |---|---|
 | Keyword list | Tags and their order. When connected to GitHub, the list and each keyword's search query also live in the repo's `keywords.json` |
 | GitHub connection | Repo and token (separate key; removed by 연결 끊기) |
-| Query suggestions | Per keyword + query, so the LLM isn't asked twice |
 | Selected keywords | Multi-selection state |
 | Keyword sort mode | A–Z ↑/↓, manual |
 | Deal sort mode | End date ↑, start date ↓ |
 | Tag box expanded | More/Less state |
 | LLM filter results | Per post + keyword: the verdict and the hash of `prompt.md` it was judged with (so the same post isn't judged twice, and everything is judged again after the prompt changes) |
 | Approved exclusion words | Per-keyword exclusion list (also part of the search query in `keywords.json` when connected) |
-| Dismissed suggestions | So the same suggestion doesn't reappear |
 
 ## Do's and Don'ts
 
