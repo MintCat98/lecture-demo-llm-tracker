@@ -147,7 +147,7 @@ components:
 A personal tracker that gathers hot-deal and sale news matching the user's keywords on a single screen. White background with black text by default; mint (`#73F3C3`) is the only accent. The user does exactly three things here: **manage keywords, filter by keyword, and jump to the original post.** Every element is judged by whether it helps one of those three actions.
 
 - Target: desktop browser (Chrome), served from localhost or GitHub Pages.
-- Data: the page only reads `data.json`, which GitHub Actions refreshes every 15 minutes.
+- Data: the page reads `data.json`, which GitHub Actions refreshes every 15 minutes. The only thing the page writes is `keywords.json` (the collection keywords), and only after the user connects a GitHub token.
 - The LLM filter (Chrome built-in LLM) runs when the user presses a button. Automatic runs are out of scope because the LLM only runs inside the browser and the first model download requires a user gesture.
 - Out of scope: notifications, dark mode, workarounds for pages that can't be collected via RSS, automatic LLM runs.
 - UI copy is Korean. Korean strings in this document are the actual UI text and should be used as written.
@@ -277,7 +277,7 @@ Korean copy follows Toss's voice & tone guidelines.
 ### Buttons & Dialogs
 - There is exactly one `button-primary` (mint) on the screen: **관심사에 맞는 글만 보기** (the Chrome built-in LLM second-pass filter).
 - Everything else (clear selection, sort, more, ← →) is `button-secondary` or a text button.
-- The only dialog is the keyword delete confirmation: [닫기] on the left, [삭제하기] on the right. Since deletion can't be undone, the right button's text uses `error` (background stays `surface`).
+- There are two dialogs: the keyword delete confirmation and the GitHub connect form. Delete confirmation: [닫기] on the left, [삭제하기] on the right. Since deletion can't be undone, the right button's text uses `error` (background stays `surface`).
 
 ### LLM Filter Button
 - `button-primary` at the bottom right of the tag box. Label: "관심사에 맞는 글만 보기".
@@ -297,7 +297,14 @@ Korean copy follows Toss's voice & tone guidelines.
 - Background `surface`, no border. No exclamation icons or yellow — it must not look like a warning.
 - Pressing [적용하기] reruns the filter and looks for the next suggestion based on the new results. Show "다시 살펴보고 있어요" only while this is in progress.
 - Applied exclusion words appear in small text inside the tag chip: `청소기 −해외` (`label-md`, `on-surface-subtle`). Clicking it removes just the exclusion word.
-- Suggestions that would require changing the collection keywords (repo config) show guidance instead of an apply button — "repo 설정에서 '청소기'를 '무선청소기'로 바꿔보세요" — with only [닫기]. Never make the page look like it can do something it can't.
+- Search-query suggestions change what gets collected (`keywords.json` in the repo): cause "'모니터' 뉴스 8개 중 6개가 관심사와 달랐어요", suggestion "검색어를 '모니터 특가'로 바꿔서 모을까요?". [적용하기] commits the new query and reruns collection. When the page is not connected to GitHub, show [GitHub 연결하기] in place of [적용하기]. Never make the page look like it can do something it can't.
+- An applied query appears in the tag chip the same way as an exclusion word: `모니터 +특가`. Clicking it resets the query to the keyword.
+
+### GitHub Connection
+- One `label-sm` line under "마지막 수집", with an ink + underline text button. Not connected: "GitHub에 연결하면 이 키워드로 뉴스도 모아요 · GitHub 연결하기". Connected: "GitHub 연결됨 · owner/repo · 연결 끊기".
+- The same line shows sync progress only while it is happening: "키워드를 저장하고 있어요" → "새 키워드로 소식을 모으고 있어요. 1–2분쯤 걸려요". No "saved" confirmation afterwards.
+- Failures say what to check and offer [다시 시도하기]; the page never retries on its own.
+- Connect dialog: 저장소 (`owner/repo`, prefilled on GitHub Pages) and 토큰 (password field), [닫기] on the left, [연결하기] on the right — both `button-secondary`.
 
 ### Icons
 - 20–24px, one consistent line-icon set. Never place an icon next to an emoji.
@@ -310,7 +317,9 @@ Persist the following in browser storage (localStorage) so they survive closing 
 
 | Item | Contents |
 |---|---|
-| Keyword list | Tags and their order |
+| Keyword list | Tags and their order. When connected to GitHub, the list and each keyword's search query also live in the repo's `keywords.json` |
+| GitHub connection | Repo and token (separate key; removed by 연결 끊기) |
+| Query suggestions | Per keyword + query, so the LLM isn't asked twice |
 | Selected keywords | Multi-selection state |
 | Keyword sort mode | A–Z ↑/↓, manual |
 | Deal sort mode | End date ↑, start date ↓ |

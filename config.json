@@ -2,9 +2,7 @@
   "ppomppu": {
     "rss": "https://www.ppomppu.co.kr/rss.php?id=ppomppu"
   },
-  "google_news": {
-    "queries": ["다이슨 할인", "노트북 할인", "이마트 행사"]
-  },
   "keep_days": 7,
-  "max_items": 300
+  "max_items": 300,
+  "max_per_query": 30
 }

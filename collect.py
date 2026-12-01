@@ -1,6 +1,7 @@
 """뽐뿌 핫딜 RSS와 Google 뉴스 검색 RSS를 모아서 data/data.json으로 저장합니다.
 
-- 수강생은 이 파일을 고치지 않고 config.json만 고칩니다.
+- 검색어는 keywords.json에서 읽습니다. 이 파일은 웹페이지가 키워드를 바꿀 때 대신 고쳐 줍니다.
+- 수강생은 이 파일을 고치지 않습니다. (보관 기간·개수는 config.json)
 - 표준 라이브러리만 써서 pip 설치 없이 돌아갑니다.
 - 실행: python3 collect.py   (Windows는 python collect.py)
 """
@@ -10,6 +11,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -19,6 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 CONFIG_PATH = ROOT / "config.json"
+KEYWORDS_PATH = ROOT / "keywords.json"
 DATA_PATH = ROOT / "data" / "data.json"
 KST = timezone(timedelta(hours=9))
 USER_AGENT = "llm-tracker/1.0 (KAIST IT Academy class project)"
@@ -150,6 +153,39 @@ def dedupe(items):
     return kept
 
 
+def cap(items, max_items, max_per_query):
+    """최신순 목록에서 뽐뿌는 max_items건, 뉴스는 검색어마다 max_per_query건까지만 남깁니다.
+
+    따로 세는 이유: 한 검색어(또는 글이 많은 뽐뿌)가 자리를 다 차지하면 다른 키워드 소식이 밀려납니다.
+    """
+    counts, kept = {}, []
+    for it in items:
+        key = it["category"] if it["source"] == "뉴스" else None
+        limit = max_per_query if key is not None else max_items
+        if counts.get(key, 0) >= limit:
+            continue
+        counts[key] = counts.get(key, 0) + 1
+        kept.append(it)
+    return kept
+
+
+def load_queries():
+    """keywords.json의 키워드마다 Google 뉴스 검색어를 하나씩 돌려줍니다.
+
+    형식: { "keywords": [ { "keyword": "모니터", "query": "모니터 할인" }, ... ] }
+    query가 없으면 keyword 그대로 검색합니다.
+    """
+    data = json.loads(KEYWORDS_PATH.read_text(encoding="utf-8"))
+    queries = []
+    for kw in data.get("keywords", []):
+        if isinstance(kw, str):
+            kw = {"keyword": kw}
+        q = str(kw.get("query") or kw.get("keyword") or "").strip()
+        if q and q not in queries:
+            queries.append(q)
+    return queries
+
+
 def load_old():
     try:
         data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
@@ -163,6 +199,8 @@ def main():
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     keep_days = int(config.get("keep_days", 7))
     max_items = int(config.get("max_items", 300))
+    max_per_query = int(config.get("max_per_query", 30))
+    queries = load_queries()
 
     new_items, errors = [], []
     counts = {"뽐뿌": 0, "뉴스": 0}
@@ -176,8 +214,10 @@ def main():
         except Exception as e:  # 한 곳이 실패해도 나머지는 계속 수집
             errors.append({"source": "뽐뿌", "message": str(e)})
 
-    for q in config.get("google_news", {}).get("queries", []):
+    for i, q in enumerate(queries):
         url = GOOGLE_NEWS_URL.format(q=urllib.parse.quote(q))
+        if i:
+            time.sleep(1)   # 검색어가 많을 때 연달아 요청하면 Google이 429(Too Many Requests)로 막습니다
         try:
             got = parse_google_news(fetch(url), q)
             new_items += got
@@ -186,9 +226,12 @@ def main():
             errors.append({"source": "뉴스: " + q, "message": str(e)})
 
     old_items, old_data = load_old()
+    # 검색어를 바꾸거나 키워드를 지웠으면, 예전 검색어로 모은 뉴스는 버립니다.
+    old_items = [it for it in old_items if it["source"] != "뉴스" or it.get("category") in queries]
     cutoff = iso(datetime.now(KST) - timedelta(days=keep_days))
     merged = [it for it in new_items + old_items if it["published"] >= cutoff]
-    merged = dedupe(sorted(merged, key=lambda it: it["published"], reverse=True))[:max_items]
+    merged = dedupe(sorted(merged, key=lambda it: it["published"], reverse=True))
+    merged = cap(merged, max_items, max_per_query)
     old_ids = {it["id"] for it in old_items}
     fresh = sum(1 for it in merged if it["id"] not in old_ids)
 
@@ -201,7 +244,8 @@ def main():
         sys.exit(1)
 
     # 목록이 그대로면 파일을 건드리지 않습니다 → Actions도 commit하지 않음
-    if [it["id"] for it in merged] == [it["id"] for it in old_data.get("items", [])] and errors == old_data.get("errors", []):
+    same_items = [it["id"] for it in merged] == [it["id"] for it in old_data.get("items", [])]
+    if same_items and errors == old_data.get("errors", []) and queries == old_data.get("queries"):
         print("새 글 없음")
         return
 
@@ -209,6 +253,7 @@ def main():
     DATA_PATH.write_text(json.dumps({
         "updated": iso(datetime.now(KST)),
         "note": "",
+        "queries": queries,   # 이번 수집에 쓴 검색어 (페이지가 "내 키워드가 반영됐는지" 확인하는 데 씀)
         "errors": errors,
         "items": merged,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

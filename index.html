@@ -24,6 +24,7 @@
     --error: #C8363B;
   }
   * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
   body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Noto Sans KR', sans-serif; -webkit-font-smoothing: antialiased; }
   button, input, select { font-family: inherit; }
   button { cursor: pointer; }
@@ -37,7 +38,9 @@
   header { display: flex; flex-direction: column; align-items: center; gap: 16px; }
   .brand { display: flex; flex-direction: column; align-items: center; gap: 4px; }
   h1 { margin: 0; font-family: 'Pretendard', 'Noto Sans KR', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em; }
-  .last { margin: 0; font-size: 12px; line-height: 1.5; color: var(--muted); }
+  .last { margin: 0; font-size: 12px; line-height: 1.5; color: var(--muted); text-align: center; }
+  .link-btn { padding: 4px 2px; border: 0; background: transparent; color: var(--ink); font-size: 12px; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
+  .link-btn:hover { color: var(--primary-text); }
   .kw-wrap { width: 100%; max-width: 560px; }
   .kw-input { width: 100%; height: 52px; padding: 0 16px; border: 0; border-radius: 12px; background: var(--surface); color: var(--ink); font-size: 16px; line-height: 1.6; }
   .kw-input::placeholder { color: var(--muted); }
@@ -128,6 +131,11 @@
   .dialog p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--muted); }
   .dialog .btns { display: flex; gap: 8px; }
   .dialog .btns .btn { flex: 1; }
+  .fields { display: flex; flex-direction: column; gap: 12px; }
+  .field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 500; line-height: 1.5; color: var(--muted); }
+  .field input { height: 44px; padding: 0 12px; border: 0; border-radius: 12px; background: var(--surface); color: var(--ink); font-size: 15px; line-height: 1.6; }
+  .field input:focus { outline: none; box-shadow: 0 0 0 2px var(--primary); background: var(--bg); }
+  .dialog .field-err { font-size: 14px; line-height: 1.55; color: var(--error); }
 </style>
 </head>
 <body>
@@ -136,6 +144,7 @@
     <div class="brand">
       <h1>Update Tracker</h1>
       <p class="last" id="last"></p>
+      <p class="last" id="gh-line" role="status"></p>
       <p class="last" id="ai-diag" role="status"></p>
     </div>
     <div class="kw-wrap">
@@ -147,21 +156,24 @@
 </main>
 <div id="dialog-root"></div>
 
-<!-- 번역(한↔영)과 on-device LLM 준비·진단. 아래 메인 스크립트보다 먼저 불러와야 해요 -->
+<!-- 번역(한↔영)과 on-device LLM 준비·진단, GitHub 저장소 연결. 아래 메인 스크립트보다 먼저 불러와야 해요 -->
 <script src="js/translator-ko.js"></script>
 <script src="js/ai.js"></script>
+<script src="js/github.js"></script>
 <script>
 /* ──────────────────────────────────────────────────────────
  * 데이터: data/data.json (수집 결과)을 읽어서 키워드별 카드로 바꿔요.
- * data.json 형식: { updated, items: [{ id, source: '뽐뿌'|'뉴스', title, shop, price, link, published }] }
+ * data.json 형식: { updated, queries, items: [{ id, source: '뽐뿌'|'뉴스', title, shop, price, link, published }] }
+ * 키워드: keywords.json { keywords: [{ keyword, query }] } — 수집(collect.py)이 이 검색어로 Google 뉴스를 모아요.
+ *         GitHub에 연결하면 페이지에서 키워드를 바꿀 때 이 파일을 대신 고쳐 줘요 (아래 GitHub 동기화)
  * 1차 거르기: 키워드가 제목에 들어 있는 글만 그 키워드 칸에 넣어요 (띄어쓰기·대소문자 무시)
  * 2차 거르기: "관심사에 맞는 글만 보기"를 누르면 AI가 판단해요 (아래 LLM 판단)
  * ────────────────────────────────────────────────────────── */
-const DEFAULT_KEYWORDS = ['청소기','에어팟','닌텐도 스위치','캠핑의자','원두','모니터','러닝화','기계식 키보드','공기청정기','레고','아이패드','전기요','가습기','블루투스 스피커','로봇청소기','커피머신','캐리어','다이슨','보조배터리','텀블러','노트북','패딩','안마의자','전기밥솥','건조기','와인','생수','물티슈'];
-
 const DATA_URL = 'data/data.json';
+const KEYWORDS_URL = 'keywords.json';
 let ITEMS = [];            // data.json의 items 그대로
 let DATA_UPDATED = null;   // data.json의 updated (마지막 수집 시각)
+let DATA_QUERIES = null;   // data.json의 queries (그 수집에 쓴 검색어)
 let dataError = null;
 
 const norm = (s) => String(s).toLowerCase().replace(/\s+/g, '');
@@ -170,7 +182,7 @@ const mmdd = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : `${d.get
 // 키워드 × 글 → 카드 목록. 같은 글이 여러 키워드에 걸리면 키워드마다 카드가 생겨요 (id = 글id|키워드)
 let dealsMemo = { key: null, list: [] };
 function allDeals() {
-  const key = state.keywords.join('\u0001') + '|' + ITEMS.length;
+  const key = state.keywords.join('\u0001') + '|' + ITEMS.length + '|' + DATA_UPDATED;
   if (dealsMemo.key === key) return dealsMemo.list;
   const list = [];
   for (const kw of state.keywords) {
@@ -186,13 +198,23 @@ function allDeals() {
   return list;
 }
 
+async function fetchStatic(url) {
+  const res = await fetch(url, { cache: 'no-store' });
+  if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+  return res.json();
+}
+
 async function loadData() {
   try {
-    const res = await fetch(DATA_URL, { cache: 'no-store' });
-    if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
-    const data = await res.json();
+    // GitHub에 연결돼 있으면 저장소에서 바로 읽어요 (Pages 배포나 git pull을 기다리지 않아도 최신)
+    let data = null;
+    if (GH.isConnected()) {
+      try { data = await GH.readJson(DATA_URL); } catch (e) { console.warn('저장소에서 못 읽어서 페이지 파일을 써요:', e); }
+    }
+    if (!data) data = await fetchStatic(DATA_URL);
     ITEMS = Array.isArray(data.items) ? data.items : [];
     DATA_UPDATED = data.updated || null;
+    DATA_QUERIES = Array.isArray(data.queries) ? data.queries : null;
     dataError = null;
   } catch (e) {
     dataError = e.message;
@@ -201,13 +223,11 @@ async function loadData() {
   render();
 }
 
-/* 키워드 개선 에이전트 제안 (더미). canApply:false 는 repo 설정을 바꿔야 하는 제안이에요. */
+/* 키워드 개선 에이전트 제안.
+ * 제외어 제안은 아직 더미예요. 검색어 제안은 LLM이 만들어요 (아래 suggestQueries → state.sugCache). */
 const SUGGESTIONS = [
   { id:'s-vacuum-overseas', kw:'청소기', word:'해외', canApply:true,
-    cause:'‘청소기’에 해외 직구 기사가 섞여 있어요', title:'제외어 ‘해외’를 추가하면 3개가 빠져요' },
-  { id:'s-monitor-repo', kw:'모니터', canApply:false,
-    cause:'‘모니터’ 뉴스에 업계 동향 기사가 많이 걸러졌어요', title:'repo 설정에서 ‘모니터’를 ‘모니터 할인’으로 바꿔보세요',
-    evidence:['모니터 패널 가격 3개월 연속 하락','글로벌 모니터 출하량, 전년보다 늘어'] }
+    cause:'‘청소기’에 해외 직구 기사가 섞여 있어요', title:'제외어 ‘해외’를 추가하면 3개가 빠져요' }
 ];
 
 /* Prompt API(ai.js)와 Translator API(translator-ko.js)가 둘 다 있어야 판단할 수 있어요. */
@@ -216,8 +236,10 @@ const STORE_KEY = 'update-tracker:v1';
 
 /* ────────────────────────── 상태 ────────────────────────── */
 const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch (e) { return {}; } })();
+let hadSavedKeywords = Array.isArray(saved.keywords);         // 처음 온 브라우저면 keywords.json의 목록으로 시작해요
 const state = {
-  keywords: saved.keywords || DEFAULT_KEYWORDS.slice(),      // 키워드 목록 + 순서
+  keywords: saved.keywords || [],                              // 키워드 목록 + 순서
+  queries: saved.queries || {},                                // { 키워드: Google 뉴스 검색어 } (없으면 키워드 그대로 검색)
   selected: saved.selected || [],                              // 선택한 키워드
   kwSort: saved.kwSort || 'manual',                            // manual | asc | desc
   dealSort: saved.dealSort || 'end',                           // end | start
@@ -225,19 +247,157 @@ const state = {
   aiCache: saved.aiCache || {},                              // { dealId: true(맞음) | false(안 맞음) }
   excludes: saved.excludes || {},                              // { 키워드: [제외어] }
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
+  sugCache: saved.sugCache || {},                              // { '키워드|검색어': { query: 추천 검색어 } | false(추천 없음) }
+  dirty: !!saved.dirty,                                        // 저장소에 아직 저장하지 못한 키워드 변경이 있는지
   // 저장하지 않는 상태
-  llm: 'idle', judged: 0, reapplying: false, dialog: null, flash: null, open: {}, drag: null
+  llm: 'idle', judged: 0, reapplying: false, dialog: null, flash: null, open: {}, drag: null,
+  sync: 'idle',        // idle | saving | collecting | late | error  (GitHub 동기화)
+  syncError: null,
+  ghDialog: null       // GitHub 연결 창 { repo, token, busy, error }
 };
 function persist() {
-  const { keywords, selected, kwSort, dealSort, expanded, aiCache, excludes, dismissed } = state;
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ keywords, selected, kwSort, dealSort, expanded, aiCache, excludes, dismissed })); } catch (e) {}
+  const { keywords, queries, selected, kwSort, dealSort, expanded, aiCache, excludes, dismissed, sugCache, dirty } = state;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ keywords, queries, selected, kwSort, dealSort, expanded, aiCache, excludes, dismissed, sugCache, dirty })); } catch (e) {}
 }
-function set(patch) { Object.assign(state, patch); persist(); render(); }
+function set(patch) { Object.assign(state, patch); noteKeywordChange(); persist(); render(); }
+
+/* ────────────────────────── GitHub 동기화 ──────────────────────────
+ * 화면의 키워드(와 검색어)가 저장소의 keywords.json과 달라지면 잠시 뒤 commit해요.
+ * 그 commit이 수집 workflow를 돌리고, data.json에 새 검색어가 반영되면 화면을 새로 그려요.
+ * 연결하지 않았으면 아무것도 보내지 않고, 키워드는 이 브라우저의 화면 필터로만 써요. */
+let REMOTE = null;          // 저장소의 keywords.json 목록 [{ keyword, query }] (연결했을 때만)
+let syncTimer = null, scheduledSig = null, failedSig = null, syncing = false;
+let pollGen = 0, pollTimer = null;
+
+const queryOf = (k) => state.queries[k] || k;
+const kwList = () => state.keywords.map((k) => ({ keyword: k, query: queryOf(k) }));
+const sig = (list) => JSON.stringify(list.map((x) => [x.keyword, x.query]).sort());   // 순서만 바뀐 건 같은 것으로 봐요
+function toKwList(data) {
+  const out = [];
+  for (const raw of (data && data.keywords) || []) {
+    const keyword = String((raw && raw.keyword) || (typeof raw === 'string' ? raw : '')).trim();
+    if (!keyword || out.some((x) => x.keyword === keyword)) continue;
+    out.push({ keyword, query: String((raw && raw.query) || keyword).trim() });
+  }
+  return out;
+}
+
+function noteKeywordChange() {
+  if (!GH.isConnected() || !REMOTE) return;
+  const now = sig(kwList());
+  state.dirty = now !== sig(REMOTE);
+  if (syncing || now === scheduledSig) return;
+  clearTimeout(syncTimer);
+  scheduledSig = null;
+  if (state.dirty && now !== failedSig) {      // 실패한 내용은 자동으로 다시 보내지 않아요 ("다시 시도하기"로만)
+    scheduledSig = now;
+    syncTimer = setTimeout(pushKeywords, 1500); // 연달아 고치면 한 번에 모아서 저장
+  }
+}
+
+function commitMessage(list) {
+  const before = new Map(REMOTE.map((x) => [x.keyword, x.query]));
+  const parts = [];
+  for (const x of list) {
+    if (!before.has(x.keyword)) parts.push('+' + x.keyword);
+    else if (before.get(x.keyword) !== x.query) parts.push(`${x.keyword} → ${x.query}`);
+  }
+  for (const k of before.keys()) if (!list.some((x) => x.keyword === k)) parts.push('−' + k);
+  return '키워드: ' + parts.slice(0, 5).join(', ') + (parts.length > 5 ? ` 외 ${parts.length - 5}개` : '');
+}
+
+async function pushKeywords() {
+  clearTimeout(syncTimer);
+  scheduledSig = null;
+  if (syncing || !GH.isConnected() || !REMOTE) return;
+  const list = kwList();
+  if (sig(list) === sig(REMOTE)) return;
+  syncing = true;
+  set({ sync: 'saving', syncError: null });
+  try {
+    await GH.saveKeywords(list, commitMessage(list));
+    REMOTE = list;
+    failedSig = null;
+    syncing = false;
+    set({ sync: 'collecting' });   // set → 저장하는 동안 또 바뀌었으면 다시 예약돼요
+    waitForCollect();
+  } catch (e) {
+    failedSig = sig(list);
+    syncing = false;
+    set({ sync: 'error', syncError: e.message });
+  }
+}
+
+// 수집이 끝나 data.json에 지금 검색어가 반영될 때까지 20초마다 확인해요 (최대 5분)
+const collected = () => !!DATA_QUERIES
+  && JSON.stringify([...new Set(kwList().map((x) => x.query))].sort()) === JSON.stringify(DATA_QUERIES.slice().sort());
+function waitForCollect() {
+  clearTimeout(pollTimer);
+  const gen = ++pollGen;
+  const until = Date.now() + 5 * 60000;
+  const tick = async () => {
+    await loadData();
+    if (gen !== pollGen || state.sync !== 'collecting') return;
+    if (collected()) { set({ sync: 'idle' }); return; }
+    if (Date.now() > until) { set({ sync: 'late' }); return; }
+    pollTimer = setTimeout(tick, 20000);
+  };
+  tick();
+}
+
+function stopSync() {
+  clearTimeout(syncTimer);
+  clearTimeout(pollTimer);
+  pollGen++;
+  REMOTE = null;
+  scheduledSig = failedSig = null;
+}
+
+// 저장소(연결했을 때) 또는 페이지의 keywords.json을 읽어 화면 키워드에 반영해요
+async function loadKeywords() {
+  let list = null;
+  if (GH.isConnected()) {
+    try {
+      list = toKwList(await GH.readJson(KEYWORDS_URL));
+    } catch (e) {
+      if (e.status === 404) { list = []; state.dirty = state.keywords.length > 0; }   // 저장소에 아직 파일이 없으면 화면의 키워드로 만들어요
+      else { state.sync = 'error'; state.syncError = e.message; }
+    }
+    if (list) REMOTE = list;
+  }
+  if (!list) {
+    try { list = toKwList(await fetchStatic(KEYWORDS_URL)); } catch (e) { render(); return; }
+  }
+  if (REMOTE && state.dirty) { set({}); return; }   // 저장하지 못한 변경이 남아 있으면 그걸 다시 저장해요
+  const patch = { queries: Object.fromEntries(list.filter((x) => x.query !== x.keyword).map((x) => [x.keyword, x.query])) };
+  if (REMOTE || !hadSavedKeywords) {
+    // 연결돼 있거나 처음 온 브라우저면 keywords.json의 목록을 따라요 (화면에서 정한 순서는 유지)
+    const remote = list.map((x) => x.keyword);
+    patch.keywords = state.keywords.filter((k) => remote.includes(k)).concat(remote.filter((k) => !state.keywords.includes(k)));
+    patch.selected = state.selected.filter((k) => patch.keywords.includes(k));
+    hadSavedKeywords = true;
+  }
+  set(patch);
+}
+
+// 연결 직후: 화면의 키워드가 저장소와 다르면 화면의 키워드를 저장해요
+async function afterConnect() {
+  try {
+    REMOTE = toKwList(await GH.readJson(KEYWORDS_URL));
+  } catch (e) {
+    if (e.status !== 404) throw e;
+    REMOTE = [];
+  }
+  failedSig = null;
+  set({ sync: 'idle', syncError: null });
+  loadData();
+}
 
 /* ────────────────────────── 유틸 ────────────────────────── */
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const num = (d) => { if (!d) return 0; const [m, day] = d.split('.'); return +m * 100 + +day; };
 const obj = (w) => { const c = w.charCodeAt(w.length - 1); return c >= 0xAC00 && c <= 0xD7A3 && (c - 0xAC00) % 28 ? '을' : '를'; };
+const ro = (w) => { const c = w.charCodeAt(w.length - 1); const j = c >= 0xAC00 && c <= 0xD7A3 ? (c - 0xAC00) % 28 : 0; return j && j !== 8 ? '으로' : '로'; };   // 받침이 있으면 '으로' (ㄹ 받침은 '로')
 const icon = {
   x: '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   chev: (up) => `<svg aria-hidden="true" class="chev${up ? ' up' : ''}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`,
@@ -273,6 +433,28 @@ function currentSuggestion() {
     if (!evidence.length) continue;   // 실제 데이터에 근거가 없으면 제안하지 않아요
     return { ...s, evidence: evidence.slice(0, 3) };
   }
+  return querySuggestion();
+}
+
+/* 검색어 제안: LLM이 추천해 둔 검색어(state.sugCache)를 지금 데이터로 다시 확인해서 보여줘요 */
+const sugKey = (kw) => kw + '|' + queryOf(kw);
+const newsOf = (kw) => allDeals().filter((d) => d.kw === kw && d.src === '뉴스' && !isExcluded(d));
+const removedNews = (kw) => newsOf(kw).filter((d) => state.aiCache[d.id] === false);
+function querySuggestion() {
+  for (const kw of state.keywords) {
+    const hit = state.sugCache[sugKey(kw)];
+    if (!hit) continue;
+    const id = `q:${kw}:${hit.query}`;
+    if (state.dismissed.includes(id)) continue;
+    const news = newsOf(kw), removed = removedNews(kw);
+    if (removed.length < 2) continue;
+    return {
+      id, kw, query: hit.query, canApply: GH.isConnected(), needsGithub: !GH.isConnected(),
+      cause: `‘${kw}’ 뉴스 ${news.length}개 중 ${removed.length}개가 관심사와 달랐어요`,
+      title: `검색어를 ‘${hit.query}’${ro(hit.query)} 바꿔서 모을까요?`,
+      evidence: removed.slice(0, 3).map((d) => d.title)
+    };
+  }
   return null;
 }
 
@@ -298,9 +480,12 @@ function renderTagBox() {
   const chips = sortedKeywords().map((k) => {
     const sel = state.selected.includes(k);
     const ex = state.excludes[k] || [];
+    const q = queryOf(k);
+    const qLabel = q === k ? '' : q.startsWith(k + ' ') ? '+' + q.slice(k.length + 1) : '검색: ' + q;
     return `<div class="chip${sel ? ' sel' : ''}${state.flash === k ? ' flash' : ''}${manual ? ' manual' : ''}" data-k="${esc(k)}" ${manual ? 'draggable="true"' : ''}>
       ${manual ? icon.grip : ''}
       <button type="button" class="chip-k" data-act="toggle" aria-pressed="${sel}">${esc(k)}</button>
+      ${qLabel ? `<button type="button" class="chip-ex" data-act="unquery" aria-label="검색어 ${esc(q)}${obj(q)} ${esc(k)}${ro(k)} 되돌리기">${esc(qLabel)}</button>` : ''}
       ${ex.length ? `<button type="button" class="chip-ex" data-act="unexclude" aria-label="제외어 ${esc(ex.join(', '))} 빼기">${ex.map((w) => '−' + esc(w)).join(' ')}</button>` : ''}
       <button type="button" class="chip-x" data-act="delete" aria-label="${esc(k)} 삭제">${icon.x}</button>
     </div>`;
@@ -350,8 +535,9 @@ function renderSuggestion() {
       <ul class="sug-ev">${s.evidence.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
     </div>
     <div class="group">
-      <button type="button" class="btn btn-sec on-surface" data-act="sug-close" data-id="${s.id}">닫기</button>
-      ${s.canApply ? `<button type="button" class="btn btn-sec on-surface" data-act="sug-apply" data-id="${s.id}">적용하기</button>` : ''}
+      <button type="button" class="btn btn-sec on-surface" data-act="sug-close" data-id="${esc(s.id)}">닫기</button>
+      ${s.canApply ? `<button type="button" class="btn btn-sec on-surface" data-act="sug-apply" data-id="${esc(s.id)}">적용하기</button>` : ''}
+      ${s.needsGithub ? `<button type="button" class="btn btn-sec on-surface" data-act="gh-open">GitHub 연결하기</button>` : ''}
     </div>
   </section>`;
 }
@@ -399,8 +585,56 @@ function renderBoard() {
   </section>`;
 }
 
+/* GitHub 연결 상태 한 줄 (헤더). 진행 중일 때만 진행 문구를 보여주고, 끝나면 평소 문구로 돌아가요 */
+const ghLine = document.getElementById('gh-line');
+let ghLineHtml = null;
+function renderGhLine() {
+  const btn = (act, label) => `<button type="button" class="link-btn" data-act="${act}">${label}</button>`;
+  let html;
+  if (!GH.isConnected()) html = `GitHub에 연결하면 이 키워드로 뉴스도 모아요 ${btn('gh-open', 'GitHub 연결하기')}`;
+  else if (state.sync === 'saving') html = '키워드를 저장하고 있어요';
+  else if (state.sync === 'collecting') html = '새 키워드로 소식을 모으고 있어요. 1–2분쯤 걸려요';
+  else if (state.sync === 'late') html = `새 소식이 아직 오지 않았어요. 저장소의 Actions 탭에서 collect가 돌았는지 확인해요 ${btn('gh-check', '다시 확인하기')}`;
+  else if (state.sync === 'error') html = `GitHub에 저장하지 못했어요 · ${esc(state.syncError)} ${btn('gh-retry', '다시 시도하기')} ${btn('gh-off', '연결 끊기')}`;
+  else html = `GitHub 연결됨 · ${esc(GH.repoName())} ${btn('gh-off', '연결 끊기')}`;
+  if (html === ghLineHtml) return;   // 같은 내용이면 다시 그리지 않아요 (버튼 포커스 유지)
+  ghLineHtml = html;
+  ghLine.innerHTML = html;
+}
+
+let dialogKey = '';
 function renderDialog() {
-  if (!state.dialog) { dialogRoot.innerHTML = ''; return; }
+  const g = state.ghDialog;
+  const key = state.dialog ? 'del|' + state.dialog : g ? `gh|${g.busy}|${g.error}` : '';
+  if (key === dialogKey) return;     // 같은 창이면 다시 그리지 않아요 (입력하던 글자 유지)
+  dialogKey = key;
+  if (!key) { dialogRoot.innerHTML = ''; return; }
+  if (!state.dialog) {
+    dialogRoot.innerHTML = `<div class="overlay">
+      <form class="dialog" id="gh-form" role="dialog" aria-modal="true" aria-labelledby="dlg-t" aria-describedby="dlg-d">
+        <div style="display:flex;flex-direction:column;gap:4px">
+          <h2 id="dlg-t">GitHub 저장소에 연결할까요?</h2>
+          <p id="dlg-d">키워드를 바꾸면 저장소의 keywords.json에 저장하고, 그 키워드로 뉴스를 다시 모아요. 토큰은 이 브라우저에만 저장해요</p>
+        </div>
+        <div class="fields">
+          <label class="field">저장소
+            <input name="repo" type="text" autocomplete="off" spellcheck="false" placeholder="owner/repo" value="${esc(g.repo)}">
+          </label>
+          <label class="field">토큰 (이 저장소만, Contents: Read and write)
+            <input name="token" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(g.token)}">
+          </label>
+          ${g.error ? `<p class="field-err" role="alert">${esc(g.error)}</p>` : ''}
+        </div>
+        <div class="btns">
+          <button type="button" class="btn btn-sec" data-act="gh-close">닫기</button>
+          <button type="submit" class="btn btn-sec" ${g.busy ? 'disabled' : ''}>${g.busy ? '확인하고 있어요' : '연결하기'}</button>
+        </div>
+      </form>
+    </div>`;
+    const form = document.getElementById('gh-form');
+    (g.repo ? form.token : form.repo).focus();
+    return;
+  }
   const k = state.dialog;
   dialogRoot.innerHTML = `<div class="overlay" data-act="dialog-close-bg">
     <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dlg-t" aria-describedby="dlg-d">
@@ -444,6 +678,7 @@ function render() {
   }
   updateArrows();
   updateMore();
+  renderGhLine();
   renderDialog();
 }
 
@@ -454,37 +689,40 @@ let running = false;
 function runLlm() {
   if (running) return;
   const pending = allDeals().filter((d) => !(d.id in state.aiCache));
-  if (!pending.length) { set({ llm: 'on' }); return; }   // 이미 판단한 글은 캐시 사용
+  if (!pending.length && !suggestTargets().length) { set({ llm: 'on' }); return; }   // 이미 판단한 글은 캐시 사용
   running = true;
   // 모델 다운로드는 클릭 직후(사용자 활성화가 살아 있을 때)에만 시작돼요 → 어떤 await보다 먼저 호출
   const ready = Promise.all([
     AI.prepare((p) => showAiStatus(`언어 모델 다운로드 ${Math.round(p * 100)}%`)),
     KoTranslate.prepare((p, key) => showAiStatus(`번역 모델(${key}) 다운로드 ${Math.round(p * 100)}%`)),
   ]);
-  set({ llm: 'judging', judged: allDeals().length - pending.length });
+  set(pending.length ? { llm: 'judging', judged: allDeals().length - pending.length } : { llm: 'on' });
   judge(pending, ready);
 }
 
 async function judge(pending, ready) {
   try {
     await ready;
-    showAiStatus('모델 준비 완료 · 판단 중');
-    const interests = await KoTranslate.toEnglish(state.keywords.slice());   // 관심사(키워드)도 영어로
-    const session = await AI.createSession(await AI.loadPrompt('ai/prompt.md', { interests }));   // 판단 기준
-    const schema = await AI.loadSchema('ai/schema.json');                                              // 답 형식
-    for (const d of pending) {
-      try {
-        const [kw, title] = await KoTranslate.toEnglish([d.kw, d.title]);
-        const out = await AI.ask(session, `Keyword: ${kw}\nItem (${d.src === '뉴스' ? 'news headline' : 'deal post'}): ${title}`, schema);
-        state.aiCache[d.id] = !!out.relevant;
-      } catch (e) {
-        console.warn('판단 실패 (숨기지 않고 보여줘요):', d.title, e);
-        state.aiCache[d.id] = true;
+    if (pending.length) {
+      showAiStatus('모델 준비 완료 · 판단 중');
+      const interests = await KoTranslate.toEnglish(state.keywords.slice());   // 관심사(키워드)도 영어로
+      const session = await AI.createSession(await AI.loadPrompt('ai/prompt.md', { interests }));   // 판단 기준
+      const schema = await AI.loadSchema('ai/schema.json');                                              // 답 형식
+      for (const d of pending) {
+        try {
+          const [kw, title] = await KoTranslate.toEnglish([d.kw, d.title]);
+          const out = await AI.ask(session, `Keyword: ${kw}\nItem (${d.src === '뉴스' ? 'news headline' : 'deal post'}): ${title}`, schema);
+          state.aiCache[d.id] = !!out.relevant;
+        } catch (e) {
+          console.warn('판단 실패 (숨기지 않고 보여줘요):', d.title, e);
+          state.aiCache[d.id] = true;
+        }
+        set({ judged: state.judged + 1 });
       }
-      set({ judged: state.judged + 1 });
+      session.destroy();
     }
-    session.destroy();
     set({ llm: 'on', judged: allDeals().length });
+    try { await suggestQueries(); } catch (e) { console.warn('검색어 추천을 건너뛰어요:', e); }   // 에이전트 단계: 결과를 보고 검색어를 제안
     AI.showDiagnosis(aiDiag);
   } catch (e) {
     console.error(e);
@@ -492,6 +730,61 @@ async function judge(pending, ready) {
     showAiStatus('AI 준비 실패: ' + e.message);
   } finally {
     running = false;
+  }
+}
+
+/* ────────────────────────── 검색어 추천 (키워드 개선 에이전트) ──────────────────────────
+ * 관찰: 키워드마다 LLM이 남긴 뉴스와 걸러낸 뉴스 제목을 보여주고
+ * 제안: 검색어에 덧붙일 단어 하나를 추천받아요 (ai/suggest-prompt.md, ai/suggest-schema.json)
+ * 실행: 사용자가 [적용하기]를 누르면 검색어를 바꿔 저장소에 저장 → 다시 수집 (승인 없이는 아무것도 안 바꿔요)
+ * 작은 모델이라 틀릴 수 있어서, 추천받은 단어는 코드로 한 번 더 확인하고 아니면 버려요. */
+const DEAL_WORDS = { discount: '할인', discounts: '할인', sale: '세일', sales: '세일', 'special price': '특가', deal: '특가', deals: '특가', coupon: '쿠폰', 'lowest price': '최저가', event: '행사' };
+const suggestTargets = () => state.keywords.filter((kw) => !(sugKey(kw) in state.sugCache) && removedNews(kw).length >= 2);
+
+// LLM이 준 영어 단어 → 검색어에 붙일 한국어 단어. 쓸 수 없으면 null
+async function toDealWord(en, query, keptTitles) {
+  const clean = String(en || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!clean || clean === 'none') return null;
+  let word = DEAL_WORDS[clean];
+  if (!word) {
+    // 목록에 없는 말은 한국어로 번역한 뒤, LLM이 남긴 글 제목에 실제로 나올 때만 받아들여요
+    word = (await KoTranslate.toKorean(clean)).replace(/[^0-9A-Za-z가-힣 ]/g, '').replace(/\s+/g, ' ').trim();
+    if (!/^[0-9A-Za-z가-힣]{1,8}( [0-9A-Za-z가-힣]{1,8})?$/.test(word)) return null;
+    if (!keptTitles.some((t) => t.includes(norm(word)))) return null;
+  }
+  return norm(query).includes(norm(word)) ? null : word;   // 이미 검색어에 있는 말이면 버려요
+}
+
+async function suggestQueries() {
+  const targets = suggestTargets();
+  if (!targets.length) return;
+  showAiStatus('검색어를 살펴보고 있어요');
+  const session = await AI.createSession(await AI.loadPrompt('ai/suggest-prompt.md', { fallback: AI.DEFAULT_SUGGEST_PROMPT }));
+  const schema = await AI.loadSchema('ai/suggest-schema.json', AI.SUGGEST_SCHEMA);
+  const keptTitles = allDeals().filter((d) => state.aiCache[d.id] === true).map((d) => norm(d.title));
+  const bullets = (titles) => (titles.length ? titles.map((t) => '- ' + t).join('\n') : '- (none)');
+  try {
+    for (const kw of targets) {
+      const key = sugKey(kw), query = queryOf(kw);
+      try {
+        // 한 번에 넣을 수 있는 글자 수가 제한돼 있어서 제목은 5개씩만 보여줘요
+        const kept = newsOf(kw).filter((d) => state.aiCache[d.id] === true).slice(0, 5).map((d) => d.title);
+        const removed = removedNews(kw).slice(0, 5).map((d) => d.title);
+        const [kwEn, queryEn, ...titles] = await KoTranslate.toEnglish([kw, query, ...kept, ...removed]);
+        const out = await AI.ask(session, [
+          `Keyword: ${kwEn}`,
+          `Current search query: ${queryEn}`,
+          `Kept headlines (real deals):\n${bullets(titles.slice(0, kept.length))}`,
+          `Removed headlines (not deals):\n${bullets(titles.slice(kept.length))}`,
+        ].join('\n'), schema);
+        const word = out.change ? await toDealWord(out.add_word, query, keptTitles) : null;
+        set({ sugCache: { ...state.sugCache, [key]: word ? { query: `${query} ${word}` } : false } });
+      } catch (e) {
+        console.warn('검색어 추천 실패 (다음에 다시 물어봐요):', kw, e);
+      }
+    }
+  } finally {
+    session.destroy();
   }
 }
 
@@ -519,6 +812,7 @@ document.addEventListener('click', (e) => {
 
   if (act === 'toggle') set({ selected: state.selected.includes(k) ? state.selected.filter((x) => x !== k) : state.selected.concat(k) });
   else if (act === 'unexclude') { const ex = { ...state.excludes }; delete ex[k]; set({ excludes: ex }); }
+  else if (act === 'unquery') { const q = { ...state.queries }; delete q[k]; set({ queries: q }); }   // 검색어를 키워드 그대로 되돌려요
   else if (act === 'delete') set({ dialog: k });
   else if (act === 'clear') set({ selected: [] });
   else if (act === 'more') set({ expanded: !state.expanded });
@@ -529,15 +823,47 @@ document.addEventListener('click', (e) => {
   else if (act === 'next') document.getElementById('board').scrollBy({ left: 336, behavior: 'smooth' });
   else if (act === 'sug-close') set({ dismissed: state.dismissed.concat(el.dataset.id) });
   else if (act === 'sug-apply') {
-    const s = SUGGESTIONS.find((x) => x.id === el.dataset.id);
-    const ex = { ...state.excludes, [s.kw]: (state.excludes[s.kw] || []).concat(s.word) };
-    set({ excludes: ex, reapplying: true });
-    setTimeout(() => set({ reapplying: false }), 1400);
+    const s = currentSuggestion();
+    if (!s || s.id !== el.dataset.id) return;
+    if (s.query) {
+      set({ queries: { ...state.queries, [s.kw]: s.query } });   // set → keywords.json 저장 → 새 검색어로 다시 수집
+    } else {
+      const ex = { ...state.excludes, [s.kw]: (state.excludes[s.kw] || []).concat(s.word) };
+      set({ excludes: ex, reapplying: true });
+      setTimeout(() => set({ reapplying: false }), 1400);
+    }
   }
   else if (act === 'dialog-close' || (act === 'dialog-close-bg' && e.target === el)) set({ dialog: null });
   else if (act === 'dialog-delete') {
     const d = state.dialog;
-    set({ dialog: null, keywords: state.keywords.filter((x) => x !== d), selected: state.selected.filter((x) => x !== d) });
+    const q = { ...state.queries };
+    delete q[d];
+    set({ dialog: null, keywords: state.keywords.filter((x) => x !== d), selected: state.selected.filter((x) => x !== d), queries: q });
+  }
+  else if (act === 'gh-open') set({ ghDialog: { repo: GH.detectRepo(), token: '', busy: false, error: '' } });
+  else if (act === 'gh-close') set({ ghDialog: null });
+  else if (act === 'gh-off') { GH.disconnect(); stopSync(); set({ sync: 'idle', syncError: null, dirty: false }); }
+  else if (act === 'gh-check') { set({ sync: 'collecting' }); waitForCollect(); }
+  else if (act === 'gh-retry') {
+    failedSig = null;
+    set({ sync: 'idle', syncError: null });   // set → 저장할 변경이 남아 있으면 다시 예약돼요
+    if (!REMOTE) loadKeywords();              // 처음에 저장소를 못 읽었던 경우
+  }
+});
+
+document.addEventListener('submit', async (e) => {
+  if (e.target.id !== 'gh-form') return;
+  e.preventDefault();
+  const repo = e.target.repo.value, token = e.target.token.value;
+  set({ ghDialog: { repo, token, busy: true, error: '' } });
+  try {
+    await GH.connect({ repo, token });
+    await afterConnect();
+    set({ ghDialog: null });
+  } catch (err) {
+    GH.disconnect();
+    stopSync();
+    set({ ghDialog: { repo, token, busy: false, error: err.message } });
   }
 });
 
@@ -578,6 +904,7 @@ window.addEventListener('resize', () => { updateArrows(); updateMore(); });
 document.fonts && document.fonts.ready.then(() => { updateArrows(); updateMore(); });
 
 render();
+loadKeywords();
 loadData();
 AI.showDiagnosis(aiDiag);
 </script>

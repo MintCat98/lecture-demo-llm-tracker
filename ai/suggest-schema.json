@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "change":   { "type": "boolean" },
+    "add_word": { "type": "string" },
+    "reason":   { "type": "string" }
+  },
+  "required": ["change", "add_word", "reason"]
+}
