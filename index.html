@@ -189,7 +189,7 @@ function allDeals() {
     for (const it of ITEMS) {
       if (!norm(it.title).includes(norm(kw))) continue;
       list.push({
-        id: it.id + '|' + kw, kw, src: it.source, title: it.title, url: it.link,
+        id: it.id + '|' + kw, item: it.id, kw, src: it.source, title: it.title, url: it.link,
         start: mmdd(it.published), end: null, ts: it.published || '', similar: []
       });
     }
@@ -610,13 +610,22 @@ function renderBoard() {
       </div>
     </section>`;
   }).join('');
+  // 목록 위 요약: 수집한 글 → 1단계(키워드) 필터를 통과한 글 → 2단계(AI) 필터까지 통과한 글
+  // 같은 글이 여러 키워드에 걸려도 한 번만 세고, 키워드를 골라 보고 있으면 그 키워드만 세요. AI 건수는 AI 필터를 켰을 때만 보여줘요
+  const passed = passedDeals().filter((d) => kws.includes(d.kw));
+  const posts = (list) => new Set(list.map((d) => d.item)).size;
+  const funnel = `수집 ${ITEMS.length}건 → 키워드 ${posts(passed)}건`
+    + (state.llm === 'idle' ? '' : ` → AI ${posts(passed.filter((d) => !isHiddenByLlm(d)))}건`);
   return `<section class="board-wrap" aria-label="할인 소식">
     <div class="row">
-      <div class="select">
-        <select aria-label="소식 정렬" data-act="deal-sort">
-          <option value="end"${state.dealSort === 'end' ? ' selected' : ''}>끝나는 순</option>
-          <option value="start"${state.dealSort === 'start' ? ' selected' : ''}>최근 시작한 순</option>
-        </select>${icon.chev(false).replace('class="chev"', 'class="chev" style="color:#4E5968"')}
+      <div class="group">
+        <div class="select">
+          <select aria-label="소식 정렬" data-act="deal-sort">
+            <option value="end"${state.dealSort === 'end' ? ' selected' : ''}>끝나는 순</option>
+            <option value="start"${state.dealSort === 'start' ? ' selected' : ''}>최근 시작한 순</option>
+          </select>${icon.chev(false).replace('class="chev"', 'class="chev" style="color:#4E5968"')}
+        </div>
+        <p class="note" id="funnel">${funnel}</p>
       </div>
       <div class="group">
         <button type="button" class="btn btn-sec btn-icon" id="prev" data-act="prev" aria-label="이전 키워드">${icon.left}</button>
