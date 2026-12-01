@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:10+09:00",
+  "updated": "2026-12-01T17:34+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,17 +7,173 @@
     "COS 할인",
     "COS"
   ],
-  "errors": [
+  "errors": [],
+  "items": [
     {
-      "source": "뉴스: 닌텐도 스위치 할인",
-      "message": "HTTP Error 429: Too Many Requests"
+      "id": "pp-dff2e04ed6",
+      "source": "뽐뿌",
+      "title": "[네이버] 오다닭 오븐 순살 닭다리살 구이 6종 10+10+10팩 총30팩 스팀 스테이크 (56,900원/무료)",
+      "shop": "네이버",
+      "price": "56,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753159",
+      "published": "2026-12-01T17:30+09:00"
     },
     {
-      "source": "뉴스: SPA 브랜드 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
-  "items": [
+      "id": "pp-cc7131af9b",
+      "source": "뽐뿌",
+      "title": "[롯데온] 낫소 어그 털슬리퍼 (9,890원/무료)",
+      "shop": "롯데온",
+      "price": "9,890원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753158",
+      "published": "2026-12-01T17:26+09:00"
+    },
+    {
+      "id": "pp-41f7046989",
+      "source": "뽐뿌",
+      "title": "[지마켓] 앤드지 겨울용 사방스판 바지 (19,860원/무료)",
+      "shop": "지마켓",
+      "price": "19,860원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753157",
+      "published": "2026-12-01T17:23+09:00"
+    },
+    {
+      "id": "pp-783f1c3ff9",
+      "source": "뽐뿌",
+      "title": "[G마켓] AULA 독거미 F108pro 세이야축 기계식키보드 8000mah(49,800원/무료)",
+      "shop": "G마켓",
+      "price": "49,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753156",
+      "published": "2026-12-01T17:23+09:00"
+    },
+    {
+      "id": "pp-096921ff5d",
+      "source": "뽐뿌",
+      "title": "[우체국쇼핑] 산지직송 제주 황금향 가정용 중소과 2kg (6,930원/무료)",
+      "shop": "우체국쇼핑",
+      "price": "6,930원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753155",
+      "published": "2026-12-01T17:19+09:00"
+    },
+    {
+      "id": "pp-ef96ecb2a3",
+      "source": "뽐뿌",
+      "title": "[지마켓] 파이토 삼백초추출물 골드 6개월분 (12,220원/무료)",
+      "shop": "지마켓",
+      "price": "12,220원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753154",
+      "published": "2026-12-01T17:19+09:00"
+    },
+    {
+      "id": "pp-a120f7509a",
+      "source": "뽐뿌",
+      "title": "[네이버] 더리얼 맥주효모 리투아니아산 500g (8,900원/무배)",
+      "shop": "네이버",
+      "price": "8,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753153",
+      "published": "2026-12-01T17:13+09:00"
+    },
+    {
+      "id": "pp-d9a507e161",
+      "source": "뽐뿌",
+      "title": "[카카오톡] 배수구 세척제 드릴펑 1L 3개 + 2L 1개 (9,900원/무료)",
+      "shop": "카카오톡",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753152",
+      "published": "2026-12-01T17:12+09:00"
+    },
+    {
+      "id": "pp-b8fed18a1c",
+      "source": "뽐뿌",
+      "title": "[지마켓] LOT100 5종 믹스 과일혼합 젤리 1kg 과즙 고함량 낱개포장 (14,930원/무료)",
+      "shop": "지마켓",
+      "price": "14,930원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753151",
+      "published": "2026-12-01T17:11+09:00"
+    },
+    {
+      "id": "pp-7e0554f305",
+      "source": "뽐뿌",
+      "title": "[쿠팡] 고당도 타이벡 제주 감귤 5kg (12,760원/무료)",
+      "shop": "쿠팡",
+      "price": "12,760원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753150",
+      "published": "2026-12-01T17:11+09:00"
+    },
+    {
+      "id": "pp-09e5387b1d",
+      "source": "뽐뿌",
+      "title": "[신세계몰] K2 트리니티 G900 어반 고어텍스 헝가리 구스다운 KMW25531 (443,732원/무료)",
+      "shop": "신세계몰",
+      "price": "443,732원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753149",
+      "published": "2026-12-01T17:10+09:00"
+    },
+    {
+      "id": "pp-e5be55e2a5",
+      "source": "뽐뿌",
+      "title": "[카카오] 닥터효 유기농 양배추즙 150ml 20팩 (27,900원/무료)",
+      "shop": "카카오",
+      "price": "27,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753148",
+      "published": "2026-12-01T17:10+09:00"
+    },
+    {
+      "id": "pp-4adee26be8",
+      "source": "뽐뿌",
+      "title": "[롯데온] 사조대림 진한어묵탕 가쓰오맛 360g 5개+5개 (17,290원/무료)",
+      "shop": "롯데온",
+      "price": "17,290원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753147",
+      "published": "2026-12-01T17:10+09:00"
+    },
+    {
+      "id": "pp-46db005fcb",
+      "source": "뽐뿌",
+      "title": "[카카오] 브리츠 최신 6.0 블루투스 오픈형 이어링 이어폰 (29,900원/무료)",
+      "shop": "카카오",
+      "price": "29,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753146",
+      "published": "2026-12-01T17:09+09:00"
+    },
+    {
+      "id": "pp-6ec24914f8",
+      "source": "뽐뿌",
+      "title": "[11번가] 산과들에 윤서의달밤 30g 30봉 (카할가13,950원/무료)",
+      "shop": "11번가",
+      "price": "카할가13,950원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753145",
+      "published": "2026-12-01T17:07+09:00"
+    },
     {
       "id": "pp-8d0287a25a",
       "source": "뽐뿌",
@@ -371,6 +527,17 @@
       "published": "2026-11-29T16:03+09:00"
     },
     {
+      "id": "gn-522435a80e",
+      "source": "뉴스",
+      "title": "gomu on X: \"Loviewer 나 여기서 기다려요!! #데못죽 #cos\"",
+      "shop": "Howl.Link",
+      "price": "",
+      "category": "COS",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhY1lZUlRxQ202aGpzUHlKUTI1MTZ0Rm1jM0NZMmxJeVA2NHEyV1Nyb00tOVd2UWN3ZEpF?oc=5",
+      "published": "2026-11-28T22:48+09:00"
+    },
+    {
       "id": "gn-e9f50c91dc",
       "source": "뉴스",
       "title": "스위치 2 마리오 카트 월드 번들 출시: 닌텐도 블랙 프라이데이 특가 499.99달러",
@@ -402,6 +569,17 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MX1dzajB0dmZhRFgyT1E4TVc1dlZpV2gxWjZYaHIyUC02QVdDc3A5dzU5aFpUYlNKX2UtZWMtOG5nQ1ptSGQtYUw1YXVpUFFDYVBLRHl5dUc0TUVxejhfeVlfRmFxR1NUUnViMmRqT1dqTmRDdUJj?oc=5",
       "published": "2026-11-25T19:37+09:00"
+    },
+    {
+      "id": "gn-7e455342c0",
+      "source": "뉴스",
+      "title": "COS, 향수 라인업 확대…고체 향수 첫선",
+      "shop": "한국섬유신문",
+      "price": "",
+      "category": "COS",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NNVJXYmU4alJMYTJPU0RVSnlPZE1CdjlaTzBLMUc0bm5HNGk3bFRWQ0NUbE1TdzFaSWJiaXdoQWgyQmRyeUs2ODdmeVlyN0M1R0l0OXoxRFVQMmQ0WGtvcVUtVmJoSWpR?oc=5",
+      "published": "2026-11-25T10:27+09:00"
     }
   ]
 }
