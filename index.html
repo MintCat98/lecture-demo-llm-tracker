@@ -28,10 +28,21 @@
 </main>
 <div id="dialog-root"></div>
 
-<!-- 번역(한↔영), on-device LLM 준비·진단, GitHub 저장소 연결, 그리고 메인 스크립트. 이 순서대로 불러와야 해요 -->
+<!-- 도우미: 번역(한↔영), on-device LLM 준비·진단, GitHub 저장소 연결 → 전역 KoTranslate, AI, GH -->
 <script src="js/translator-ko.js"></script>
 <script src="js/ai.js"></script>
 <script src="js/github.js"></script>
-<script src="js/app.js"></script>
+
+<!-- 앱: 기능별로 나눈 파일. 뒤 파일이 앞 파일의 이름을 쓰므로 이 순서대로 불러와야 해요 -->
+<script src="js/app/util.js"></script>     <!-- 글자 다루는 작은 함수 -->
+<script src="js/app/state.js"></script>    <!-- 상태와 set() -->
+<script src="js/app/data.js"></script>     <!-- data.json 읽기 -->
+<script src="js/app/filter.js"></script>   <!-- 1단계(키워드) 필터와 검색어 -->
+<script src="js/app/sync.js"></script>     <!-- keywords.json을 GitHub과 맞추기 -->
+<script src="js/app/judge.js"></script>    <!-- 2단계(AI) 필터 -->
+<script src="js/app/suggest.js"></script>  <!-- AI의 필터 추천 -->
+<script src="js/app/render.js"></script>   <!-- 화면 그리기 -->
+<script src="js/app/events.js"></script>   <!-- 입력·클릭·드래그 -->
+<script src="js/app/main.js"></script>     <!-- 시작 -->
 </body>
 </html>
