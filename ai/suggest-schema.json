@@ -1,9 +1,0 @@
-{
-  "type": "object",
-  "properties": {
-    "add_word":     { "type": "string" },
-    "exclude_word": { "type": "string" },
-    "reason":       { "type": "string" }
-  },
-  "required": ["add_word", "exclude_word", "reason"]
-}

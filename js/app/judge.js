@@ -6,7 +6,6 @@
  *   runLlm()            "관심사에 맞는 글만 보기"를 눌렀을 때 (모델 준비 → judge)
  *   verdict(id)         저장된 판단 결과 true | false | undefined
  *   isHiddenByLlm(d)    AI 필터가 켜져 있고 안 맞는다고 판단한 글인지
- *   removedNews(kw)     그 키워드에서 AI가 걸러낸 뉴스
  */
 /* Prompt API(ai.js)와 Translator API(translator-ko.js)가 둘 다 있어야 판단할 수 있어요. */
 const LLM_SUPPORTED = AI.isSupported() && KoTranslate.isSupported();
@@ -19,8 +18,6 @@ function verdict(id) {
   return v && typeof v === 'object' && v.hash === promptHash ? v.ok : undefined;
 }
 function isHiddenByLlm(d) { return state.llm !== 'idle' && verdict(d.id) === false; }
-
-const removedNews = (kw) => newsOf(kw).filter((d) => verdict(d.id) === false);
 
 const aiDiag = document.getElementById('ai-diag');
 const showAiStatus = (msg) => { aiDiag.textContent = msg; };
@@ -65,9 +62,6 @@ async function judge(ready) {
       session.destroy();
     }
     set({ llm: 'on', judged: passed.length });
-    if (suggestTargets().length) {
-      try { await ready; await suggestFilters(); } catch (e) { console.warn('필터 추천을 건너뛰어요:', e); }   // 에이전트 단계: 결과를 보고 1단계 필터를 제안
-    }
     await AI.showDiagnosis(aiDiag);
     aiDiag.textContent += ` · ${counts}`;
   } catch (e) {

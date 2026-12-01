@@ -6,7 +6,7 @@
  *
  *   allDeals()                  키워드 × 글 → 카드 목록 (키워드가 제목에 있는 글)
  *   isExcluded(d)               그 키워드의 제외어에 걸리는지
- *   passedDeals(), passedOf(kw), newsOf(kw)   1단계 필터를 통과한 글
+ *   passedDeals(), passedOf(kw)   1단계 필터를 통과한 글
  *   baseQuery(k), queryOf(k)    필터 → 검색어
  *   splitQuery(keyword, query)  검색어 → 필터
  */
@@ -34,7 +34,6 @@ function isExcluded(d) { return (state.excludes[d.kw] || []).some((w) => norm(d.
 
 const passedDeals = () => allDeals().filter((d) => !isExcluded(d));                 // 1단계(키워드) 필터를 통과한 글: 키워드가 제목에 있고 제외어는 없음
 const passedOf = (kw) => passedDeals().filter((d) => d.kw === kw);                  // 그중 한 키워드의 글
-const newsOf = (kw) => passedOf(kw).filter((d) => d.src === '뉴스');
 
 // 1단계(키워드) 필터 → Google 뉴스 검색어. 예: 키워드 '모니터', 포함어 '할인', 제외어 '해외' → '모니터 할인 -해외'
 const baseQuery = (k) => state.queries[k] || k;                                                         // 키워드 + 포함어

@@ -38,17 +38,6 @@ document.addEventListener('click', (e) => {
   else if (act === 'similar') { state.open[el.dataset.id] = !state.open[el.dataset.id]; render(); }
   else if (act === 'prev') document.getElementById('board').scrollBy({ left: -336, behavior: 'smooth' });
   else if (act === 'next') document.getElementById('board').scrollBy({ left: 336, behavior: 'smooth' });
-  else if (act === 'sug-close') set({ dismissed: state.dismissed.concat(el.dataset.id) });
-  else if (act === 'sug-apply') {
-    const s = currentSuggestion();
-    if (!s || s.id !== el.dataset.id) return;
-    const rest = sugOf(s.kw);
-    // 필터를 고치면 검색어가 바뀌어요 → set이 keywords.json에 저장하고, 다음 정기 수집 때 그 검색어로 모아요
-    if (s.exclude) state.excludes = { ...state.excludes, [s.kw]: (state.excludes[s.kw] || []).concat(s.exclude) };
-    else state.queries = { ...state.queries, [s.kw]: s.query };
-    // 같은 키워드에 남은 제안(포함어 또는 제외어)은 바뀐 검색어 밑으로 옮겨 둬요
-    set({ sugCache: { ...state.sugCache, [sugKey(s.kw)]: s.exclude ? { add: rest.add, exclude: null } : { add: null, exclude: rest.exclude } } });
-  }
   else if (act === 'dialog-close' || (act === 'dialog-close-bg' && e.target === el)) set({ dialog: null });
   else if (act === 'dialog-delete') {
     const d = state.dialog;

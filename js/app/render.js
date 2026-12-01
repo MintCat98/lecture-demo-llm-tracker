@@ -1,7 +1,7 @@
 /*
  * 화면 그리기: state와 데이터를 HTML로 바꿔요. 모양 규칙은 docs/DESIGN.md, 스타일은 css/style.css.
  *
- *   render()                    전체 다시 그리기 (set()이 불러요): 태그 박스 → 제안 → 칸반 보드 → GitHub 한 줄 → 창
+ *   render()                    전체 다시 그리기 (set()이 불러요): 태그 박스 → 칸반 보드 → GitHub 한 줄 → 창
  *   updateLast()                "마지막 수집: n분 전"
  *   sortedKeywords(), dealsFor(kw)   화면에 보여줄 순서대로 고른 키워드와 글
  */
@@ -88,23 +88,6 @@ function renderTagBox() {
         ${state.selected.length ? `<button type="button" class="btn btn-sec on-surface" data-act="clear">선택 풀기</button>` : ''}
       </div>
       <div class="group end">${right}</div>
-    </div>
-  </section>`;
-}
-
-function renderSuggestion() {
-  const s = currentSuggestion();
-  if (!s) return '';
-  return `<section class="sug" aria-label="키워드 개선 제안">
-    <div class="sug-body">
-      <p class="sug-cause">${esc(s.cause)}</p>
-      <p class="sug-title">${esc(s.title)}</p>
-      <ul class="sug-ev">${s.evidence.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
-    </div>
-    <div class="group">
-      <button type="button" class="btn btn-sec on-surface" data-act="sug-close" data-id="${esc(s.id)}">닫기</button>
-      ${s.canApply ? `<button type="button" class="btn btn-sec on-surface" data-act="sug-apply" data-id="${esc(s.id)}">적용하기</button>` : ''}
-      ${s.needsGithub ? `<button type="button" class="btn btn-sec on-surface" data-act="gh-open">GitHub 연결하기</button>` : ''}
     </div>
   </section>`;
 }
@@ -244,7 +227,7 @@ function updateMore() {
 function render() {
   const oldBoard = document.getElementById('board');
   const scroll = oldBoard ? oldBoard.scrollLeft : 0;
-  app.innerHTML = renderTagBox() + renderSuggestion() + renderBoard();
+  app.innerHTML = renderTagBox() + renderBoard();
   const board = document.getElementById('board');
   if (board) {
     board.style.scrollBehavior = 'auto';
