@@ -35,6 +35,7 @@ document.addEventListener('click', (e) => {
   else if (act === 'more') set({ expanded: !state.expanded });
   else if (act === 'llm-on') runLlm();
   else if (act === 'agent-run') runAgent();
+  else if (act === 'agent-auto') set({ agentAuto: !state.agentAuto });   // 켜고 끈 값은 저장돼요. 이미 승인을 기다리는 제안에는 영향이 없어요
   else if (act === 'agent-approve') agentApprove();
   else if (act === 'agent-decline') agentDecline();
   else if (act === 'agent-close') set({ agent: null });

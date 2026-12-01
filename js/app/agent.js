@@ -5,6 +5,7 @@
  *   관찰: 키워드 → AI 판단을 돌린 뒤 점수, 깔때기 숫자, 틀린 글 제목을 모아요 (agentObserve)
  *   판단: AgentLoop.suggest()가 행동 하나를 골라요 — 제외어 추가(add_exclude) 또는 멈춤(stop)
  *   승인: 사용자가 [승인하기]를 눌러야만 필터를 고쳐요
+ *         "자동 승인"을 켜 두면(state.agentAuto) 기다리지 않고 바로 고쳐요. 그래도 agent-loop.js의 검사에서 버린 제안은 넣지 않아요
  *   실행: 그 단어를 제외어에 넣고 키워드 → AI 판단을 다시 돌려요
  *   반복: 다시 관찰해서, 점수가 9/10 이상이거나 3번을 채웠거나 행동이 stop이면 멈추고 아니면 다음 회차로 가요
  *   기록: 회차마다 고른 행동, 이유, 점수 변화를 state.agent.log에 남겨서 화면에 보여줘요
@@ -19,7 +20,7 @@ const AGENT_GOAL = 9;         // 점수가 이 이상이면 멈춰요 (10점 만
 const AGENT_MAX_ROUNDS = 3;   // 행동을 고르는 횟수의 상한
 const agentActive = () => !!state.agent && !['done', 'error'].includes(state.agent.status);   // 에이전트가 돌고 있거나 승인을 기다리는 중
 const agentPatch = (patch) => set({ agent: { ...state.agent, ...patch } });
-// 기록 한 줄: 몇 회차에 무슨 행동을 왜 골랐고, 어떻게 됐고(승인·거절·버림·멈춤), 점수가 어떻게 바뀌었는지
+// 기록 한 줄: 몇 회차에 무슨 행동을 왜 골랐고, 어떻게 됐고(승인·자동 승인·거절·버림·멈춤), 점수가 어떻게 바뀌었는지
 // after가 null이면 "다시 판단한 뒤의 점수를 아직 모름" → 다음 관찰 때 채워요
 const agentEntry = (round, step, score, result, extra = {}) =>
   ({ round, action: step.action, value: step.value, reason: step.reason, result, before: score.match, after: score.match, ...extra });
@@ -79,14 +80,15 @@ async function agentNext(ready) {
       return agentNext(ready);
     }
     agentPatch({ status: 'proposal', step });   // 승인을 기다려요
+    if (state.agentAuto) agentApprove('자동 승인');   // 자동 승인 모드: 기다리지 않고 바로 적용
   } catch (e) {
     console.error(e);
     agentPatch({ status: 'error', error: e.message });
   }
 }
 
-// [승인하기]: 그 단어를 제외어에 넣고 키워드 → AI 판단을 다시 돌린 뒤 다음 회차로
-function agentApprove() {
+// [승인하기] 또는 자동 승인: 그 단어를 제외어에 넣고 키워드 → AI 판단을 다시 돌린 뒤 다음 회차로
+function agentApprove(result = '승인') {
   const a = state.agent;
   if (!a || a.status !== 'proposal') return;
   const word = a.step.value.trim().replace(/\s+/g, ' ');
@@ -97,7 +99,7 @@ function agentApprove() {
   for (const kw of targets.length ? targets : state.keywords) {
     if (!(excludes[kw] || []).some((w) => norm(w) === norm(word))) excludes[kw] = (excludes[kw] || []).concat(word);
   }
-  set({ excludes, agent: { ...a, status: 'applying', log: a.log.concat(agentEntry(a.round, a.step, a.obs.score, '승인', { after: null })) } });
+  set({ excludes, agent: { ...a, status: 'applying', log: a.log.concat(agentEntry(a.round, a.step, a.obs.score, result, { after: null })) } });
   agentNext(Promise.resolve());
 }
 

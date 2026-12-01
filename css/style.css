@@ -80,6 +80,12 @@ h1 { margin: 0; font-family: 'Pretendard', 'Noto Sans KR', sans-serif; font-size
 .note { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
 .empty-kw { margin: 0; padding: 8px 0; text-align: center; font-size: 15px; line-height: 1.6; color: var(--muted); }
 
+.switch { display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 4px; border: 0; background: transparent; color: var(--ink); font-size: 15px; line-height: 1.6; }
+.switch-track { width: 36px; height: 20px; padding: 2px; border-radius: 8px; background: var(--bg); transition: background-color .15s; }
+.switch-knob { display: block; width: 16px; height: 16px; border-radius: 6px; background: var(--subtle); }
+.switch[aria-checked="true"] .switch-track { background: var(--ink); }
+.switch[aria-checked="true"] .switch-knob { margin-left: 16px; background: var(--bg); }
+
 .agent { background: var(--surface); border-radius: 16px; padding: 20px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
 .agent-body { display: flex; flex-direction: column; gap: 4px; flex: 1 1 480px; min-width: 0; }
 .agent-head { margin: 0; font-size: 15px; line-height: 1.6; }

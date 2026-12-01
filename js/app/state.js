@@ -18,6 +18,7 @@ const state = {
   expanded: !!saved.expanded,                                  // 태그 박스 펼침
   aiCache: saved.aiCache || {},                              // AI 판단 결과 { '글id|키워드': { ok: true(맞음) | false(안 맞음), hash: 판단할 때 쓴 prompt.md의 해시 } }
   excludes: saved.excludes || {},                              // 1단계 필터의 제외어 { 키워드: [제외어] }
+  agentAuto: !!saved.agentAuto,                                // 에이전트 자동 승인 모드 (켜면 승인 버튼을 기다리지 않아요)
   dirty: !!saved.dirty,                                        // 저장소에 아직 저장하지 못한 키워드 변경이 있는지
   // 저장하지 않는 상태
   llm: 'idle', judged: 0, dialog: null, flash: null, open: {}, drag: null,
@@ -27,7 +28,7 @@ const state = {
   agent: null          // 키워드 개선 에이전트의 진행 상황 (agent.js). 돌리지 않았으면 null
 };
 function persist() {
-  const { keywords, queries, selected, kwSort, dealSort, expanded, aiCache, excludes, dirty } = state;
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ keywords, queries, selected, kwSort, dealSort, expanded, aiCache, excludes, dirty })); } catch (e) {}
+  const { keywords, queries, selected, kwSort, dealSort, expanded, aiCache, excludes, agentAuto, dirty } = state;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ keywords, queries, selected, kwSort, dealSort, expanded, aiCache, excludes, agentAuto, dirty })); } catch (e) {}
 }
 function set(patch) { Object.assign(state, patch); noteKeywordChange(); persist(); render(); }

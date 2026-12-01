@@ -68,6 +68,7 @@ function renderTagBox() {
   if (!LLM_SUPPORTED) {
     right += `<p class="note">Chrome에서 열면 관심사에 맞는 글만 골라볼 수 있어요</p>`;
   } else {
+    right += `<button type="button" class="switch" role="switch" aria-checked="${state.agentAuto}" data-act="agent-auto">자동 승인<span class="switch-track"><span class="switch-knob"></span></span></button>`;
     right += `<button type="button" class="btn btn-sec on-surface" data-act="agent-run" ${agentActive() || state.llm === 'judging' ? 'disabled' : ''}>에이전트 실행</button>`;
     right += state.llm === 'on'
       ? `<button type="button" class="btn btn-sec on-surface" data-act="llm-off">모든 글 보기</button>`

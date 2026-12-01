@@ -299,6 +299,7 @@ Korean copy follows Toss's voice & tone guidelines.
   - Log (`body-sm`): one entry per round with the action, the outcome (승인 / 거절 / 버림 / 멈춤), the score change and the reason — "2회차 · add_exclude '출시' · 승인 · 점수 2/10 → 4/10".
   - Buttons: [거절하기] on the left, [승인하기] on the right while a proposal is waiting; [닫기] once the run has stopped. All `button-secondary`.
 - Nothing changes without [승인하기]. Approving adds the exclusion word, hides matching posts right away, and reruns keyword → AI judgment.
+- **자동 승인** switch (`role="switch"`, label + track) sits to the left of 에이전트 실행. Off by default; the choice is persisted. When on, a proposal that passed the agent's own check is applied without waiting and logged as "자동 승인". The track is `background` when off and ink when on — never mint. Turning it on does not approve a proposal that is already waiting.
 - The run stops when the score is 9/10 or higher, after 3 rounds, or when the agent chooses stop. The stop reason replaces the current step: "3번을 채워서 멈췄어요".
 - Applied exclusion words appear in small text inside the tag chip: `청소기 −해외` (`label-md`, `on-surface-subtle`). Clicking it removes just the exclusion word.
 - Include words set in `keywords.json` appear the same way: `모니터 +특가 −해외`. Clicking `+특가` resets the query to the keyword. Together they are the keyword's stage-1 filter, and the search query is generated from it (`모니터 특가 -해외`).
@@ -328,6 +329,7 @@ Persist the following in browser storage (localStorage) so they survive closing 
 | Tag box expanded | More/Less state |
 | LLM filter results | Per post + keyword: the verdict and the hash of `prompt.md` it was judged with (so the same post isn't judged twice, and everything is judged again after the prompt changes) |
 | Approved exclusion words | Per-keyword exclusion list (also part of the search query in `keywords.json` when connected) |
+| Agent auto-approve | On/off |
 
 ## Do's and Don'ts
 
