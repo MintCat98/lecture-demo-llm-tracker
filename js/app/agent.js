@@ -6,6 +6,7 @@
  *   판단: AgentLoop.suggest()가 행동 하나를 골라요 — 제외어 추가(add_exclude) 또는 멈춤(stop)
  *   승인: 사용자가 [승인하기]를 눌러야만 필터를 고쳐요
  *   실행: 그 단어를 제외어에 넣고 키워드 → AI 판단을 다시 돌려요
+ *   반복: 다시 관찰해서, 점수가 9/10 이상이거나 3번을 채웠거나 행동이 stop이면 멈추고 아니면 다음 회차로 가요
  *
  * 정답지가 따로 없어서 AI 판단을 기준으로 삼아요.
  *   점수        = 1단계(키워드) 필터를 통과한 글 가운데 AI가 남긴 글의 비율 (10점 만점, 내림)
@@ -13,6 +14,8 @@
  *   지키는 글    = AI가 남긴 글 (제외어가 이 글까지 지우면 안 돼요)
  * 그래서 이 점수는 "키워드 필터가 AI 판단과 얼마나 맞는지"예요. AI 판단이 틀리면 점수도 그쪽으로 끌려가요.
  */
+const AGENT_GOAL = 9;         // 점수가 이 이상이면 멈춰요 (10점 만점)
+const AGENT_MAX_ROUNDS = 3;   // 행동을 고르는 횟수의 상한
 const agentActive = () => !!state.agent && !['done', 'error'].includes(state.agent.status);   // 에이전트가 돌고 있거나 승인을 기다리는 중
 const agentPatch = (patch) => set({ agent: { ...state.agent, ...patch } });
 
@@ -36,35 +39,48 @@ function agentObserve() {
 function runAgent() {
   if (running || agentActive()) return;
   const ready = prepareModels();   // 클릭 직후에 불러야 해요 (agent-loop.js도 준비된 모델을 써요)
-  set({ agent: { status: 'judging', obs: null, step: null, after: null, result: '', error: '' } });
-  agentDecide(ready);
+  set({ agent: { status: 'judging', round: 0, start: null, obs: null, step: null, declined: [], result: '', error: '' } });
+  agentNext(ready);
 }
 
-// 관찰 → 판단: 지금 상태를 agent-loop.js에 넘기고, 고른 행동을 받아요
-async function agentDecide(ready) {
+// 한 회차: 실행(키워드 → AI 판단) → 관찰 → 멈출지 확인 → 판단(agent-loop.js)
+async function agentNext(ready) {
   try {
     await judgeAll(ready);   // 키워드 → AI 판단 (저장된 결과가 있는 글은 다시 묻지 않아요)
     await ready;             // 저장된 결과만으로 끝났어도, 행동을 고르려면 모델이 있어야 해요
     const obs = agentObserve();
-    agentPatch({ status: 'thinking', obs });
-    const step = await AgentLoop.suggest({
+    const a = state.agent;
+    const start = a.start || obs;   // 처음 점수 (끝났을 때 얼마나 올랐는지 보여주려고)
+    const stop = (result, step = null) => agentPatch({ status: 'done', start, obs, step, result });
+    // 멈출 조건 1, 2: 목표 점수에 닿았거나 횟수를 다 썼을 때
+    if (obs.score.match >= AGENT_GOAL) return stop(`점수가 ${obs.score.match}/10이라서 멈췄어요`);
+    if (a.round >= AGENT_MAX_ROUNDS) return stop(`${AGENT_MAX_ROUNDS}번을 채워서 멈췄어요`);
+
+    agentPatch({ status: 'thinking', round: a.round + 1, start, obs, step: null });
+    let step = await AgentLoop.suggest({
       keywords: state.keywords.slice(),
-      excludes: [...new Set(Object.values(state.excludes).flat())],
+      excludes: [...new Set([...Object.values(state.excludes).flat(), ...a.declined])],   // 거절한 단어도 알려 줘서 다시 고르지 않게 해요
       wrong: obs.wrong,
       keep: obs.keep,
       score: obs.score,
       counts: obs.counts,
     });
-    if (step.action === 'add_exclude' && !step.rejected) agentPatch({ status: 'proposal', step });   // 승인을 기다려요
-    else agentPatch({ status: 'done', step, result: step.rejected ? '쓸 수 없는 제안이라 버렸어요' : '에이전트가 멈추기를 골랐어요' });
+    // 멈출 조건 3: 에이전트가 stop을 골랐을 때
+    if (step.action !== 'add_exclude') return stop('에이전트가 멈추기를 골랐어요', step);
+    if (step.rejected) {     // 하네스 검사에서 버린 제안: 제외어에 넣지 않고 다음 회차로
+      if (a.declined.some((w) => norm(w) === norm(step.value))) step = { ...step, why: '앞에서 거절한 단어예요' };
+      agentPatch({ step });
+      return agentNext(ready);
+    }
+    agentPatch({ status: 'proposal', step });   // 승인을 기다려요
   } catch (e) {
     console.error(e);
     agentPatch({ status: 'error', error: e.message });
   }
 }
 
-// [승인하기]: 그 단어를 제외어에 넣고 키워드 → AI 판단을 다시 돌려요
-async function agentApprove() {
+// [승인하기]: 그 단어를 제외어에 넣고 키워드 → AI 판단을 다시 돌린 뒤 다음 회차로
+function agentApprove() {
   const a = state.agent;
   if (!a || a.status !== 'proposal') return;
   const word = a.step.value.trim().replace(/\s+/g, ' ');
@@ -76,18 +92,13 @@ async function agentApprove() {
     if (!(excludes[kw] || []).some((w) => norm(w) === norm(word))) excludes[kw] = (excludes[kw] || []).concat(word);
   }
   set({ excludes, agent: { ...a, status: 'applying' } });
-  try {
-    await judgeAll(Promise.resolve());
-    agentPatch({ status: 'done', after: agentObserve(), result: `제외어 ‘${word}’${obj(word)} 넣고 다시 판단했어요` });
-  } catch (e) {
-    console.error(e);
-    agentPatch({ status: 'error', error: e.message });
-  }
+  agentNext(Promise.resolve());
 }
 
-// [거절하기]: 아무것도 바꾸지 않아요
+// [거절하기]: 아무것도 바꾸지 않고 다음 회차로 (같은 단어는 다시 받지 않아요)
 function agentDecline() {
   const a = state.agent;
   if (!a || a.status !== 'proposal') return;
-  agentPatch({ status: 'done', result: '거절해서 아무것도 바꾸지 않았어요' });
+  set({ agent: { ...a, status: 'judging', declined: a.declined.concat(a.step.value) } });
+  agentNext(Promise.resolve());
 }

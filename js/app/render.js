@@ -99,9 +99,9 @@ function renderAgent() {
   if (!a) return '';
   const s = a.step;
   const scoreOf = (o) => `${o.score.match}/${o.score.total}`;
-  const now = a.after || a.obs;
-  const head = '에이전트' + (now
-    ? ` · 점수 ${a.after ? `${scoreOf(a.obs)} → ${scoreOf(a.after)}` : scoreOf(now)} (키워드 ${now.counts.keyword}건 중 AI가 남긴 글 ${now.counts.ai}건)`
+  const now = a.obs;
+  const head = (a.round ? `에이전트 ${a.round}/${AGENT_MAX_ROUNDS}회차` : '에이전트') + (now
+    ? ` · 점수 ${scoreOf(a.start) !== scoreOf(now) ? `${scoreOf(a.start)} → ` : ''}${scoreOf(now)} (키워드 ${now.counts.keyword}건 중 AI가 남긴 글 ${now.counts.ai}건)`
     : '');
   const btn = (act, label) => `<button type="button" class="btn btn-sec on-surface" data-act="${act}">${label}</button>`;
   let title = a.result, evidence = [], buttons = btn('agent-close', '닫기');
