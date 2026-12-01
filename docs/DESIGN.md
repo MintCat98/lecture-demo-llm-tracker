@@ -324,7 +324,7 @@ Persist the following in browser storage (localStorage) so they survive closing 
 | Keyword sort mode | A–Z ↑/↓, manual |
 | Deal sort mode | End date ↑, start date ↓ |
 | Tag box expanded | More/Less state |
-| LLM filter results | Per-keyword cache (so the same post isn't judged twice) |
+| LLM filter results | Per post + keyword: the verdict and the hash of `prompt.md` it was judged with (so the same post isn't judged twice, and everything is judged again after the prompt changes) |
 | Approved exclusion words | Per-keyword exclusion list |
 | Dismissed suggestions | So the same suggestion doesn't reappear |
 
