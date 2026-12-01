@@ -41,3 +41,5 @@ coverage/
 # Python
 __pycache__/
 *.pyc
+
+ACCESS_TOKEN
