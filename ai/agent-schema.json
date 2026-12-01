@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "action": { "type": "string", "enum": ["add_exclude", "stop"] },
+    "value": { "type": "string" },
+    "reason": { "type": "string" }
+  },
+  "required": ["action", "value", "reason"]
+}
