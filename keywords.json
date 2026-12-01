@@ -11,6 +11,10 @@
     {
       "keyword": "COS 할인",
       "query": "COS 할인"
+    },
+    {
+      "keyword": "COS",
+      "query": "COS"
     }
   ]
 }
