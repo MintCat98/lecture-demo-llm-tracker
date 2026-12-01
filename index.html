@@ -244,7 +244,7 @@ const state = {
   kwSort: saved.kwSort || 'manual',                            // manual | asc | desc
   dealSort: saved.dealSort || 'end',                           // end | start
   expanded: !!saved.expanded,                                  // 태그 박스 펼침
-  aiCache: saved.aiCache || {},                              // { dealId: true(맞음) | false(안 맞음) }
+  aiCache: saved.aiCache || {},                              // AI 판단 결과 { '글id|키워드': { ok: true(맞음) | false(안 맞음), hash: 판단할 때 쓴 prompt.md의 해시 } }
   excludes: saved.excludes || {},                              // { 키워드: [제외어] }
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
   sugCache: saved.sugCache || {},                              // { '키워드|검색어': { query: 추천 검색어 } | false(추천 없음) }
@@ -421,7 +421,18 @@ function sortedKeywords() {
   return list;
 }
 function isExcluded(d) { return (state.excludes[d.kw] || []).some((w) => d.title.includes(w)); }
-function isHiddenByLlm(d) { return state.llm !== 'idle' && state.aiCache[d.id] === false; }
+// 글을 짧은 지문(해시)으로 바꿔요 (FNV-1a 32비트). 내용이 한 글자만 달라도 값이 달라져서, prompt.md를 고쳤는지 알 수 있어요
+function hashText(text) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) { h ^= text.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+  return (h >>> 0).toString(16).padStart(8, '0');
+}
+// 저장된 판단 결과: true(맞음) | false(안 맞음) | undefined(저장된 결과 없음)
+function verdict(id) {
+  const v = state.aiCache[id];
+  return v && typeof v === 'object' ? v.ok : undefined;   // 해시 없이 저장된 예전 결과(true/false)는 없는 것으로 봐요
+}
+function isHiddenByLlm(d) { return state.llm !== 'idle' && verdict(d.id) === false; }
 function dealsFor(kw) {
   const items = allDeals().filter((d) => d.kw === kw && !isExcluded(d) && !isHiddenByLlm(d));
   const newer = (a, b) => (b.ts || '').localeCompare(a.ts || '');   // 최신 글이 위로
@@ -447,7 +458,7 @@ function currentSuggestion() {
 /* 검색어 제안: LLM이 추천해 둔 검색어(state.sugCache)를 지금 데이터로 다시 확인해서 보여줘요 */
 const sugKey = (kw) => kw + '|' + queryOf(kw);
 const newsOf = (kw) => allDeals().filter((d) => d.kw === kw && d.src === '뉴스' && !isExcluded(d));
-const removedNews = (kw) => newsOf(kw).filter((d) => state.aiCache[d.id] === false);
+const removedNews = (kw) => newsOf(kw).filter((d) => verdict(d.id) === false);
 function querySuggestion() {
   for (const kw of state.keywords) {
     const hit = state.sugCache[sugKey(kw)];
@@ -696,7 +707,7 @@ const showAiStatus = (msg) => { aiDiag.textContent = msg; };
 let running = false;
 function runLlm() {
   if (running) return;
-  const pending = allDeals().filter((d) => !(d.id in state.aiCache));
+  const pending = allDeals().filter((d) => verdict(d.id) === undefined);
   if (!pending.length && !suggestTargets().length) { set({ llm: 'on' }); return; }   // 이미 판단한 글은 캐시 사용
   running = true;
   // 모델 다운로드는 클릭 직후(사용자 활성화가 살아 있을 때)에만 시작돼요 → 어떤 await보다 먼저 호출
@@ -713,6 +724,7 @@ async function judge(pending, ready) {
     await ready;
     if (pending.length) {
       showAiStatus('모델 준비 완료 · 판단 중');
+      const promptHash = hashText(await AI.loadPrompt('ai/prompt.md'));   // 결과와 함께 저장할 prompt.md의 해시 ('#' 메모 줄은 빼고 계산)
       const interests = await KoTranslate.toEnglish(state.keywords.slice());   // 관심사(키워드)도 영어로
       const session = await AI.createSession(await AI.loadPrompt('ai/prompt.md', { interests }));   // 판단 기준
       const schema = await AI.loadSchema('ai/schema.json');                                              // 답 형식
@@ -720,10 +732,9 @@ async function judge(pending, ready) {
         try {
           const [kw, title] = await KoTranslate.toEnglish([d.kw, d.title]);
           const out = await AI.ask(session, `Keyword: ${kw}\nItem (${d.src === '뉴스' ? 'news headline' : 'deal post'}): ${title}`, schema);
-          state.aiCache[d.id] = !!out.relevant;
+          state.aiCache[d.id] = { ok: !!out.relevant, hash: promptHash };   // set()이 localStorage에 저장해요
         } catch (e) {
-          console.warn('판단 실패 (숨기지 않고 보여줘요):', d.title, e);
-          state.aiCache[d.id] = true;
+          console.warn('판단 실패 (저장하지 않고, 숨기지 않고 보여줘요):', d.title, e);
         }
         set({ judged: state.judged + 1 });
       }
@@ -769,14 +780,14 @@ async function suggestQueries() {
   showAiStatus('검색어를 살펴보고 있어요');
   const session = await AI.createSession(await AI.loadPrompt('ai/suggest-prompt.md', { fallback: AI.DEFAULT_SUGGEST_PROMPT }));
   const schema = await AI.loadSchema('ai/suggest-schema.json', AI.SUGGEST_SCHEMA);
-  const keptTitles = allDeals().filter((d) => state.aiCache[d.id] === true).map((d) => norm(d.title));
+  const keptTitles = allDeals().filter((d) => verdict(d.id) === true).map((d) => norm(d.title));
   const bullets = (titles) => (titles.length ? titles.map((t) => '- ' + t).join('\n') : '- (none)');
   try {
     for (const kw of targets) {
       const key = sugKey(kw), query = queryOf(kw);
       try {
         // 한 번에 넣을 수 있는 글자 수가 제한돼 있어서 제목은 5개씩만 보여줘요
-        const kept = newsOf(kw).filter((d) => state.aiCache[d.id] === true).slice(0, 5).map((d) => d.title);
+        const kept = newsOf(kw).filter((d) => verdict(d.id) === true).slice(0, 5).map((d) => d.title);
         const removed = removedNews(kw).slice(0, 5).map((d) => d.title);
         const [kwEn, queryEn, ...titles] = await KoTranslate.toEnglish([kw, query, ...kept, ...removed]);
         const out = await AI.ask(session, [
