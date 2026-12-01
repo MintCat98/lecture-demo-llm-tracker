@@ -1,16 +1,116 @@
 {
   "keywords": [
     {
+      "keyword": "청소기",
+      "query": "청소기"
+    },
+    {
+      "keyword": "에어팟",
+      "query": "에어팟"
+    },
+    {
+      "keyword": "닌텐도 스위치",
+      "query": "닌텐도 스위치"
+    },
+    {
+      "keyword": "캠핑의자",
+      "query": "캠핑의자"
+    },
+    {
+      "keyword": "원두",
+      "query": "원두"
+    },
+    {
+      "keyword": "모니터",
+      "query": "모니터"
+    },
+    {
+      "keyword": "러닝화",
+      "query": "러닝화"
+    },
+    {
+      "keyword": "기계식 키보드",
+      "query": "기계식 키보드"
+    },
+    {
+      "keyword": "공기청정기",
+      "query": "공기청정기"
+    },
+    {
+      "keyword": "레고",
+      "query": "레고"
+    },
+    {
+      "keyword": "아이패드",
+      "query": "아이패드"
+    },
+    {
+      "keyword": "전기요",
+      "query": "전기요"
+    },
+    {
+      "keyword": "가습기",
+      "query": "가습기"
+    },
+    {
+      "keyword": "블루투스 스피커",
+      "query": "블루투스 스피커"
+    },
+    {
+      "keyword": "로봇청소기",
+      "query": "로봇청소기"
+    },
+    {
+      "keyword": "커피머신",
+      "query": "커피머신"
+    },
+    {
+      "keyword": "캐리어",
+      "query": "캐리어"
+    },
+    {
       "keyword": "다이슨",
       "query": "다이슨 할인"
+    },
+    {
+      "keyword": "보조배터리",
+      "query": "보조배터리"
+    },
+    {
+      "keyword": "텀블러",
+      "query": "텀블러"
     },
     {
       "keyword": "노트북",
       "query": "노트북 할인"
     },
     {
-      "keyword": "이마트",
-      "query": "이마트 행사"
+      "keyword": "패딩",
+      "query": "패딩"
+    },
+    {
+      "keyword": "안마의자",
+      "query": "안마의자"
+    },
+    {
+      "keyword": "전기밥솥",
+      "query": "전기밥솥"
+    },
+    {
+      "keyword": "건조기",
+      "query": "건조기"
+    },
+    {
+      "keyword": "와인",
+      "query": "와인"
+    },
+    {
+      "keyword": "생수",
+      "query": "생수"
+    },
+    {
+      "keyword": "물티슈",
+      "query": "물티슈"
     }
   ]
 }
