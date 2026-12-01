@@ -1,42 +1,12 @@
 {
-  "updated": "2026-12-01T15:56+09:00",
+  "updated": "2026-12-01T15:57+09:00",
   "note": "",
   "queries": [
-    "청소기",
-    "에어팟",
     "닌텐도 스위치",
-    "캠핑의자",
-    "원두",
     "모니터",
-    "러닝화",
-    "기계식 키보드",
-    "공기청정기",
-    "레고",
-    "아이패드",
-    "전기요",
-    "가습기",
-    "블루투스 스피커",
-    "로봇청소기",
-    "커피머신",
-    "캐리어",
-    "다이슨 할인",
-    "보조배터리",
-    "텀블러",
-    "노트북 할인",
-    "패딩",
-    "안마의자",
-    "전기밥솥",
-    "건조기",
-    "와인",
-    "생수",
-    "물티슈"
+    "공기청정기"
   ],
-  "errors": [
-    {
-      "source": "뉴스: 캠핑의자",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
     {
       "id": "pp-3ede00fc26",
@@ -70,72 +40,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753119",
       "published": "2026-12-01T15:43+09:00"
-    },
-    {
-      "id": "gn-69ef7c32cb",
-      "source": "뉴스",
-      "title": "1인 가구 증가 속 실속 소비 확산…생수 대체용 정수기·소분 서비스 주목",
-      "shop": "서울경제TV",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xT3dhSVNhVXcySzJOZDR0eVVNWm9LWjk1TDlKaW1XbE5LUGZGT1VodUtFVGhiZUdmZkZQUjR6bHlQQmpHUnZmVHdJWU5oNDZVdUlBaVkxakdSWU9DeGg1emYwc2c?oc=5",
-      "published": "2026-12-01T15:43+09:00"
-    },
-    {
-      "id": "gn-6136663df8",
-      "source": "뉴스",
-      "title": "락앤락 제니퍼룸, '2026 핀업 디자인 어워드' 2관왕",
-      "shop": "뉴스핌",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yckZmRG44ZU5HdFZ4YU9WNDlhRnh2dHprRE9qblNuWHdkN1JPRHYyWTBSSjRzVUp0TldnTC1IYk8xV2RPRWs5andEcFhjUldGcmRPU1VybUtXRGFJ?oc=5",
-      "published": "2026-12-01T15:41+09:00"
-    },
-    {
-      "id": "gn-cfed03db0d",
-      "source": "뉴스",
-      "title": "유통가, 연말 홈파티족 잡기 총력...\"트리도 와인도 할인\"",
-      "shop": "오피니언뉴스",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uVFlDbWN5YVk0cXY0LUpSV0ljbHIwMnRUeTBLUVR6c0JjSkJpTV9QdkF2bDRnQ2ZseUQ5UHhtSXZqekctSWZRd3ctUUllbDd3NFpSbWktQ2NSbzlHV0ZSR042dzNyeTN6VWJfWlQwdk04UQ?oc=5",
-      "published": "2026-12-01T15:41+09:00"
-    },
-    {
-      "id": "gn-6819d24d60",
-      "source": "뉴스",
-      "title": "카카오뱅크, 매일 100원 넣어도 다이슨 쿠폰",
-      "shop": "한국경제",
-      "price": "",
-      "category": "청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWdWZDbVNSV2FBZGZHa1hrRVRYR2ZVZWRRMUdXWGZKR1dGM0lBck1ockJoUEszOHd0aVlXd3ZFbC0zZlpXRmx3aTRYTS16WDZqaWU1SWhYNTkydw?oc=5",
-      "published": "2026-12-01T15:37+09:00"
-    },
-    {
-      "id": "gn-c88a83a493",
-      "source": "뉴스",
-      "title": "부산역 울산역 화장실 입구에 ‘잠시 짐두는 곳’ 마련…CCTV로 분실 방지도",
-      "shop": "부산일보",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14SXRWMTlRMTBUcUlUZVIzQmJYQXhKaWkwN1htb3h4aTc5RUM5NWpJUjdPV25hQnpDUTdKSkxrcXNEZ3pnQlhrZXQtci1mNEMweXZLTlJxOHhJRHRuLW9FLVdsTy1RVEV1Qkg0dmxab1NpUGt4?oc=5",
-      "published": "2026-12-01T15:37+09:00"
-    },
-    {
-      "id": "gn-b73dd6fef5",
-      "source": "뉴스",
-      "title": "버커루, 후드 패딩 점퍼 판매량 57% 늘어",
-      "shop": "한국섬유신문",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hcUFHRURaa2lEcmZNclhjaHFHelJVVGlXeTNUeXRleGZFY19WbkhzNHFxSHlxemhoR0NiNTNNal9kSUlJREE0c2RIVjhpNjR4SEIyWjBzOGdON294WUVGazgtSld6Mlpo?oc=5",
-      "published": "2026-12-01T15:35+09:00"
     },
     {
       "id": "gn-f1180976cb",
@@ -182,17 +86,6 @@
       "published": "2026-12-01T15:26+09:00"
     },
     {
-      "id": "gn-f70f4ed243",
-      "source": "뉴스",
-      "title": "책상 위 작은 숲에 내리는 비… 디얼 ASMR 테라리움 가습기",
-      "shop": "얼리어답터뉴스",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zWHJUS25TN3ZfTWVnd1MzaXZqR283TkR5T1d0NjJrZzEtbDVBaFZvNEpjZEJobkdhbzlOck9mOEJEd2hEUEd1U1ln?oc=5",
-      "published": "2026-12-01T15:26+09:00"
-    },
-    {
       "id": "pp-61ab3180b0",
       "source": "뽐뿌",
       "title": "[지마켓] 주연테크 게이밍 모니터 X24F144W 24인치 FHD IPS 144Hz (79,980원/무배)",
@@ -224,28 +117,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753113",
       "published": "2026-12-01T15:16+09:00"
-    },
-    {
-      "id": "gn-c6e7d395de",
-      "source": "뉴스",
-      "title": "러시아 MZ들 동묘시장 파헤친다…블랙야크 중고 패딩 러시아선 20~30만원",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XT0RVUzAwUkVuX2xOaGxtYl9sb3FiQ1FZRF9mUVFpT291UmFCOG9DRkw4WkNfTWxNeXozZG44b2x0c25HUTN0MUlveG1aMnFGSHg1bVNQX2xDdkdNY2tWVNIBeEFVX3lxTE9yVU9nV0xka0taV1dzVGp0aEtGVEk1YldYNDM0cDg4WFV5MldmMDI0OE5jR2VZMm5JWXlzdXJfQWh1Z1VBYUl0VDNuclExNGgtejZkZzFqTXpCd3hHdHZMVWwwd2JDNnE3Uno4U0M4TXB4ZVZLZzQ0Qg?oc=5",
-      "published": "2026-12-01T15:15+09:00"
-    },
-    {
-      "id": "gn-5c1ac9dc65",
-      "source": "뉴스",
-      "title": "있지 채령, 줄무늬 팬츠의 반전 매력! 동네 산책도 취향저격 센스 만점 숏패딩 데일리룩",
-      "shop": "패션엔",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNXdtQ3otajRfNXBHcmowRFlYN2dEQkdvYnFiaWc4RHRkV0pJSnUxb2FCNkpHMl9zR2lDbkVicDU0UTRsampJRTd5R3BxLVFRRW1vcDdrUEE0ellDeDE5c0E1TlNnZDNYUGxKQkFveHdvT1QzZjkxN3pRWE5uVXZEUXZ3?oc=5",
-      "published": "2026-12-01T15:15+09:00"
     },
     {
       "id": "pp-7d2e54dcc8",
@@ -303,28 +174,6 @@
       "published": "2026-12-01T14:56+09:00"
     },
     {
-      "id": "gn-8029222eff",
-      "source": "뉴스",
-      "title": "제니퍼룸, 디자인 가전 경쟁력 입증…핀업 디자인 어워드 2개 부문 선정",
-      "shop": "뉴스투데이",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBdE1vSjM2TGpaYkNyR0gtWnctajd0MFRKX3RJOHFBdVRQNk1XMndZZHpzZWQxNHh3dW83MVBGVUx2MTREcS1LcVVndGlFaEx2RHBKU1p1M1FTanVlb1E?oc=5",
-      "published": "2026-12-01T14:52+09:00"
-    },
-    {
-      "id": "gn-8dbfc50b91",
-      "source": "뉴스",
-      "title": "1인 가구 824만 시대…생수·세탁·장보기에도 ‘실속’ 따진다",
-      "shop": "아시아투데이",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YVUQ4eUNQM3NjNzlqc1VXWWJOTXNqaTg4MExJT3lWOGk4OU9MR1d0MkdqOUk0b2VfNFJJbWlpSlo3ZV9tYkR1ZnB2cmxlZkstdzYtcWR0cy1UMV90T2pwM2N3UHQ1YThHLWctWUtn?oc=5",
-      "published": "2026-12-01T14:52+09:00"
-    },
-    {
       "id": "gn-f7835ad36d",
       "source": "뉴스",
       "title": "삼성디스플레이, QD-OLED 수요처 다변화…영상 색보정 시장 공략",
@@ -334,28 +183,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kai12WlJsMU9OR3ZEVm04NUczM3F5UGY5QS1uSzNpMUFpRF9mX3RoWGpnSndRalAyQnJJNERkeUg5cXFSdHVHNmpkRVdkMktIQ0xQMjFuM0laZkRzNEtDa3JpbGI?oc=5",
       "published": "2026-12-01T14:49+09:00"
-    },
-    {
-      "id": "gn-ab0ffa383b",
-      "source": "뉴스",
-      "title": "울산시 공무원노조, 커피차 행사로 텀블러 사용 캠페인 시작",
-      "shop": "스포츠동아",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rNTFHNEFpNGo1cG1qeGJ2OFFMN1otT3A0a1hwOU50cFlrWU9EMkFYMEIzT3QyZ1pjM1YwSTM1b3l2TnFhcGR1RUlRd0cwYUtpeUxEejhUdW0wNXlRWnkyTGVabFZrYzlmQjNfMHlUR0tnUQ?oc=5",
-      "published": "2026-12-01T14:46+09:00"
-    },
-    {
-      "id": "gn-4dbdba8834",
-      "source": "뉴스",
-      "title": "현대백화점, 아동용 다운 머플러 2천개 제작 ‘기부’",
-      "shop": "백세시대",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02ZXlrMndiRGRlWFlkNURLTkU1MS1vcGE2RjBsQjFQd1F0RUJKNnRBX1N6bmxHd1NGZDVuUVlwbUljV2FYT1BmYjhCZVpIWjRDRXI4eFV1SUdackdKbERkMXFUN21RZG5SeVNz?oc=5",
-      "published": "2026-12-01T14:46+09:00"
     },
     {
       "id": "pp-4d399da9fe",
@@ -380,28 +207,6 @@
       "published": "2026-12-01T14:43+09:00"
     },
     {
-      "id": "gn-42f820e630",
-      "source": "뉴스",
-      "title": "TDM.NEO는 단 한 단계만으로 헤드폰을 블루투스 스피커로 변환시켜 줍니다.",
-      "shop": "Vietnam.vn",
-      "price": "",
-      "category": "블루투스 스피커",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTjRhdW42UnEyWHVDZnp0RmROUHpwUXVOMGM2WGRBR0Q2V1dfR2p1cWtPRjBFRmZGNEZ1bFRwMXRESm1MclZXMXBHMEJ0cE1uekV1S2FrWl9EX3FQMFI5cFgyeGEyN0JJeVNaVHlkazJSakJnRmxaQkN1ZEtVWHg0anY2N0lmdC04anJERjVKTWhqZw?oc=5",
-      "published": "2026-12-01T14:37+09:00"
-    },
-    {
-      "id": "gn-4718e8d169",
-      "source": "뉴스",
-      "title": "1인 가구, 일회용 생수·페트병 줄이는 소비 확산… 필터 정수기 등 선택",
-      "shop": "경상일보",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rVzFLa0ZTTVliNkxaVldUeHFjY3pycGlQaXdINmxyWENLbFc4UU5SOHcxYVNDQ1hEVWlhbWdfN3c5RDNiQ1NpZVFmRUdXd0JCanZDaXV0QWVsN3gwYnJIYWdMVkRMRENQTzFSZw?oc=5",
-      "published": "2026-12-01T14:37+09:00"
-    },
-    {
       "id": "pp-806b97ce0b",
       "source": "뽐뿌",
       "title": "[롯데온] 크리넥스 마이비데 클린케어 미니 10매X6입x2개 (4,930원/무료)",
@@ -411,17 +216,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753107",
       "published": "2026-12-01T14:34+09:00"
-    },
-    {
-      "id": "gn-80810c8bad",
-      "source": "뉴스",
-      "title": "세라젬, 안마의자에 수면·뇌파 기술 얹었다… HLTH 2026서 ‘홈 헬스케어 연합’ 첫선",
-      "shop": "한국면세뉴스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZU1IM2JtbGZjMEZUUEg0ZVdLcnBabWl4NTJHcGpQWTdrb3NlbjlOZnZsRkFXbWo5YWw2Y1AxUm1vZGlGeE1yeTJ5ZG5xZ2M0YjROd2NMSWxfMEVTVm1HMGlsTkFDeGVZVHc?oc=5",
-      "published": "2026-12-01T14:30+09:00"
     },
     {
       "id": "pp-5819bb7459",
@@ -444,17 +238,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753105",
       "published": "2026-12-01T14:27+09:00"
-    },
-    {
-      "id": "gn-d5ae12a46a",
-      "source": "뉴스",
-      "title": "현대백화점, 자원순환 ESG 실천…폐패딩 6000벌 재활용",
-      "shop": "데일리한국",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2QkRzTy1iQm1GQi1FOXljWGpvRFNYRGVlQWU1N09rZVhNb1NxVG5nYWk5VWQtWDh2X1BJWkZobW5aS0VRcXlVMGZCa25GQjJ1MnRmTjNUNE84ejcteVRwYndoZGVJSGtZelFETWZrMNIBc0FVX3lxTE55Zk1yYTRZU0xpeE9YLV9ieVo0M3ItY21OVGNwYjFaYXFWZlZvRXhtajJKZmRqakRKaW5yc2VBRnF3ZnpVUnJheFdJRFVCYzVHdXA4ZVpPc2tKV25GRVVsaFNMLUNvd013VnZHY0dIY0V1Rlk?oc=5",
-      "published": "2026-12-01T14:26+09:00"
     },
     {
       "id": "pp-f0c61e3a94",
@@ -490,17 +273,6 @@
       "published": "2026-12-01T14:18+09:00"
     },
     {
-      "id": "gn-28c96ce013",
-      "source": "뉴스",
-      "title": "그리다북 그리다붓, 강동·송파 진로직업박람회 체험 부스 성료- 아이패드 드로잉 기반 ‘맥세이프 카드지갑’ 제작 큰 호응…실전형 제품디자인 교육 제시",
-      "shop": "한국강사신문",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0U1hMZTZ6Y1A1NHA3dnZjNGVEOHZ3c1J5dXRWQm44bzJfcWkwZUJQZGlFSV83bzlMeXZpVFBpXzhQY2JOYzNOakdKYnJMdFMySnkxbmtwRGFNelNMVVVuN1RqSzJ5TV9KTVJfME5GZV8?oc=5",
-      "published": "2026-12-01T14:11+09:00"
-    },
-    {
       "id": "pp-5bc16e02ca",
       "source": "뽐뿌",
       "title": "[지마켓]올리브영 5만원권 (47000/0)",
@@ -532,17 +304,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753099",
       "published": "2026-12-01T14:05+09:00"
-    },
-    {
-      "id": "gn-9dca37d730",
-      "source": "뉴스",
-      "title": "현대백화점, 고객 기부 패딩 재활용해 아동 겨울용품 2000개 지원",
-      "shop": "이지경제",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52Tk5jT1QyeGMtYXFtUFFXYVI3UXZIaWg2cnVJSmV4ajY4TDFjSE5zbVlIbjdqZDhxTnlZNXJwdGtEU1p0Tll5MllPQV9YOXVDM0tQZjljZHlSclMxZUROaXlxeHRDQ0k5QzF3Q3F3?oc=5",
-      "published": "2026-12-01T14:04+09:00"
     },
     {
       "id": "pp-577500ea43",
@@ -600,39 +361,6 @@
       "published": "2026-12-01T13:59+09:00"
     },
     {
-      "id": "gn-633c9ef5a1",
-      "source": "뉴스",
-      "title": "[광명동굴 개발 스토리 ⑨] 폐광에서 꽃피운 한국 와인의 꿈",
-      "shop": "CWN",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEYkJiVVkzeFp3bUN0bzhNRU9lVllTRkxSbVRRVG1wLWdGZTNpckh6emk2Sk8xZlp5Y3RlNEhDRU5hU203S0tfUVB0a3kzejE4ZWQ2cXV6eUIxWXFoYzF6SXJB?oc=5",
-      "published": "2026-12-01T13:56+09:00"
-    },
-    {
-      "id": "gn-bb9a4f0125",
-      "source": "뉴스",
-      "title": "애플, 3년 만에 빨간색 신제품 출시…판매 수익 일부 에이즈 퇴치에",
-      "shop": "진일보 | 전남일보",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPeDFSWjlLME42SmRoTGlHWXpVR3QwSXhJZ05OejVEZ2djT08yOEZkQWpwczN4b1NzQVRZNDd6OWd2T3gwZzN6X3k1QzBqNk5fRTl6MTN4dl9wd1lPU29HRVFEMWdIQUl1OTdIT0EyMA?oc=5",
-      "published": "2026-12-01T13:53+09:00"
-    },
-    {
-      "id": "gn-5842fa21b9",
-      "source": "뉴스",
-      "title": "CU, 연말 와인 홈파티 연다...270여종 최대 72% 할인",
-      "shop": "월요신문",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9RQnFRcFJGZ3hFbEZRUzhHTERPQXpvZzdqQXZpZXJMRGtzVWJQNXhrdGFza1hhQm9HMXAzM09xVkNnVlp4M2ZOSlprWDdCdkpiRF9sRlRSSkpxbmo4WU5qLWdtVTNiVmRSS2c?oc=5",
-      "published": "2026-12-01T13:47+09:00"
-    },
-    {
       "id": "pp-87907de400",
       "source": "뽐뿌",
       "title": "[우체국쇼핑] 고창 풍천 민물장어600g+소스2종+초생강  (13,930/무료)",
@@ -642,17 +370,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753094",
       "published": "2026-12-01T13:46+09:00"
-    },
-    {
-      "id": "gn-6f917bbc93",
-      "source": "뉴스",
-      "title": "콘텐츠 협업부터 10년 숙성 전통주까지…차별화 꾀하는 주류 시장",
-      "shop": "세계일보",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lRzBaaGNneURINUt0UGJjbExLUldtSzVqOFhHT1EySEl0LTEtcDZDX3NQNV83NzV5aUl0UWdGbm10ZTV3MEI4N0Z2TXZLbVRLR1NpdEdIa1pRRU9NRTg1WktjY0YybUZfWDc00gFUQVVfeXFMTzRueFRWM0RPNHhzY1dhMHJVRU41RGZlSWJVeENKdUxxc252aFNuWGotYmhKbnZXN0hTM1E3cHlqdVQxR1VEZm1ZTmJzN3RxTkNiQ2xv?oc=5",
-      "published": "2026-12-01T13:41+09:00"
     },
     {
       "id": "pp-52a9261a6e",
@@ -666,28 +383,6 @@
       "published": "2026-12-01T13:32+09:00"
     },
     {
-      "id": "gn-cbf69e7e94",
-      "source": "뉴스",
-      "title": "실금 피부 관리·물티슈 시장 2035년 전망: 고령화와 프리미엄화가 성장 견인 - 뉴스 및 통계",
-      "shop": "IndexBox",
-      "price": "",
-      "category": "물티슈",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVlIc3dsVXVoclBzb0VGT3E1Mkg0dUhYbm5Jb3NDQTVjRHgwQThMOEk4UFRnWThjOVQ1RWx5T3V2RXZYNGVjWk5TaE5GZWJhWjNNSE1LWmlPTHVsT2ZyY3pDWGlYOXFLMmV1clpTa1A3ZnVTbFNlYnU3R0ZVZk4wbC13eEpqb2xuS2dmUHF5MTZVZWtib3gyTEFpZkNzRDNFVUJDaU96bTNPRTFWSlpiU0U3U2MyNWg5UGxwUzVFZlRtLWh2UldaUG56QmoyZw?oc=5",
-      "published": "2026-12-01T13:31+09:00"
-    },
-    {
-      "id": "gn-2d264d97af",
-      "source": "뉴스",
-      "title": "김상욱 울산시장, ′텀블러 사용 장려 캠페인′ 동참",
-      "shop": "울산종합일보",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10QkNaOXRJLTZqRG5mT3dJMWRZeHEwX2VZUlo1OWcwMVlXZXRRZ0NkMkdaWnNURkxScjhYY2RPRHdKYzhuZzIzMXhZdE8yQzd2Q3YwcG9IWGZMVzYtS3JsbEhlRE5Ya0llckJlbVlhZUg?oc=5",
-      "published": "2026-12-01T13:24+09:00"
-    },
-    {
       "id": "gn-b03dee7c67",
       "source": "뉴스",
       "title": "병무청, 제5기 공정병역 국민모니터단 모집",
@@ -697,17 +392,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWVVBWc0pnNWlfcUpnaFp6a2d3Z1NYVXdBWmZFMUlRQ24wV3FQekFGNzItSU5FSFFJdkwwcXB1emhzVV9acXFZcG1sV0lRcnljamRZUmF6XzNxRTVmaVdJSW1EOHdCSjNJenBUQlI2REY?oc=5",
       "published": "2026-12-01T13:15+09:00"
-    },
-    {
-      "id": "gn-61cf55f52c",
-      "source": "뉴스",
-      "title": "애플, 애플워치·에어팟 등 ‘(RED)’ 특별판 4종 출시",
-      "shop": "아이티데일리",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2Z1drQ1Vmb29zT2RQN3Q2dmZoNnVkNENRYjJwTWN4VG9LQ2QzclhTaWVtV3lXUjBsOTl5OHNTR3JFUE1MYXA1SDBvSXMzMzVQbHVZeWtHNzlmeHd5ODB5eHgyUFNaaGNZ?oc=5",
-      "published": "2026-12-01T13:11+09:00"
     },
     {
       "id": "gn-0fef4ac3f1",
@@ -732,17 +416,6 @@
       "published": "2026-12-01T13:02+09:00"
     },
     {
-      "id": "gn-3a39c29568",
-      "source": "뉴스",
-      "title": "정수정, 꽁꽁 싸매도 멋져! 겨울 출근길 꾸안꾸 센스 비니에 카키 패딩 출근룩",
-      "shop": "패션엔",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QMElqLVplNG9yMWlyNXJaUmQxMWtfTmJEZVFZY0hHbVFMbklfaFB0VnYwNUUzam12cVRGcmxDNjBuRXFsenFVM2VvZ3pFdmx2R2RqZU02UktOVXdxcnJZQm9vZXJ6YURyRDRVWnQyNA?oc=5",
-      "published": "2026-12-01T12:59+09:00"
-    },
-    {
       "id": "gn-6b87d4b148",
       "source": "뉴스",
       "title": "벤큐, 12월 모니터 마우스 구매 고객 대상 ‘포토후기 이벤트’ 진행",
@@ -754,39 +427,6 @@
       "published": "2026-12-01T12:56+09:00"
     },
     {
-      "id": "gn-0252a7891b",
-      "source": "뉴스",
-      "title": "키친에이드, 그라인더 내장 반자동 커피머신 국내 출시",
-      "shop": "경상일보",
-      "price": "",
-      "category": "커피머신",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ieE9OSEpZQWJvSGM5Vm82bnY1MGMtOHBvSFFYck82UWFUZTF4WDQzRFI0SXk4b2g4VFpaRUNMb2hEUEpNR3M5cmdIOWhYUkZOcmZ1ak8zX3d4dkNVd1ZaRFlYdDBvdHNhel96OA?oc=5",
-      "published": "2026-12-01T12:50+09:00"
-    },
-    {
-      "id": "gn-fb17d23ab1",
-      "source": "뉴스",
-      "title": "웨스틴 조선 서울, 크리스마스·연말 시즌 식음 프로모션",
-      "shop": "바끄로뉴스",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTcVFZZ25EUFkyVlVCckFtWFpPTlQwZmV0cWNNUWRMNDBWWDFoUXVhUmxlZFNmUnJ0N2xwTXNuUlBhZElMYXpsRGpMQUFOVTJXQ1pDTjVxczZLdGJjWFBoTEZCZWs4RzQ?oc=5",
-      "published": "2026-12-01T12:36+09:00"
-    },
-    {
-      "id": "gn-64c768f9b7",
-      "source": "뉴스",
-      "title": "두 손 자유로운 드라이기·오브제 닮은 가습기···“디자인 경쟁력 입증”",
-      "shop": "이뉴스투데이",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GUUZGbWZhM0VqT0wxMFMxci1RQ25pamJpWXl5cnZmWng4dEZCTGMyMC05NHdYdWZPczVwTHpwbXNubGkyVFBKMUtJeUpsaDdoWGRPeHFXNFRiRVBldllxbUMtUkJFVzdtYjVUb0h5MGnSAXRBVV95cUxQYlYybUZyaDRtVk1KTzhPSG03cmptdHVTUGk3Q0VXbDNTeWd3dVhvS05JYl9QS1FVbmlBSGVPMEVsRkZ0djBFTmdyZWllRlFoRko1U254dDNCb0VNNEc5OTRCMy1EcVZLaTF0S1FXeGw3ckNhdA?oc=5",
-      "published": "2026-12-01T12:35+09:00"
-    },
-    {
       "id": "gn-f6ad5abb06",
       "source": "뉴스",
       "title": "삼성 QD-OLED, 할리우드 표준 日에이조 입성",
@@ -796,94 +436,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xUVdWWXVLQUpMSE40QmVuUV9VTloyYW9WVjBTTXhRb2xneHhheWc2bXRuNklfaU5oTWlEMFVPQzV4UnFObXNpM2lLNDRmX001Q3l3?oc=5",
       "published": "2026-12-01T12:28+09:00"
-    },
-    {
-      "id": "gn-bb01a76279",
-      "source": "뉴스",
-      "title": "입지 않는 패딩 6,000벌의 변신…현대백화점, 업사이클 머플러 2,000개 기부",
-      "shop": "열린뉴스통신",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Hdy1RMVlsakdBQ2U2aUowOU4tMzY1MnJkWFN2M2dSYW1SREJKeUJ6QkdLM052Q3ZTSERPM1RIeDVJcktYZVM4ZWZtLVMwei0xZ0JLUHVMb2JnT19ESmU0WTFqajZYQQ?oc=5",
-      "published": "2026-12-01T12:26+09:00"
-    },
-    {
-      "id": "gn-3d95a5cc05",
-      "source": "뉴스",
-      "title": "애플, 3년 만에 에이즈 기부용 레드 제품 다시 내놨다",
-      "shop": "شبكة تواصل الإخبارية",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xNkl0aEo5T3ZidXFwVTVNVDVTWlRvMENDaWdHWmRuMDNnY2RDMmlUT0I2Z3JrSVcxYTdxcVRpTEVtQVc1UERtSEVpR2g4dWVoOG9j?oc=5",
-      "published": "2026-12-01T12:21+09:00"
-    },
-    {
-      "id": "gn-1c3d40b79b",
-      "source": "뉴스",
-      "title": "[잡담] 가습기 꿀팁 영상이네",
-      "shop": "인벤",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GRWo4ZXJvdTZOVVhMSjFHNk95WWZpd2NwZl9oVVdDU3VyRlRieEIyamhBdlFGY1JqWGI2VEVEMDhSMEV6aEVWQ3NnQ25VNzM4N2pFSjZOdFBwb2tDSmNV?oc=5",
-      "published": "2026-12-01T12:13+09:00"
-    },
-    {
-      "id": "gn-5bd752e853",
-      "source": "뉴스",
-      "title": "애플, 3년 만에 '빨간 맛' 입혔다…에어팟·애플워치 레드 특별판 공개",
-      "shop": "디지털투데이",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qd3FvekcyWThCVGFJenBwMlV1bkx5WmtsS3F3cnN6a2k1RlgwR1J2WEJiMjQtdElXOVNWU1hSSmZid1lsLXplR3FrMkhvS2xvTVMwTWZSeXYyckVBc1BBYkRzXzYzSy12Y19URlJJVDEtblU?oc=5",
-      "published": "2026-12-01T12:10+09:00"
-    },
-    {
-      "id": "gn-1434aa0f9c",
-      "source": "뉴스",
-      "title": "“싸도 너무 싸더라니”…해외직구 스탠리 텀블러·아이폰 ‘짝퉁’ 주의",
-      "shop": "농민신문",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQnJ5Z2Rqc0ZIX0xNZkE0U0ptTU1hazBWYXFPZWFtaUtrWmpjRHpXZmpmOVFyV1dLblplMHM2MVgxSUxuSFRNT0lCLVlPUDNJX3V3cUhHZWlfUQ?oc=5",
-      "published": "2026-12-01T12:08+09:00"
-    },
-    {
-      "id": "gn-46dcac1644",
-      "source": "뉴스",
-      "title": "발열조끼 위에 두꺼운 패딩 입었다간 화상…소비자원, 안전주의보",
-      "shop": "미주중앙일보",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XZDhOSmxqem04eW9rajVxRzcwOVh0R3JQLW12X3pPeFJ6aWc5UmctTzBMa3A1dWdnUlpXbGl1WlBqeGxWQW4yNmtvQVF0RHM0aF91VVd0VnBRS2M2b1d1RVB3?oc=5",
-      "published": "2026-12-01T12:03+09:00"
-    },
-    {
-      "id": "gn-d757c9ca8b",
-      "source": "뉴스",
-      "title": "편의점업계, 연말 모임·혼술 수요 겨냥…주류 판매 집중",
-      "shop": "신아일보",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MLXZjNXUzekdEYkRvOVZJNUlqajhiMUt3QXduV0NqUWlqQ1VHSldnTk1xMXpKNGp6WGxfMnp2N0tTNVVDbWp0anFZbEw1d1Zxc1RaVTFnbVowSkdpNi1OMzJtcVhGWlNSek5ocWhncTQ?oc=5",
-      "published": "2026-12-01T12:03+09:00"
-    },
-    {
-      "id": "gn-9f3b2bdaa6",
-      "source": "뉴스",
-      "title": "올 연말 안마의자 구매 고민이라면···세라젬, ‘역대급 혜택’ 쏜다",
-      "shop": "이뉴스투데이",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12UUNmR1hhNXpWbVZCV2ZfUXFDTUpoek13ZTdwY3lNZjlKYUlfMWNER0FkR0ZHWkRSQWFTUFZFVFdwSktMaXhwVVFGUUdaQnFBUXM2akUxZGVXSkdGYl96MGtLT2U3RXEwbGVRa3hrd1HSAXRBVV95cUxNN2VYSXVuT3Y0VXhNVHNXblNfOS1CbElFM2oxWUJoVTd2bHVlR3l3d3JWZVJqWF9jZ0lHRTd6MFkzUTMtRjJWeHBLWUh3ZzM1T2lWNEpzSVJOcXJRQmJDYlNDX1lCdGV0R0ZCZTItaENJdDZ3SA?oc=5",
-      "published": "2026-12-01T12:00+09:00"
     },
     {
       "id": "gn-1e4083cca1",
@@ -919,193 +471,6 @@
       "published": "2026-12-01T11:44+09:00"
     },
     {
-      "id": "gn-a894cb702f",
-      "source": "뉴스",
-      "title": "애플, 3년 만에 에이즈 퇴치에 수익 기부 '레드' 신제품 공개",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SV3pUNzZrcTNPbnFZWnh0QWhsRVZXWG1Sa3FPcnkybkthOHhMNFRHa0Fwd2VaQ25vR2dYaVVxd1hIYl9BdUlIeFc0WHlPZThMYmlXd1p2LXRTRVXSAWBBVV95cUxNMnF2VGZNa0tjYXJGMXVWNHBZcVdZMUNKRUN5eTFmLUlyVmx4NHhfS2dLLVpGRHZtMmJHQ3hZaFE0dTVsbC1mWTNHS0NpbVhzQmNwd25FLWpjZnF5NXdFSzc?oc=5",
-      "published": "2026-12-01T11:40+09:00"
-    },
-    {
-      "id": "gn-e16adeb616",
-      "source": "뉴스",
-      "title": "동묘에선 2만원대 ‘아재 패딩’…러시아선 46만원이라고? [이슈픽]",
-      "shop": "www.twig24.com",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TN3hwNURJZnVYWkZ0UFlVNVpRMDYxQ2J4UmhvNjJ6UzRPM2ppTk1laFpVTE5lZU9wNUxKRlA2MDJVblB6S0Q3SEFPOV9xdi1ZT2lLNVBnLXV0Q1ZobW1DaXdtUQ?oc=5",
-      "published": "2026-12-01T11:31+09:00"
-    },
-    {
-      "id": "gn-f5c8f801b1",
-      "source": "뉴스",
-      "title": "레드 와인 강국 칠레서 화이트 와인이 정상에…‘아멜리아 샤르도네’ 1위",
-      "shop": "디지털데일리",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82MXJPZXZmVVRHZ0xsRkxaU2hSNDh4N2hiSm92VmRkU3drZUJIWlhneVBfb1BGSUlhSk1lX293WWc5TVNDcmdZTF9ndFBBYXJmR3JUYWxORzN3YlllbGxzbjhiQUs?oc=5",
-      "published": "2026-12-01T11:30+09:00"
-    },
-    {
-      "id": "gn-e465f2d954",
-      "source": "뉴스",
-      "title": "“드라이기도 가습기도 예술”…제니퍼룸, 핀업 디자인 어워드 2관왕",
-      "shop": "매일경제",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55RXRfVFY1dkwzZnlkVkF1VEJEY2ZnNWlaRXJlcnhxQzc3WHlhUWtZTDNzSkZhVDV0SEJQT3lHZVpsV0llMlIzbmZYbUxmaEJQeXJVNUR3?oc=5",
-      "published": "2026-12-01T11:29+09:00"
-    },
-    {
-      "id": "gn-b069bc8ef5",
-      "source": "뉴스",
-      "title": "12월인데 패딩 입고 나오면 ‘짐’ 된다...서울, 58년만에 가장 따뜻한 초겨울",
-      "shop": "매일경제",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pT2xNZy1BR2pmUUp6ZWsxakV5NDIyNFhydjdtckRfb0VONEljdVIyUFViMDhEUUI1RnhYNlZ6YjhQNnVfZF84TTJHTkFmNm9xRUw5Yg?oc=5",
-      "published": "2026-12-01T11:28+09:00"
-    },
-    {
-      "id": "gn-9297760223",
-      "source": "뉴스",
-      "title": "K-water 한강동부사업단, 안마의자 기탁",
-      "shop": "충청일보",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EZTllQnkyWlNnd3llM3hpSVJ6TDFTUlhaY016akVYNGpRYU5ncFMteERoVEhweXFTTk9SdHEtZGxFRTd2T0o3ZlUteWRJcHFsTzJDSW4wZGpOcThZcXFWX1V2MHM5LWlUOUc3enp4QQ?oc=5",
-      "published": "2026-12-01T11:27+09:00"
-    },
-    {
-      "id": "gn-2cebbe2f3d",
-      "source": "뉴스",
-      "title": "한우자조금, 와인·전통주 페어링으로 '한우고기'의 다채로운 매력 소개 눈길",
-      "shop": "한국농촌경제신문",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zcmpIc2tHR1BLeHhNYzBLZkFtVURNRlV5NHlneHJDLTBxeHhnVktuZ0g0WktIYVJ2c0t5cnhoa1EtR0YxVTdLWWU4RU0tMmVpZzQtVkdMeHBCZDFUd0ptdQ?oc=5",
-      "published": "2026-12-01T11:24+09:00"
-    },
-    {
-      "id": "gn-0eafcf267c",
-      "source": "뉴스",
-      "title": "“28년 썼는데 쌩쌩” 장수 에어컨의 비결",
-      "shop": "헤럴드경제",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXYjFydWNqRnVpNTMzUHZyMHhoZWlZeXM0d0ZnNkd3dE1Ka2dGZlJJX1B3Ry1FWWtaLTlSdXVXcmpsS3g1a3p0Tk9GVGh0c18xZDVRR29R?oc=5",
-      "published": "2026-12-01T11:22+09:00"
-    },
-    {
-      "id": "gn-df56aed2cd",
-      "source": "뉴스",
-      "title": "서울시·현대백화점, 폐패딩 재활용 아동용 머플러 2000장 기부",
-      "shop": "https://www.2news.co.kr/",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZRmFYNmNaUjFWdE9KVVVCLXdLc3ZrWi1LTFB5UV9wZy1QVnJzd0diV3NJc2JrNUp6TVBQZUJ1YXoyOVNOQUZrdUlNMUVMbXB5X0hDTlB3Nnk3eklSSzViZWdTa0EwcGZu?oc=5",
-      "published": "2026-12-01T11:16+09:00"
-    },
-    {
-      "id": "gn-c9e6e8d9d9",
-      "source": "뉴스",
-      "title": "버려질 패딩이 아동용 머플러로…서울시, 취약가구에 2000장 지원",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZYWpUdmVldklYUC1ZLWFNTlNtMEZtZnBMMlpBNHU2V25FQndqZ1BwTTY2d0pxR3hhS2Z6NHVheGZGWXJuTmhLaFJsV193XzA?oc=5",
-      "published": "2026-12-01T11:15+09:00"
-    },
-    {
-      "id": "gn-597bb480b9",
-      "source": "뉴스",
-      "title": "칠레 1위 와인은 '화이트'… 아멜리아 샤르도네 98점",
-      "shop": "프라임경제",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zWnU1NDdGVUdNcWtLeEx5dHRIRkNZaDQyUE94bHN1WnlCamZud0lITk5RT01NWWN4bS01SmlLQkYwZHpqaDdOMkE0RjI1U082cFFsNmpSdHl5MTk4bW93UkZwNHhNQlRzUXJxdy0yLTNUQQ?oc=5",
-      "published": "2026-12-01T11:13+09:00"
-    },
-    {
-      "id": "gn-1033025f82",
-      "source": "뉴스",
-      "title": "와인 넘어 전통주로…나라셀라, 안동서 빚은 소주 ‘나라25’ 출시",
-      "shop": "매일경제",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wSTh4TnBUenBuOE0xNVpQNUNVdXpicDVKNzdtZXRoUFozc3o3VmZlUlZidEFpbHV4WVV5MlE5NHFPblRGcnc?oc=5",
-      "published": "2026-12-01T11:11+09:00"
-    },
-    {
-      "id": "gn-7b0ef4bb85",
-      "source": "뉴스",
-      "title": "발열조끼에 패딩까지 껴입었다간…온열피복 '저온화상' 주의보",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KbE1UazU2VUVZaEtadWlka0lZWjYtdTdSM3BiZ01yYl9ySC11czJfcFlkS1FTdmNCUHR1dmF2SkplLTlnQTZyeFNWTVM3UlNsNFR4RXRjdEFYeGRxWmJFctIBeEFVX3lxTFBiV0xneEp5c01jWEZYazdNdzVDNXBqaUpiSTJrM2dtZGlVbGZWaG0zOHZsNXNQZVZHYUhzLWFaRlVKN2U3RWp2M0dMY0VKMG5ON1FFOUEzSDhndHhQRDFESVNzTVlnLUJVRUhMeG14SUFsZzAyd1R3Ug?oc=5",
-      "published": "2026-12-01T11:05+09:00"
-    },
-    {
-      "id": "gn-a44c1c7a09",
-      "source": "뉴스",
-      "title": "CU는 와인, 세븐일레븐은 맥주…편의점, 연말 홈파티 공략",
-      "shop": "아이뉴스24",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UY0RRUTNKS3VnQ1dVZUl3ekk3RXFfb1FtQnFCX2NHNnE4UUVUOFVOejQ3emxITzNZNkVwNXI5R1BLZU8wN1daY1R4SQ?oc=5",
-      "published": "2026-12-01T10:57+09:00"
-    },
-    {
-      "id": "gn-44453120a5",
-      "source": "뉴스",
-      "title": "3만원대부터 40만원대까지… 특별한 이야기 담은 연말 와인 셋",
-      "shop": "조선일보",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaDJaTm5nTFZSaDYxcnc5azllcFNrYm5zdEpIelBRT2RseVJVa05iNUd2Z19VZ25IbXBYdXNQRmZGZHE0NTQ1UkNmRE1qQkhoZVhUazhJeC1iVjNxOHJSblNUYldLOVJIdzQtZTdJTmZNbUN0anFEb2RlajZyd0lYOHUtV0M1V1RXSVU1T0VGUXlhMjB4c25VNGR3?oc=5",
-      "published": "2026-12-01T10:55+09:00"
-    },
-    {
-      "id": "gn-ceaf9055cc",
-      "source": "뉴스",
-      "title": "한국수자원공사 한강동부사업단, 음성군장애인복지관에 안마의자 기탁",
-      "shop": "배리어프리뉴스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Vb3FLR0NTejVwdWlWX3BqOWlKQlpzQjdjZy11Z1JTUkhrLTcwMHFRTXBENng2M3FXQ1pNVl9WM1d5NXYzRE52WnpRWnZlOGVaQ1ZaTTRjdUprd041X3ZONmZPYUFZanUxRmFYUGFSeGM0dlE?oc=5",
-      "published": "2026-12-01T10:54+09:00"
-    },
-    {
-      "id": "gn-dc36018efa",
-      "source": "뉴스",
-      "title": "천주교-마주앙 49년 동행과 작별[오후여담]",
-      "shop": "문화일보",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Qc2M5b3dERDRvTXRwUmRWb1FzUWdkU0tWTEpUWjhBbWN6V0NubzN6eDViZjlfMWNZVmtPZkRJLU5LVTBPSkZqSEQ0d2wwSlll?oc=5",
-      "published": "2026-12-01T10:54+09:00"
-    },
-    {
       "id": "gn-6b77a25221",
       "source": "뉴스",
       "title": "눈과 귀를 모두 사로잡다” PC방 게이밍모니터 브랜드 큐닉스, 사운드바·헤드셋 출시",
@@ -1114,17 +479,6 @@
       "category": "모니터",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBydDAyRzBvSEhmMmtMV3NUc2tkZXV5N3NYZWstWUNCS19nR2dsZ2tfY2dNZVdHcHdLYWw4T3p5TnRPT1pnR3BoSVBtcWhBYktsYlR1aHRzSl9vMU1UZDAxMlVCdw?oc=5",
-      "published": "2026-12-01T10:49+09:00"
-    },
-    {
-      "id": "gn-ed0209c180",
-      "source": "뉴스",
-      "title": "성시경, 집에 냉장고만 5대…\"일반 3개·업소용·와인셀러\"",
-      "shop": "머니투데이",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04NE50NzF0RTd3cldES3VLdmVuZWZJbTdYcEtrdDFpcHIyWFZBZDJIVDlMSkFGMWhEcXJDdDVtN3VBOWVyTnFPcDZueHVlWWQzZVpoOGgtdjJPbUJHV3RPV2pUZl9Ob2pnTlFkTFdycGdqZXfSAXhBVV95cUxNbDJvOVg5MjJvMG1iRWxGZ054VTBWVmhhWm9vQXRwdXRfZXZBOVRicHdwRndKSVNBVlZ5anZObG9PLXVrXzItSmZRQm13a053WWtsN2FWUVJzZXlsVk5pNDVWMDdyRXFrSjNaZ0w4cTJyZnVNWVhVWUs?oc=5",
       "published": "2026-12-01T10:49+09:00"
     },
     {
@@ -1137,50 +491,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBZE1iNXdaM1NhbU12cERpdkdOSlV2ay12SFhMOWQwQy1DOS1vcjVLN085bllyYzBzUG1kN0NvbkcxSmpQNkd6T25kMGNyWFRIQXEyRzdiV21CMGt6WmRVX2xrTXpmTGc?oc=5",
       "published": "2026-12-01T10:45+09:00"
-    },
-    {
-      "id": "gn-2c228ab6ff",
-      "source": "뉴스",
-      "title": "CU, 연말 홈파티 겨냥 와인 270종 할인 행사",
-      "shop": "FETV",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YY0toUVh3ZkxwS3pPT21jV0w0STVaS3M3SGJucnZLdVNJU20zS0NnMmxRYzR2OFdVMHU2UXBQWkVHOWhYdEpiWGpNYU5PQ3BzUllxeDcyck1LRWtQZ3RwNmhSOTFyRWtz?oc=5",
-      "published": "2026-12-01T10:45+09:00"
-    },
-    {
-      "id": "gn-b3bcc38b49",
-      "source": "뉴스",
-      "title": "FITI, 신발 쿠셔닝·반발력 국내 첫 KS 제정 추진",
-      "shop": "한국섬유신문",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfZktOTUJkVTBpeGptSG5HY0FiM0FkRHJ2V2EyV1J0TmRfX2NOQWgyUWZOcVhMRDZoRTRvN1pHQmlERkJqZFlGUlFadm9vSGdhVGZlMllyZ0Q3VWtjc2pJYVZzSG5XYWxE?oc=5",
-      "published": "2026-12-01T10:44+09:00"
-    },
-    {
-      "id": "gn-bc9ad46b6c",
-      "source": "뉴스",
-      "title": "TOAST - 한 해의 끝, 당신의 한잔은?",
-      "shop": "포브스코리아",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tQ3JEYWFxQUFLQ243R19ObC1yVGJLRjhneEh6cEJDN01ONWtMOUh6OW1jZzB2d1JvVzhieDY2SFdNdXVkNUdocTlER1VPUWQ0VVhXSjJjRUNyc2FQOF9TTXZyRlp3VUVJbTE3NU9nR19hZw?oc=5",
-      "published": "2026-12-01T10:44+09:00"
-    },
-    {
-      "id": "gn-fff28bc2ee",
-      "source": "뉴스",
-      "title": "인천시설공단 영종공원사업단, 건조기 산불 예방 ‘안전점검의 날’ 캠페인 전개",
-      "shop": "https://www.climatepol.com/",
-      "price": "",
-      "category": "건조기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCdnhQMFpGaE5GeWN5VWs5U2pqZmJQZFpka19LT1hhbWVickJyTzhEclVkOXItWnBGYzlvMUhRT25Gd25pTC1tWGdOd3BTd2NNTzlfRVBGS3JsazlVbHp3Vy00U0xWXzZBRk1OYw?oc=5",
-      "published": "2026-12-01T10:42+09:00"
     },
     {
       "id": "gn-274884f01b",
@@ -1205,28 +515,6 @@
       "published": "2026-12-01T10:35+09:00"
     },
     {
-      "id": "gn-4aa58e95d2",
-      "source": "뉴스",
-      "title": "'레드 명가' 칠레서 화이트가 1위…아영FBC '아멜리아 샤르도네' 98점",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hSDV3ZENZUGdFQWFUMUNDWjFzR09ZLTloSDAzWkpVQ25ldUQ0NVlSazFSdG9OOThDM3lGN1h6LV9qTG1aYmJtQ09vSDZSclh5b0JOWHlVd1dpUWpKY053?oc=5",
-      "published": "2026-12-01T10:34+09:00"
-    },
-    {
-      "id": "gn-042b37664b",
-      "source": "뉴스",
-      "title": "‘아빠 패딩’이 40만원대 거래…러시아 MZ 동묘 원정 쇼핑 이유는",
-      "shop": "경기일보",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82UVFZVkVTT2Y0cHNiZVphMURUaFhoTFM2c3VRaThSRzExalFyYlRLREwxdWJ2RXgxcGNBVXlsUFN3djF1SWNRZGdiZndkTVJTLUdiOGdlam96RE0?oc=5",
-      "published": "2026-12-01T10:30+09:00"
-    },
-    {
       "id": "gn-ee76a092a7",
       "source": "뉴스",
       "title": "Samsung Display, 일본 전문가용 모니터 시장에 QD-OLED 공급 확대",
@@ -1236,50 +524,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlROZ1dSLTRsNzZyV2x2UVlJWnctbzV6STVPdVVmSFEtVWpWNUhZc1dTazJnT2lPdHkzNFJDSWRpVzJMSnJQWVgtYjVVZ1BDd1FqYzJ1S1FWNGgzbWtrdXhSdGM0ZHR3VHk5M2ZLVXk1eXNyQkxDLXpnWE53QXczdFMxRWQzWWUwd1gzdkRTcjJweHVK?oc=5",
       "published": "2026-12-01T10:27+09:00"
-    },
-    {
-      "id": "gn-514a72fcc0",
-      "source": "뉴스",
-      "title": "‘아멜리아 샤르도네’, 제임스 서클링이 뽑은 ‘칠레 톱100 와인’ 1위 선정",
-      "shop": "대한경제",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EZVlNUjVoTXozX2tUWHJGOW5iX1JmOFduSmp2SlpLV3VjWWNKbzd3TzRaRXNTSXRvbHFrQkFxX21Ta0NBMC1wTVRhNFpFS3oycUlBRVVrclB5TUxRY3BSakdyN0lySThUQmNqUVkyZDJuMnFW?oc=5",
-      "published": "2026-12-01T10:27+09:00"
-    },
-    {
-      "id": "gn-72266e1d6e",
-      "source": "뉴스",
-      "title": "HP 게이밍 노트북, 연말 할인 돌입… 오멘 16부터 빅터스 15까지",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "노트북 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OV2hNZW4yS0tMRGlER3lBUzhSOXExNnBuOU55YXVVQ3l5ZC1PWUtnaU85NVRRTnZOcm5Eb0gtT0xCSEY2WGUtZlN0M1JzOWs0STVFa2k1LXY1ajJ1UmJ1ZnNiUHBlRkZiNWJ5Tw?oc=5",
-      "published": "2026-12-01T10:25+09:00"
-    },
-    {
-      "id": "gn-6e97fd50cd",
-      "source": "뉴스",
-      "title": "애플, 에이즈 퇴치 협력 20주년…애플워치·에어팟 '레드' 출시",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fNmZvaHVVdXR4Y2lhRWlkR1E0eGJMSWZuMGhLTW05dXdOUENkTGZSdFBjTzc0TVlmODZQaW9kelNmYWI3ZmRzb1FRSnBEdE5ScHNWeHBvZnUtUQ?oc=5",
-      "published": "2026-12-01T10:17+09:00"
-    },
-    {
-      "id": "gn-5004b961f3",
-      "source": "뉴스",
-      "title": "“와인 72%·버거 반값”…유통가, 연말 지갑 열기 할인 총력전",
-      "shop": "이데일리",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUFlOMlIyTElWby0xU3VPUFBERGtwcm1POTlldWtPb0FDYXRoRDdnTUVsWF9QYjREUDRsd1p1RjJIWV9UdFAzR2VtUG1FaHVRTWw0N2tDb2pPTFRqZG5ZQTl5cGZ0TFFNa0Ftemh1djZjbkpnckZRWEctQU1mNE9PQg?oc=5",
-      "published": "2026-12-01T10:13+09:00"
     },
     {
       "id": "gn-e2546cdd34",
@@ -1293,17 +537,6 @@
       "published": "2026-12-01T10:12+09:00"
     },
     {
-      "id": "gn-d32f79062c",
-      "source": "뉴스",
-      "title": "애플, 에이즈 퇴치 활동 20주년 기념 '레드 컬렉션' 출시",
-      "shop": "아이뉴스24",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByVTNBbmNzTjhDQ1FfZjlEMjFEbFRxX0tERmxUUFlsRnRzeEtGMlJvdGgxSDNMU0djTUhDY21JdHFNM3hCblFva2doMA?oc=5",
-      "published": "2026-12-01T10:11+09:00"
-    },
-    {
       "id": "gn-f080f3e2bd",
       "source": "뉴스",
       "title": "삼성D, '명품 모니터' 日에이조에 QD-OLED 공급",
@@ -1313,28 +546,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zTTNGckZ1dzVPQmMxbTZYWlhXbERHYVhrbGJNem9tbWhqSUJHWFRvYW0weUs5WGVTWTNfdHc4S09EdDkxSFNIdXJGcGZXWXZ3WkFUNjdya1doMDlqaDRfQUsxZVNNQU1nY0hlODcxWG0?oc=5",
       "published": "2026-12-01T10:11+09:00"
-    },
-    {
-      "id": "gn-1c434aa0c8",
-      "source": "뉴스",
-      "title": "북수원감리교회, 파장동 사랑나눔 빨래방에 세탁기·건조기 기증",
-      "shop": "누리일보",
-      "price": "",
-      "category": "건조기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EVW5McnE1V2E1U0FwNFZMOGNNUTJBYVhWT1Y5eTk5N2ZrMnZsUTJ0bHpKazdXNkVEb3Yzb19xSnAwdW1jREJSVE5CcTFVRGdhYmlhenp4U21kbVNqVG0wSVZB?oc=5",
-      "published": "2026-12-01T10:10+09:00"
-    },
-    {
-      "id": "gn-1f28e8e382",
-      "source": "뉴스",
-      "title": "한우자조금, 한우 부위별 와인·전통주 페어링 소개",
-      "shop": "비욘드포스트",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xR0pZblh2SmcyejRZaWw0ZkQzcXdsQVFfTVBDeUt6djB4U3hoY3c1dnUteUl5a1F3S2pfMzBoWE1pLXEybF9jNmlaM1dMcHRxd0hfXzVrVGRacjZTRThOZS1rRThkdkxPeHdzMzl3cElRZkdvTkhOOFdFbjU?oc=5",
-      "published": "2026-12-01T10:05+09:00"
     },
     {
       "id": "gn-d11a5d22df",
@@ -1348,39 +559,6 @@
       "published": "2026-12-01T10:00+09:00"
     },
     {
-      "id": "gn-ea08fafdb9",
-      "source": "뉴스",
-      "title": "CU, 연말 와인 270종 할인…프리미엄부터 가성비 상품까지 공략",
-      "shop": "이코노미사이언스",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PSklvYWlpZVFjVTZNYnRWZUszcVZ4aWl5cGdUWXFRSkRGNmJFQWJQZTlWMWw2OWhDN29FVFptcldYZlFfWEc4d0RxcENXQ3BXN21mbVloRWxzZmZhcldIMkthR1RMcnBCZm5oMWNIbw?oc=5",
-      "published": "2026-12-01T10:00+09:00"
-    },
-    {
-      "id": "gn-d5544f8029",
-      "source": "뉴스",
-      "title": "CU, 연말 와인 수요 공략…270여종 최대 72% 할인",
-      "shop": "스마트경제",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtX2lmalUzcmNzTFl1eDRTVEJEVTREYVRCdV9vWkIybTZkWFJUelY3Rml3MDU0RUxDQnlHWG1IT05VX3A2dGt4Q1R5UVFWSUhfUE9jT1R6ZnJLeFpGLTc3bWQzanB0bTRhQldlRl9hTQ?oc=5",
-      "published": "2026-12-01T09:57+09:00"
-    },
-    {
-      "id": "gn-eb3712a807",
-      "source": "뉴스",
-      "title": "신생아 가습기, 뜨거운 증기 대비한 안전장치 함께 확인해야",
-      "shop": "지피코리아",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42dzd0Y0J2akdxeWpyQmVwb2g1VGdsdjlXQ21keExMRmZ3UmtYdHBZS20yYl8zMkhCczdPY05xamhlVkFWNjlvWHhUOVZjRTBuQ3UyeUQxaDNuSjNPS1AwV3BwTzZydHIyWFHSAW5BVV95cUxPLXdNU2NpeDhrS1cyb0ZVdkRpcDduSWR6MlFtUnJDV2tQaHB2S3VoUktaZFB4ck95bDhrZkcyTHptT1MycFg4X2lPYm9oX2dub2wyd25iaFM3Szk0SUdpYlJncWkyVXNZZU9HOWNYZw?oc=5",
-      "published": "2026-12-01T09:56+09:00"
-    },
-    {
       "id": "gn-8d372e89cc",
       "source": "뉴스",
       "title": "삼성디스플레이, 日 에이조와 손잡고 QD-OLED B2B 시장 공략",
@@ -1392,17 +570,6 @@
       "published": "2026-12-01T09:53+09:00"
     },
     {
-      "id": "gn-92621d4530",
-      "source": "뉴스",
-      "title": "애플, 애플워치 시리즈 12부터 에어태그까지…레드 컬렉션 4종 공개",
-      "shop": "케이벤치",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZQ1o0a1Npd2NtZTJtYXZFaWFWaXJKWnZqWTRNeVh1NXdKWTI0NzJtRFp3elFMZENaVFZGdmZtUldRWm1LQ3gtaA?oc=5",
-      "published": "2026-12-01T09:52+09:00"
-    },
-    {
       "id": "gn-624b5a8919",
       "source": "뉴스",
       "title": "삼성디스플레이, 日 에이조에 QD-OLED 공급… 전문가용 모니터 시장 확대",
@@ -1412,28 +579,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8ydjZvSzBkNXRSRVQ1NV9IOUNId3Qtb1ZjOGtXVExGcXNpOFVmY29xel92djJmaWNVMUJYbHIwNU9ySVhKWGdPYWloajF3NFdfeVdvT3FnMVRuVk5WaENFUzhwakctMG9PTGY4?oc=5",
       "published": "2026-12-01T09:52+09:00"
-    },
-    {
-      "id": "gn-895838549c",
-      "source": "뉴스",
-      "title": "편의점업계, 연말 맥주·와인 할인 행사…홈파티 수요 공략",
-      "shop": "전자신문",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91MHhnclM3MmcyOEpfdW1IU1dMM082cThTdUNJNkRPUVJRbVl4RE15T0k4a3lDeW81ZzRmQXROakNEckhybHl5UjF4Tkh0dw?oc=5",
-      "published": "2026-12-01T09:52+09:00"
-    },
-    {
-      "id": "gn-c3ae0cd38a",
-      "source": "뉴스",
-      "title": "CU, 연말 와인 수요 겨냥해 270여 종 상품군 구성",
-      "shop": "로이슈",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JZUUzVnhtQ2dIQllHeDRWNnlPekNnT1ZCbDI3eTVaemlpb0t5ZTNaOGIxZXRDc1lubkJjVl9WUWdiT0k2X2tpZFFOdGdYd3JjZVVqV2pEUHA4QXVOU1ItSW5wQ1JSLXFQT1RPUlBka21CMm5kbm5ldDBB?oc=5",
-      "published": "2026-12-01T09:51+09:00"
     },
     {
       "id": "gn-2d1d9912e5",
@@ -1469,50 +614,6 @@
       "published": "2026-12-01T09:43+09:00"
     },
     {
-      "id": "gn-5644946295",
-      "source": "뉴스",
-      "title": "애플, 워치12·에어팟 레드 컬렉션 출시… 에이즈 퇴치에 3358억원 지원",
-      "shop": "ER 이코노믹리뷰",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUWZHSm43UWt0dXNvVTg1VzRQTFZBRkhFNW9Gb1VBXzA0R1FHRVJwX1BadlhRMUlZXzVIay1LQVNra3o5cnJRbWVCX1N0UlhkbHd2MEVyUkM2cnVYVUxrY0pXQURuQzkwZmpmeQ?oc=5",
-      "published": "2026-12-01T09:41+09:00"
-    },
-    {
-      "id": "gn-c7a29a4ec1",
-      "source": "뉴스",
-      "title": "“음! 이 가격 실화?”··· CU, 와인 270종 최대 72% 할인",
-      "shop": "캠페인 인사이트",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53a0lIcGtudXJBX1N3bi1KMkdFcEgzcUFSYy1FQ0Fja1F0ckVzX3RCbTZQRXlMTzNtd1BGcmQycjlaVlVFM0pLb0ZFejZxZlJFajQ3a0NUV1B0b2ZDdnBsS3ZVOGlKTFdRdjhfNGNIVXhWeldW?oc=5",
-      "published": "2026-12-01T09:40+09:00"
-    },
-    {
-      "id": "gn-cf21b5b2b0",
-      "source": "뉴스",
-      "title": "\"홈파티 준비 편의점에서\"…연말 앞두고 맥주·와인 할인 행사",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0ZzhLME5lcDhkVVhuMk1JSl9aQ0NLN3N6WmtTelhjZko2OWFUOThIblFDdUN0SkptTkNhTVBwc3NKZWhPaENrUVVURDljZnJDTFZzd21FY0h3RUnSAWBBVV95cUxQdlE0SU8tTVJVQmI4bVNNc3Q4MHdhM2dfcHAyN2diMEVBX29JSmtpbUxpdGNVMW9hNDRaRFRTdVVKSTZic1hDOXRXbUM1ZEVmWWVMeHpQT2RXc1BVZVltcWM?oc=5",
-      "published": "2026-12-01T09:38+09:00"
-    },
-    {
-      "id": "gn-b9d60a6346",
-      "source": "뉴스",
-      "title": "공항서 캐리어 끌고 직행…'소맥이모' 해외서 제대로 터졌다",
-      "shop": "한국경제",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oX3pBVTVoMWNOc3Nnc0FydjdleDhLdk53TjlxNEhZVmJxdERFcld2M3FqUkR1V2dfX1h0eWxCWXN4NkE2dk55aEtjWjJRQ3IzRDBVaXpGWkhEUQ?oc=5",
-      "published": "2026-12-01T09:37+09:00"
-    },
-    {
       "id": "gn-d62b6eb397",
       "source": "뉴스",
       "title": "삼성디스플레이, '모니터계 명품' 日에이조에 QD-OLED 공급",
@@ -1533,17 +634,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fbVdsbS1Eb1UwLTY3ZHRiMndPNzYwbW5MWU9qUmxyZUlDNnVLbS1wZ0RvbmZ3TzRTaDREYW9Ba0RFeG5nRWUwTTBBMA?oc=5",
       "published": "2026-12-01T09:35+09:00"
-    },
-    {
-      "id": "gn-41de5b44ad",
-      "source": "뉴스",
-      "title": "CU, 연말 와인 270종 최대 72% 할인…홈파티 수요 공략",
-      "shop": "더트래커",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZaE5kSGlpTnNtS0NNbUNXT1hyUGxTdXhBQURUMnJoNXR3OG1KLTlOT3NDSUpNY0Ezbi1RSVNibzhLc2c1U05MZTFMRm1GMHZmZ3lzaE53aXY?oc=5",
-      "published": "2026-12-01T09:34+09:00"
     },
     {
       "id": "gn-211258ece2",
@@ -1590,28 +680,6 @@
       "published": "2026-12-01T09:21+09:00"
     },
     {
-      "id": "gn-dc36078f44",
-      "source": "뉴스",
-      "title": "\"발열조끼 위에 패딩 껴입었다가\"..저온 화상 주의",
-      "shop": "티제이비",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45NVRZekhXUU9aeWxoWEozZzdERVVLLTdhOEpCemNFcjlwMW5WejNoVVpQMVNlV1psTWJCMzRvSExlVDUtQWVPS2NfaVN5RVdKUUJYT0Vqa3IySzNr?oc=5",
-      "published": "2026-12-01T09:21+09:00"
-    },
-    {
-      "id": "gn-b1eeb52971",
-      "source": "뉴스",
-      "title": "애플워치 시리즈 12부터 에어팟 맥스 2까지…애플, `(RED)` 협업 20주년 에디션 출격",
-      "shop": "디지털데일리",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80YThEX2FsaFJsVk1BVkM3MExWSVZIWGpDNFRaRWRzem1hUUJnZ0I1QlZMVXVlQnNPQXFQRV9KMjBEcTRjQXdoR2piczdrUEFzdjJxWU11cmJnYVBuZHdJRkxKQzE?oc=5",
-      "published": "2026-12-01T09:15+09:00"
-    },
-    {
       "id": "gn-7b74fcadf5",
       "source": "뉴스",
       "title": "삼성디스플레이, '명품 모니터' 日 에이조에 QD-OLED 공급..화질 인정받아",
@@ -1621,39 +689,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrMHdMSEpnall2V001QkZtOWdVS1A3TEpsVEh4TzFmdm1FdUc4VUJORnlSZU55Z1ZuSm11QmtNa1FhZ3ZyX1JicHgzckdDU2gyZmJYSy1IZ0plQQ?oc=5",
       "published": "2026-12-01T09:14+09:00"
-    },
-    {
-      "id": "gn-667b575c8e",
-      "source": "뉴스",
-      "title": "애플, 에이즈 퇴치 지원 20주년…애플워치·에어팟 '레드' 컬렉션 출시",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SMm9RTWtNMFJFeWI2UnFNUFExNGxROHBpVUJnWnQxekNNaENkcGhjVi1MMHllaEo5MUwweTdMZkg2Sjc5YU1vSmI4Nlgwei1qVXladDhaRlNMVVlqYUlmRtIBeEFVX3lxTE5SdFBzVHJtN0N5UVBqTzJ0SzIxSVFPRTVQc3liZzluRG55ZmxMdFNKMFd6WHVhZGpnV01ubXV1ODRZMFJ3WTNCOTlXSlU5d1RMZUtqSnpmTmd2Q0U4TDRTTkRLOXAweFVxRFNYWEw4QnFWY0pSOVVZNA?oc=5",
-      "published": "2026-12-01T09:13+09:00"
-    },
-    {
-      "id": "gn-10c187d083",
-      "source": "뉴스",
-      "title": "CU, 12월 홈파티 와인 축제 진행…270종 최대 72% 할인",
-      "shop": "파이낸셜투데이",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxM3NFSWw4eWkzVHFjbWQ1V29vdFZsOWM2aTQ1bXVjVTl4czFqeEpzNXVjaE1SM1JTcEtkODhHVERrM3BzTDZ5OVppZTBnRlRvenlQT3dFQ3BOV1dmdVh2MjZSa0ZDcWo5ZXfSAW5BVV95cUxQVHdnRS1DU2w1dVZicmNuNnhrS1RjTlBuTmMxWEtRQ2pWUDZ1WG9vMGFJcUpLNWlPSEZBalhNT3JOczllWUYyaTNHQ2FFbkRJV3RPcFNtR0VCMGtVeEdlX0ZEeDNWdzBUdEpsUVlRQQ?oc=5",
-      "published": "2026-12-01T09:08+09:00"
-    },
-    {
-      "id": "gn-2563d47486",
-      "source": "뉴스",
-      "title": "샤브20, 연말 ‘샤브20 먹고 힐링하샤’ 이벤트 전개...안마의자 등 경품 제공",
-      "shop": "비욘드포스트",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kaVp3ZTNlenNrZ3h5LVhmYm8zZ0tVcFFPWmRzMms1NHM0Q29Hb3llWHNIZjV3MTU2YnhvbUhsUW5UT09MbjRCcXN6UHRnX2tmQU1NZUJpQkNjLS1nbVNZbHBxMS1HNVJUZEE5UGlxSUI0WDlOd3VFMmRfVFo?oc=5",
-      "published": "2026-12-01T09:05+09:00"
     },
     {
       "id": "gn-230146bffb",
@@ -1667,17 +702,6 @@
       "published": "2026-12-01T09:04+09:00"
     },
     {
-      "id": "gn-07badd450f",
-      "source": "뉴스",
-      "title": "나라셀라, 와인 넘어 증류식 소주 도전.. 전통주 시장 출사표",
-      "shop": "파이낸셜뉴스",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdEs5Z0Z5WE9oQ3lZeDB6Wno5cTdVWS1pZkdlczh6MVJhdWxRUUkwS3dqUXhwM3F3YkJXLVNBMDVsQ1NFanVMS2c2RklrcGhlUXNSeFkxVlVYQQ?oc=5",
-      "published": "2026-12-01T09:02+09:00"
-    },
-    {
       "id": "gn-c2a176f4d2",
       "source": "뉴스",
       "title": "[해외 캠페인] '젤다' 520만장 흥행에 3DS 명작 복귀 기대···닌텐도 특허 주목",
@@ -1687,17 +711,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzd0pnLXM0Y0FLX01ielljTV9jNF9OWmZZYmpsM0dQQ3g1Rlc1Z3hZem0wN0Jhc19mM1NLNzl2Z1NxUUQwaXFfRVVadWdBM2Jlci1DblZMNWk0YmxJdm05QlVTUDVUd3pvNmg2XzNoU2V0dS1H?oc=5",
       "published": "2026-12-01T09:00+09:00"
-    },
-    {
-      "id": "gn-f9927e4ff8",
-      "source": "뉴스",
-      "title": "와인 수입사 나라셀라, 전통주 시장 진출…‘나라소주’ 론칭",
-      "shop": "데일리안",
-      "price": "",
-      "category": "와인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQODBSbWwzaVFLYlNLWUlCSjZFYkwtd2Y5ZUFvb3VOODBmQmoteVRZSm9pOWpJdmU5MGJIS0JjOUFfdW45YlJMdEJDZ0xTZlNidm9NaVp6aGtaRGFoSTBpWkt2WjFBdTh6Wk1sQVB6YnJwRU9FdDV4WnY4ZTJTTzFmSU1WZFVaNmVod0Z0TWhrSlVEaXQ0R0dKYm42aEptLTF3SWZubWY3YWRNQzlDeDBSQzV1eTE0UXFqemV4UlVoNzZtZHFIQnI1azQ4OWhMNk5IVC1PLV9Db0hycUVTX2RLRlpsYngtNTR3aUhYZW5YMndkb0lna1M1d2VpUExtTmN6aUMwZGhIR0RXT0FMcTVYNGIwM002UXA5?oc=5",
-      "published": "2026-12-01T08:50+09:00"
     },
     {
       "id": "gn-3f6d7e487d",
@@ -1711,61 +724,6 @@
       "published": "2026-12-01T08:39+09:00"
     },
     {
-      "id": "gn-e559485c67",
-      "source": "뉴스",
-      "title": "돌아온 애플 '프로덕트 레드' 5종…기대 모았던 아이폰18 프로는 빠졌다",
-      "shop": "지디넷코리아",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQ24tcnZ6WUJpa0s3NmVJQzNTd0hiY1pKaFZaTWFjUjBzS0xRbXFmUFhYRXJxZUZlZkhTSzhWQkZvc21uY25pT1FYY1RJSmZXOHduNld3?oc=5",
-      "published": "2026-12-01T08:33+09:00"
-    },
-    {
-      "id": "gn-9915229b8e",
-      "source": "뉴스",
-      "title": "보스, 사운드 성능 강화 ‘TV 스피커 2세대’ 출시",
-      "shop": "전파신문",
-      "price": "",
-      "category": "블루투스 스피커",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBueE5Zbk5XdlNVMEVXRDU2eTFTNndkVGZjcHJyd0ZlSVJ5Yl9mSF9WNGZlc0JSRlpWb2lSN1Ruc1l1WVFpMGMxQ3NnWnJKSllSSlRNdkFQa2hzcEtnSExJQzFFUWxKcEZPV3c?oc=5",
-      "published": "2026-12-01T08:26+09:00"
-    },
-    {
-      "id": "gn-dad18341c7",
-      "source": "뉴스",
-      "title": "'패딩에 45만원 쓰느니 차라리'…중국인들 우르르 몰린 곳 [차이나 워치]",
-      "shop": "한국경제",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vdzRaT1dqWXVlSTRCcDhfZUxQd0k4YjNUeGdRNlNaNjc1cHNDdHZKVU5IRHRycHBFZVl2Z1M5Y29oLUJRUFAyVjA3bGFkazRtd2c3WEQtX09zQQ?oc=5",
-      "published": "2026-12-01T08:01+09:00"
-    },
-    {
-      "id": "gn-eb0e9786ce",
-      "source": "뉴스",
-      "title": "쓰러진 70대 '심폐소생술'로 살린 여중생 패딩 3인방 '표창'",
-      "shop": "KBC광주방송",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HcVc0UEZOYWtWcXNPd2hfYnpldDhIRHdsUmRvb1MtMkhqZkp6SFhVMXAza3BpZXRvbF9TY1dxV1V4Umw3YlhELWZQdnBxS0NhRm03WWpXTzhOTUkwZUNkaA?oc=5",
-      "published": "2026-12-01T07:52+09:00"
-    },
-    {
-      "id": "gn-cc104d9d95",
-      "source": "뉴스",
-      "title": "몽클레르 재고 1436억 쌓일 때 에르노 매출 27%↑…명품 패딩 시장 변화",
-      "shop": "동아일보",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XdUFqeHpET3RTbDFuZU1LSHZNLXRZcVBORjRjOXNCcHpHbkRabEZ1ak93YnFCWWEtVTQ4dFNUbnVvTzVFbHZZRHJlaXlJSXdIRE5tSGg1TjNYdHJ4OFh2QVc4WU9xV2hjdW9BVGFqNGlUd3RFQ3fSAWZBVV95cUxNVF9tUFBkZE91aWRraFlJS2E0QjlPcWpHS3I0aDNIUllfRGlFWlpLTXdnTk8ydzNidzJmcXBKRmcxdmRGbUxaUWt0Tk9sMzJHSFNMU19HRnp0WTkzSmh4T2xjVkFpZXc?oc=5",
-      "published": "2026-12-01T06:53+09:00"
-    },
-    {
       "id": "gn-ddbf36e08a",
       "source": "뉴스",
       "title": "닌텐도, 전세대 콘솔 스위치1 지원 지속하겠다",
@@ -1775,39 +733,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MSzFTX3h4azE1LWVDYW9RMC1HYjZENzROdGhBYlZkUU90VVJCdFJ4dEpLcS1TQVBTaWVfRVR2c29RM2loQ0RkWGEzYzBac0tVSDRmY3lIQjDSAVtBVV95cUxOcjJDNE1XUFg5bThzRno5eFppRktyQzlkQTloTzNCUmFBZXpCeVVxZmZhREs1NFBHa29NUzBwYVZlOUhUVWU0b05OOVFKUExGWUxXdU93ZVNmSU9F?oc=5",
       "published": "2026-12-01T06:39+09:00"
-    },
-    {
-      "id": "gn-8028586d10",
-      "source": "뉴스",
-      "title": "‘헐값 직구’ 아이폰·텀블러 짝퉁 주의보",
-      "shop": "세계일보",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wSGpBQzR2dGl4eEpHUFpSelhfb1BQak1fcGQ4M0FWT0tTbGt6dVozNjFQX2FaQkM0eUphRzNjSFlQcnZfZmRWb3RORzlqa0t4T2ZDZWxLTVUyZFFlOGxyeUh3V3pRaGx6aWJJ0gFUQVVfeXFMT3FJSFJvY0RWS2VZZktxei1DMFZ5MUdjV2Y2NWNaNnhrWHRvWnJxaF9TcHVLaTBFd0ZobW91UmdqYy16OWRTbDVRSWd2TjNlR05Rc1Nl?oc=5",
-      "published": "2026-12-01T06:00+09:00"
-    },
-    {
-      "id": "gn-d7c94b66fc",
-      "source": "뉴스",
-      "title": "인천광역시교육청 ‘학생성공버스’, 정부혁신 왕중왕전 대통령상 수상",
-      "shop": "한국IT산업뉴스",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xQ0x5RGdzUW4yM2NZbUF1NWxEUmoxeTRyNEgyaVVJWkVibTYxUFEtRE90YTlvN3hMQjJwX0ZDaE00XzJ4TXE0bGhIdXA?oc=5",
-      "published": "2026-12-01T05:32+09:00"
-    },
-    {
-      "id": "gn-dbb26dcb7f",
-      "source": "뉴스",
-      "title": "애플 (RED) 5종 내놨지만…워치 밴드·에어태그 키링은 기기와 묶음으로만 판매된다",
-      "shop": "위키트리",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNVEw3LXdaeWdtNXoyd2VjS1oySjQtRGM4Q0F3aUp5ODR4MlVRV25DSzVvR3lXTkZaeDBsRzJwWVhNSWUta2ZMYTBGM01vbUprcjBRZHlR?oc=5",
-      "published": "2026-12-01T03:31+09:00"
     },
     {
       "id": "gn-9c973e6dff",
@@ -1821,226 +746,6 @@
       "published": "2026-12-01T01:30+09:00"
     },
     {
-      "id": "gn-ed4365073c",
-      "source": "뉴스",
-      "title": "초저가 해외 직구 주의보… 스탠리 텀블러 97%가 짝퉁",
-      "shop": "조선일보",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1NXVXZVcjgzWDNfckxhQnJMenlkcHU1aDJTWGRPZ0VXWHNQdTJ6YmZ0cmpkd2VndlFLVVRVcHEwZFRNZTYtN3RKcFhSQndWd2d6RUZYY2JZMUQ0eTA0eEx4bXZwZ3p5ZEM5cGl2bTVRVUNNdW1qbDVSX1RrNWZuVGNVTEYzdlQxUThlN0FR?oc=5",
-      "published": "2026-12-01T00:31+09:00"
-    },
-    {
-      "id": "gn-31258b1edd",
-      "source": "뉴스",
-      "title": "애플, 수년 만에 되살린 ‘프로덕트 레드’…빨간색 홈팟·에어팟 등 5종 공개｜Global Money Club",
-      "shop": "중앙일보",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SZzVUb1ZCVC03MUVRM085N3hnaDV1dmVaVkpITGNWbDZncDE1bVRaUnZqaW1nTGMyTFB4anFJSC1pTmlGMUEySmxGSHZKZHlyOFlMVV9PR0dmZWs?oc=5",
-      "published": "2026-11-30T23:49+09:00"
-    },
-    {
-      "id": "gn-ef8cad6b78",
-      "source": "뉴스",
-      "title": "빈티지 러닝화에 위트를 얹다, JW 앤더슨의 ‘더 앵커’ 스니커즈 – 마리끌레르 코리아",
-      "shop": "마리끌레르 코리아",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PbWV6ZG9oTDhTZ0VLREVhSlhRTTRkR3NXdHhZdjVoWU5kdWVyaUNnd21DVlBFd3pCREg0MWVLQ0JGSlp4eE95UUJKZk1aTlNWXzdLOEtCenFZakk3VklodDdJSkZYbWlXYzNaYjVHOW5pZw?oc=5",
-      "published": "2026-11-30T23:48+09:00"
-    },
-    {
-      "id": "gn-fdd3bb5ab7",
-      "source": "뉴스",
-      "title": "애플, 에이즈 퇴치 기금 위한 신제품 5종 공개…홈팟 미니2 레드 에디션 출시",
-      "shop": "앱스토리",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxajNEcDhiYmliYWJ3S2RRWl96bUdpZHdEZkJkQzR5VWM5MXpiYndKV2FmQTZTdFVEbWRxRU5ScmlBa1RWRGFxX1hvcXlTOVk?oc=5",
-      "published": "2026-11-30T23:06+09:00"
-    },
-    {
-      "id": "gn-18d692a21e",
-      "source": "뉴스",
-      "title": "바디프랜드, \"올 1~11월 B2B 설치 대수 전년比 25%↑\"",
-      "shop": "비즈월드",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYRFh5R19SUnozYUo4Yk94V3FCRHM3UXhUSHU1OWRyOVFCVDcxUk9odUJCN0lBdUFkSjFrblBSQXlmWWVDOFJhbkhSNDdPZmptaE1tMXdtYnF1QUVWUE9TWHcwZ0JhVjZpZjNN?oc=5",
-      "published": "2026-11-30T23:06+09:00"
-    },
-    {
-      "id": "gn-bbf0ecd161",
-      "source": "뉴스",
-      "title": "초음파에 55도 열풍까지 더했다…파나소닉 'MC-DC25W' UV 살균 침구청소기 공개",
-      "shop": "CNET Korea",
-      "price": "",
-      "category": "청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sT3dNSkw3N0RCT0Q4T2o2eUZ4MzI5eEVjTHVCQmdIekxWajVUREd2cU1uNmVoQ1NXMjB1Y2hscDhrcDdBV2UwNGVfUXZYY09WX2lCY2hiVQ?oc=5",
-      "published": "2026-11-30T22:37+09:00"
-    },
-    {
-      "id": "gn-075c0a147a",
-      "source": "뉴스",
-      "title": "“패딩 도로 넣어야하나”…초겨울 날씨 맞아? 12월 첫날 낮 최고 20도",
-      "shop": "매일경제",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VbXg5VjhKS2pSQnpvZm91bGtrNmJVMWlfRGxyNGIwelhQTTliU3ZuVWRvYkl6YmY2TGVpM0EydVF4NjNCX3l5NHk2VjN6VVBWTUVDMg?oc=5",
-      "published": "2026-11-30T22:31+09:00"
-    },
-    {
-      "id": "gn-dd828ce0b0",
-      "source": "뉴스",
-      "title": "국제미작연구소가 시험한 공기주입식 벼 건조기",
-      "shop": "비건뉴스",
-      "price": "",
-      "category": "건조기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fZUtqcXdlZmhRMnRwODlPR0Q0U3dRWHpRaVJRenp1UExhcjM1QnRjSllQa2hEQzBjYVhBU3RIZDFHMVJKeXdpQnktRUdqWldqYmdSOXM3OHpIRXg1alZZcmtrS3RPUQ?oc=5",
-      "published": "2026-11-30T21:55+09:00"
-    },
-    {
-      "id": "gn-30e0df935c",
-      "source": "뉴스",
-      "title": "파나소닉코리아, UV 살균 침구청소기 ‘MC-DC25W’ 출시… 반려동물 털·먼지 훑는 듀얼 브러시와 17,000Pa 흡입력 탑재",
-      "shop": "야호펫",
-      "price": "",
-      "category": "청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYTR0ek54UjBzX0s5bXdOX2F6VDg1WGZrNXktZk1pdDA0MVdzNVFWelBxTnRuQmJVSjdXVlE5NDd6MW9FaGliUUdiZXRsbmc4dEFyaW9rYlRtQ1U2UTJCMXJyM3pnWWhYcDNsbHRXWl9xQUZSdGF3WTZjRVlIeHN3X2ZTdXh3cmN1aVJrN2dhMURBYldNQmRGeU5EZktWQkZWS0dCbW40UThSX0U2VHNzdnJfWFlCa3dFTXJSWXY1bGRGeXpMU1NyMg?oc=5",
-      "published": "2026-11-30T21:48+09:00"
-    },
-    {
-      "id": "gn-3017918a3a",
-      "source": "뉴스",
-      "title": "라이즈 쇼타로, 많은 캐리어와 함께 [포토엔HD]",
-      "shop": "뉴스엔",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtckpuclhmVDU1RzViS2kwZnJyVmVGTEdSc2sydmJjRDd5SDhjN0tGbHNWalVpV1M3Rm9hRE1wakkxeHZxUEtIVnExZUtDbG53T3JOTDM5TzB5M254dEszbHFIdXc3TFdG?oc=5",
-      "published": "2026-11-30T20:09+09:00"
-    },
-    {
-      "id": "gn-ca7421c748",
-      "source": "뉴스",
-      "title": "5000원 패딩 조끼 품절…다이소, 초저가 겨울 의류 시장 공략",
-      "shop": "더퍼블릭",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iYkZMamZRaTJTTWNiR0llYy1TMUZfVklrUFRzY080MFhZSzdLTEVFRjc5dWh5N0dXZ2hhSnEwODM5M2JORktKdEc0MFFZZVFBd2JQeVVicTdDNFlhQnM3bzVncnlfRFQwbUxB0gFvQVVfeXFMTU94QXBEbVZIOW1UTTN6ejI3LU5icXdUdUpEWURtLTNsdEpxdk5DelVncV8tOWFDazRhbEE0WmNKeXo1VS10M09QSnlyc1dPSGJMUzlYTXUxdGVtd0o5WW1xbEpvSGhTd2hHVWxLSjM0?oc=5",
-      "published": "2026-11-30T18:19+09:00"
-    },
-    {
-      "id": "gn-6e11e48b71",
-      "source": "뉴스",
-      "title": "'암살자(들)' 작품상 소식에...네티즌들 \"탱크 텀블러에 커피 마셔야지\"",
-      "shop": "펜앤마이크",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZZmp1SWYzNVFDN3p4QXdGcjZyMndIU1JVSlZrdC1QX0V6YUtfNVJQMGVOcmlabDY1eHpSaVBfRzg0azN5S0hRd0dTeXdVS0dYd2lqNkRMQU1lc0xOZjZHRG9pakdLVGRvWjFn0gFvQVVfeXFMTnFXR3g0M056QlhFRGNwWV9wV3V5dXlCeDFnWTBmY2t0OGZqNUUwQ0pVbWpaa1BSMVJtSXBwanVzcFo0cU5OVUhURmM4N0lXTlJvWVN1dkNtdUtjMjhiWWtsaVo5d0FrOFVFQno0TXFB?oc=5",
-      "published": "2026-11-30T18:14+09:00"
-    },
-    {
-      "id": "gn-5904af49ea",
-      "source": "뉴스",
-      "title": "아이패드 에어도 OLED로… 삼성D, 애플 태블릿 패널 공급 확대",
-      "shop": "천지일보",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jWFNhbkV2MEZsd0xsdGlsVFZ0aHhhSkJNOTBjVjIyclN6ZF93SE9NTnVZRTlRYWZ6NE00OE1XVEg4UUZZVUwzM1k2UXhvWUZXQjIzbnByYVk2U0Z0OFdVOERLRUVZQ2MyZkE?oc=5",
-      "published": "2026-11-30T17:44+09:00"
-    },
-    {
-      "id": "gn-7e7350d8ec",
-      "source": "뉴스",
-      "title": "품절 대란까지… 다이소가 5000원에 내놓은 ‘이것’, 반응 심상치 않다",
-      "shop": "위키트리",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zdnpyWFZNSGFBTEtnTmozbzFtVTE4Z2JwaVdZU2htMUprU05xZUVMcVpDWDRfSTZSWlAyNEJHTUFMclA5dTN3LVVzVElrUF81N1RtOWFn?oc=5",
-      "published": "2026-11-30T17:42+09:00"
-    },
-    {
-      "id": "gn-7de049e9d3",
-      "source": "뉴스",
-      "title": "\"오, 갖고 싶었던 건데 되게 싸다\"…해외직구 한 스탠리 텀블러, 알고 보니 '짝퉁'",
-      "shop": "아시아경제",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KSS1UbmI3c092WUYwcTdkLW1PLXBwU0FmSXJnMEhOamRheklpVEVBbGt2UFJLOHZtSWM2b0E1M2Y4NFVtTFVkeENVWUEzUXotamQ1SW9QbWNJM1Fxa05hMA?oc=5",
-      "published": "2026-11-30T17:38+09:00"
-    },
-    {
-      "id": "gn-869b9f05be",
-      "source": "뉴스",
-      "title": "“두꺼운 패딩은 공항에, 가벼운 옷차림으로 동남아행”…진에어, 겨울철 외투 보관 서비스 운영",
-      "shop": "더게이트",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MYnhfUDhKTFprb3otMXNtUmRPOUdZZUVRQ1hhY0lYSkVacUpYOGdhamlaQnMwRFJGWTcyWllJLWtkNDVRenhDakFZOXdERnpfU2FJMTE3R01YYVdpaFd5eEgxenY3ZTRp0gFsQVVfeXFMUGZabXVaSnFOUHBadUo0elNYYndrYlVtcWhsdy1DSU0xTXp1eVhoV05xUFhVMGZRVzBfelV3cloxM2FtZzFSc3NWMGNyR2RrTjhBTjlOeTdUY3JKV2ZnQVFYYUxnUHZQMEVMQ09K?oc=5",
-      "published": "2026-11-30T17:00+09:00"
-    },
-    {
-      "id": "gn-3b380ab062",
-      "source": "뉴스",
-      "title": "파나소닉, 침구청소기 ‘MC-DC25W’ 출시⋯타격 2배·흡입력 31%↑",
-      "shop": "엠투데이",
-      "price": "",
-      "category": "청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZWnQ1QkJQVFJfZ3Bib0hfM3NRV2wzYW9mVlU0bDRiTl9kNmI1YS1MWVdrOE9tWUIybTRaMk5TQzBjYjV5UkJyMG5BRURJLTZ3ZXhUcE1wdjE3dWdfWVdoVmtZMXV4dVY0Z0lHMWt6aw?oc=5",
-      "published": "2026-11-30T16:55+09:00"
-    },
-    {
-      "id": "gn-bcc99d38ae",
-      "source": "뉴스",
-      "title": "Apple 2026 아이패드 mini A20 Pro 모델 구매 가이드",
-      "shop": "شبكة تواصل الإخبارية",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuNWJ1TzdzcDJ2MWFhd05SRXNCNklKNVJPaERWb3B0cjkyV0ZpS2JPbkpjNFhWalgzZm1KTDBaV2l5NjN1MkpWb09Ob0p3UzZFcmNR?oc=5",
-      "published": "2026-11-30T16:49+09:00"
-    },
-    {
-      "id": "gn-1fcda65905",
-      "source": "뉴스",
-      "title": "패딩도 코트처럼 단정하게…장원영이 입은 코트형 다운 '아이더 라헨느 다운'",
-      "shop": "스타패션",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PblI2RWZGaUQ4Q2V0TlVtQmUyWjNoUnloWEhBWU03NE84NFR5eEVnX1lnYUFxSWgyX0JXUHk0c1pJdzVqUFA1R09vMTZBZC12VHA0VjVuUkh4NWY1MWFv?oc=5",
-      "published": "2026-11-30T16:44+09:00"
-    },
-    {
-      "id": "gn-a0406cf089",
-      "source": "뉴스",
-      "title": "인천항 직구 의심품 감정했더니…아이폰 76%·스탠리 텀블러 97% 위조",
-      "shop": "경기신문",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFT1FpN3RKT2IwTzRKRWRxSUNEcjE1THh4eVRMeGJpbXF5Z1I0ZDEtZlZLZjEzcVhYZmJhcGR1a0Y5WEFlWnFXWlprNDZBUG9KTFEwZEk4VjNEeEYxVkJ5YTFB?oc=5",
-      "published": "2026-11-30T16:29+09:00"
-    },
-    {
       "id": "gn-6e39bd5a34",
       "source": "뉴스",
       "title": "환기만으로 부족한 실내 공기질…AI 로봇이 바꾼다",
@@ -2049,17 +754,6 @@
       "category": "공기청정기",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xQlhUbEtRbUp2MU9UMElGSXFFbWViRG5yY2RkZC15SVhsMGVGMi1pbEZJbS1sWHRpSzFQeDFCR05YOE8tNGNyOEt3UXdGZU5zY2wxbXk1V0xnZE4zVlZjcmxWWERndjNXcWR0TA?oc=5",
-      "published": "2026-11-30T16:27+09:00"
-    },
-    {
-      "id": "gn-c680b756ac",
-      "source": "뉴스",
-      "title": "[김성욱의 푸드칼럼] 커피 7. 커피 한 잔 할래요?",
-      "shop": "한국IT산업뉴스",
-      "price": "",
-      "category": "커피머신",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56RHBzT3ZoZVo4bDNsX05ybjZGUDhVNTBQMFU3STdiODI5RVRoWjIzRTFQQnVpNmVjWTZ3amtZbjJUOU1sX2RhaTN5SFI?oc=5",
       "published": "2026-11-30T16:27+09:00"
     },
     {
@@ -2074,347 +768,6 @@
       "published": "2026-11-30T16:19+09:00"
     },
     {
-      "id": "gn-f41db34f32",
-      "source": "뉴스",
-      "title": "기업 휴게실부터 PC카페까지…바디프랜드, B2B 설치대수 25% 증가",
-      "shop": "서울경제TV",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5adGJ5c2J0R0taRHpjQUFMT3NZWHNTeEotc1VJM2JkM0RDN05HM2JGRnFDT0tUNHZDNG1aLXh0d05MWEdETXZTUjdwdVJ1SG5wTWNMUFo0eklWVTBWUklrQm56TjQ?oc=5",
-      "published": "2026-11-30T16:13+09:00"
-    },
-    {
-      "id": "gn-f8063b09f4",
-      "source": "뉴스",
-      "title": "\"아무리 블프라도 너무 싸더라\"…구형 아이폰·스탠리 텀블러 '짝퉁' 무더기 적발",
-      "shop": "KBC광주방송",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CUW8yLWFsRjB6eWo5eUxidktPaHFtR1ZNTHpTM1RLYVo1TndCalJBYnBBdXdtRktpbkRWOExFenNIdkhuTTlFT3pvZ21SOFBmeDZyaHRscUhFUURyeWpxMw?oc=5",
-      "published": "2026-11-30T16:11+09:00"
-    },
-    {
-      "id": "gn-d23bcd324b",
-      "source": "뉴스",
-      "title": "“헬스케어로봇이 곳곳에!” 바디프랜드, B2B 제품 설치대수 전년比 25% 증가",
-      "shop": "일간대한뉴스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKQVNSSGJIOVVtUGE4UlhiaE5GUHptaUZ3LWc0V18tY1pCUDBkcDhMeERvMDZMX3lFcThIa21vZVpEMWlQdGI2bG9zRlJUVWRnMWVhelI1amVxdnFQUjZBSkQ0UUY2OU0?oc=5",
-      "published": "2026-11-30T16:08+09:00"
-    },
-    {
-      "id": "gn-2bbed19743",
-      "source": "뉴스",
-      "title": "발열 조끼 위 패딩, 저온화상ㆍ화재 위험해서 안돼요!",
-      "shop": "산업인뉴스",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiMGRPanJHUmpjQjh3Zmx5Ym5jeFBmR0JlUGJLM213UjRLTk0wSFAxNTkxRVBDX0hBZ1ZyMkdpOHdPWU9semxRd0ZXM0N5QUVKbUI2dzIwTzdZajQ3QTZmR0h0UVVZV3RnXzF5aHVR?oc=5",
-      "published": "2026-11-30T16:06+09:00"
-    },
-    {
-      "id": "gn-9ec6ab22e8",
-      "source": "뉴스",
-      "title": "생수 라벨이 티셔츠로… 제주삼다수, 무신사와 브랜드 확장",
-      "shop": "파이낸셜뉴스",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxdEVjdllZdU1Sd1FraG1laDZ4aVVWRzNKWHI5NURLd3R3QmxFZjduNVE5eFRxdkZ0dHNyWmpLZmFTWW1RTjY2ZlZ0VWJrVXM4Qm9Mb2d3LWlKZw?oc=5",
-      "published": "2026-11-30T15:55+09:00"
-    },
-    {
-      "id": "gn-7358c29bf1",
-      "source": "뉴스",
-      "title": "버커루, 패딩 점퍼 판매 57% 증가",
-      "shop": "한스경제",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02VDRjTVhBUlA4ZGRUbFpvUUFpQjdVT3ZDZE53OVlIcXNFYzV6TU43OFY2WXVtcnA4ckNOUW8tRV9Cb3ZNRTVYeGNBZEp5UFVvZzBlMzNCSlp0OE1vSFJCTUVlQnZweFNiVUE1eg?oc=5",
-      "published": "2026-11-30T15:53+09:00"
-    },
-    {
-      "id": "gn-2f88cd2f01",
-      "source": "뉴스",
-      "title": "패딩은 공항에 두고 떠나세요…진에어, 외투 보관 서비스 운영",
-      "shop": "데일리안",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUnI3QnUwOUxqbWwwZ2tWYkRpbWhPZzdfN1BjbFJBMkJNY2IxY09TSmVjVVFLMmN1NXZUYUx1OHRNY3gyNXNfWlRCN3lKZXFGc2FUUUg0amNXZENTSUQ2SEVBVTVQdWh3a2pmc3dBY3pvWkNEem9RR2c0cUgwdlpTNm5MTUNuTWdxRWpjRFlGdmVfRUFVajZ1Z1lBN1VyemEzb2YtaE1CLWw1Y3RQbU92NjhCTHpkNndsRFdqdHZobjJ4UkdRQ3RqdzQtY1AyZUM2N0Y1dWZKcklla1BZV005dGJyYU5wUnNpVlNrbVIzUmxTdEZmWkFtNEI3WjRub3VMdWRiUk50ZFVJRlB4b3ZCRk8wbHJZZFE?oc=5",
-      "published": "2026-11-30T15:53+09:00"
-    },
-    {
-      "id": "gn-4d3973ac89",
-      "source": "뉴스",
-      "title": "\"러시아 MZ들, 동묘까지 와서 싹쓸이\" 난리 났네…40만원대로 뛴 아재패딩",
-      "shop": "아시아경제",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5maUk1NExqa205WUkwaF9VUEgtOTd3Y1F2NktQT2VvVk0wMTBEbDVtQkQzanhfZ091SnZqakl2Ml9Na1VXeUhodTViaWJERndyYm9BSnlxV3Y2RUNfTGFUSQ?oc=5",
-      "published": "2026-11-30T15:37+09:00"
-    },
-    {
-      "id": "gn-843893a8ab",
-      "source": "뉴스",
-      "title": "두꺼운 패딩 짐 덜고 따뜻한 휴양지로 떠난다…진에어, 내달 1일부터 인천공항 ‘코트룸 서비스’ 가동",
-      "shop": "더페어",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FcnZPMDVIZWRJa1BtSEJZTGs1WkhMS05CaGFSZzBPWE55Q212WGxHdm5yY0xXT0c0ZWlnRzYwYWRLVXVScjBVRUVSLTNUMTZpUGVGVS1jVmJOMTg4RFZKMlZLX2p4NmRHSjMxb2UxTDfSAXRBVV95cUxOd2RZU29GVlhzNDhteWQ4U3NQWmdYX3BRM1E4MnJ3QzlxRm5XVzNDUy1sZkhFN3pfdGtrNnhiNmJlalZadHZRQk84MWtHaU90VG5CLWtFa3dTekFHSWJVYmdvak9Wc0p4d0c0OUN6YXNSZHFIbA?oc=5",
-      "published": "2026-11-30T15:27+09:00"
-    },
-    {
-      "id": "gn-bc948b6bde",
-      "source": "뉴스",
-      "title": "[Wellness Appliances] 바디프랜드ㆍLG전자",
-      "shop": "대한경제",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rek1UNjRjcmprOHJ5SlRlODNjZFQyc3l5WWYyRHVPckNrUkQwNzBFOFNuZ1lENnNzSGh0UGpFX2diZjVlUW5xSmIyc19iVnhvYmFGMkpFRFVKVm9PdDJWb3NxOUxtOGljNExpYmh5aWtxLTA?oc=5",
-      "published": "2026-11-30T15:25+09:00"
-    },
-    {
-      "id": "gn-a87e734fb4",
-      "source": "뉴스",
-      "title": "“반값도 안 되는 아이폰·스탠리 텀블러?”… 연말 해외직구 ‘짝퉁’ 주의보",
-      "shop": "헤럴드경제",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fS0xyQnF6WnVPX0FCclloR0xILTlDNHF3aFY3c2RfTllGQ3hMZERmYm9lM3JlaGxISXZEb3BEXzBLZHpmMm5KaFFJclI0TF9RQWluSVNB?oc=5",
-      "published": "2026-11-30T15:22+09:00"
-    },
-    {
-      "id": "gn-eca09baf5f",
-      "source": "뉴스",
-      "title": "흰색 하프패딩이 부해 보이는 건 색 때문만은 아닙니다",
-      "shop": "코스모폴리탄 코리아",
-      "price": "",
-      "category": "패딩",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzakczd291YWhDbTBiYjIxR1h0X0hRQXhqSEdnQlpSQ0tGZDhfNVNvN0sxQzdscnRZQnlodlB5S1JDZ3JzRjhmUVZsQjdzbUtIQ0tVNTdlQXlEUQ?oc=5",
-      "published": "2026-11-30T15:12+09:00"
-    },
-    {
-      "id": "gn-a186531f37",
-      "source": "뉴스",
-      "title": "에스라이즈, 11번가 월간 십일절 맞아 게이밍 노트북 및 프리미엄 노트북 특별 할인 진행",
-      "shop": "케이벤치",
-      "price": "",
-      "category": "노트북 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fNFowWDAtLW1ySk8weUhCb3FlU09LcS1ZY2J0MWZGaEFsbmNtVmEyMmMxbjk0Z2czdE9ac0tpVnRTaWZ3b3poZg?oc=5",
-      "published": "2026-11-30T15:07+09:00"
-    },
-    {
-      "id": "gn-ea2eccdf79",
-      "source": "뉴스",
-      "title": "바디프랜드, B2B 시장 공략 성과…올해 설치 대수 25% 늘어",
-      "shop": "컨슈머치",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pZ0hTRG1WdUNXZ3JEVkppaXRyRGwxT3NZbGExOG12S3dVOFBlY2hOQ25wZ1puWkFMSi1YanZUaXVnSFBLQ3g0NXFLdTBXQWwzQThPeVVGU3JVOFB6dXBaWVRlLUNpUzdJRlRj?oc=5",
-      "published": "2026-11-30T15:05+09:00"
-    },
-    {
-      "id": "gn-e6a7e81443",
-      "source": "뉴스",
-      "title": "안드로이드 17, 블루투스 오디오 자동 전환 막는다.. 새 기능 포착",
-      "shop": "케이벤치",
-      "price": "",
-      "category": "블루투스 스피커",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43U29lRGJDQVJ6cXVpMHNDZUg1by0zZTcweGFLSmlIYUl1NkNGd1VBY0NmbktuTm1WbE1MYXMwWjdlMkpCbGVHdg?oc=5",
-      "published": "2026-11-30T14:56+09:00"
-    },
-    {
-      "id": "gn-845ca9aef7",
-      "source": "뉴스",
-      "title": "시중가 절반도 안 되는 아이폰·텀블러, 알고 보니 ‘짝퉁’",
-      "shop": "서울신문",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tbWd1UDRhd0hzZnMzQVg4dm5MNHRxLVV6VmE3YXFVYU9WenFLU3pTeHNOVWh0MFZ0R3QtZWFiWWRWQzlxV1BCNVgzYTBtdXc1c3pZczlzR1FOMjJqbmNOVjhjZEhZekV1Y1F2ZTZzTQ?oc=5",
-      "published": "2026-11-30T14:30+09:00"
-    },
-    {
-      "id": "gn-596438a7d6",
-      "source": "뉴스",
-      "title": "캐리어 들고 화장실 고민 끝… 강릉역에 생긴 뜻밖의 ‘배려 공간’",
-      "shop": "http://www.reporternside.com/",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CdmpGNjBEci1YRTR0ZnZYM0lmMkJrZEU1eFFoTWhTMjZUY3poR09GUmVoWlNpVTdtREZhb2sxQjJqYWFPSzFQRXZsTFU3bTVtREhGazNRa0pvNFZMTlMtVnhpaXB2X3Nqc24xVGUzZUpIdw?oc=5",
-      "published": "2026-11-30T14:23+09:00"
-    },
-    {
-      "id": "gn-a5f41fe097",
-      "source": "뉴스",
-      "title": "애플 빨간색 홈팟 미니2 매장에 등장…발표도 안했는데",
-      "shop": "지디넷코리아",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ek51OFdTZWVJMktMODFXRExSb0hqTk42QU50T29mVE9IRzBtanJYblpLWndnU3RfNi1POGt2dTF6Y0NXV1RpR1lvNkp0RWdIWnpNUXBR?oc=5",
-      "published": "2026-11-30T13:08+09:00"
-    },
-    {
-      "id": "gn-36b8095e7f",
-      "source": "뉴스",
-      "title": "관세청 인천본부세관, 텀블러·아이폰 '짝퉁'…연말 해외직구 주의보",
-      "shop": "LG헬로비전",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkUVdoVnQtR01jYzhDS1MzR21HcjNLQkJxcEdER2FBUTF1TnQ4Y1R3RXBIT25YcGt1MWtLNHdUeG5VT2x4RVhvclZ0dU9ReUxMMTVXVDJ5bmRuUVdYWmVUWWtUcWFrWUVTMC1MOFdwR3kzUdIBdkFVX3lxTE1sdFk2ME15bXBmYlZ2NnJhaVF5MVAzTlBNdlBfdTBaS3ExUVdXVW9KYVhYLS1mX3ZTMzF3aERwNm1TZjVvYi1UV283TDlwNXdDNWZIcnJ2Zk83cDl1cU1KaDZVZ18zaVRJNlEzeWVmUlhnUXMxaWc?oc=5",
-      "published": "2026-11-30T12:59+09:00"
-    },
-    {
-      "id": "gn-57c81af60b",
-      "source": "뉴스",
-      "title": "임주리 멘탈디자이너, 연수구정신건강복지센터서 돌봄 전문가 레고 소통 워크숍 개최",
-      "shop": "사회적경제뉴스",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE94MDdQU2lFU1ZFZC1rUVB6ZDhPbzFWX2RoRGFBVWphdXBUNENUXzFudTZ2QnFyN0ZXMUVjdlp3RQ?oc=5",
-      "published": "2026-11-30T12:56+09:00"
-    },
-    {
-      "id": "gn-3b0889930c",
-      "source": "뉴스",
-      "title": "해외직구 짝퉁 기승…스탠리 텀블러 97%·아이폰 75% 위조 판정",
-      "shop": "조세일보",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ra3B3ZEt4VVBRVjAzYjY2c2lCMUluU2pCaDFDNGhvQTJSdldJcWhiUGhzZ3NuMUdQZTJISVRHMkpjRi0tZWV5RkFRZ2V5RnFQR1NVTjlJRWM3RnVJSVNTRWtsQ3JZQ3FhM3QtQ2c1Zw?oc=5",
-      "published": "2026-11-30T11:59+09:00"
-    },
-    {
-      "id": "gn-b343029c52",
-      "source": "뉴스",
-      "title": "바디프랜드, 기업·기관 등 대상 제품 설치 대수 25% 증가",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OWl9GaTA4Zl9PbTg3aVdFRzc0NmtlLXg3bXdULWxzUGpWTkRPanExU01MUGR1SUNlRFJVTTdUNmJtUW1tdGJHY2RZZkR6Y2NVMDU5VTV2QVZBVUXSAWBBVV95cUxNUWwtaEhCQ1RxZlhrLWFpaU9IVmlyQkJncTBCMmdva3JBMHpXTFRtQ25EaW9GNGRub0VfNkhNQjdMZVJTOTVBMHJQNFBjRXp1NFdWajF1WXJENUdhdmFMYzc?oc=5",
-      "published": "2026-11-30T11:50+09:00"
-    },
-    {
-      "id": "gn-6831ecfdce",
-      "source": "뉴스",
-      "title": "사이버트럭 닮은 키보드가 말도 알아듣는다…AI 탑재 '사이버보드' 등장",
-      "shop": "디지털투데이",
-      "price": "",
-      "category": "기계식 키보드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51ZlFzTllrRXdmRTlvM2RDWXNhNmNQTk1oX0dwakFyWF9xdlB4bVBPeTg4NDlFbmd4NEMyTHlwc2NTanhHMERNZVp1aml1cWtoVFRpVlBZSzJIM3Y3THV2Um9kb1NEMExrM1FjamtNMnkxWXc?oc=5",
-      "published": "2026-11-30T11:41+09:00"
-    },
-    {
-      "id": "gn-1d56ba3237",
-      "source": "뉴스",
-      "title": "바디프랜드, B2B 설치 25% 증가",
-      "shop": "디스커버리뉴스(DISCOVERYNEWS)",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5Y19IaWtocFV1Si1CR3N2VkRTemgzcTgtOHYzM3FaNi1BMnhUdnhCOUxlRXZRZklHZWYybGV5VS1lWGlIZkZyTjRZNlFCY2pUeXY5UEZkampuNFZwcC1pOU1vRW5NNjhUZi0wb3pTdHU3QQ?oc=5",
-      "published": "2026-11-30T11:16+09:00"
-    },
-    {
-      "id": "gn-5e23769caa",
-      "source": "뉴스",
-      "title": "'메가 캐리어' 완성하는 조원태 한진그룹 회장…호반 추격에 '긴장'",
-      "shop": "더팩트",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0teFZRMUk2anMxZmZLV1NfTkJKLTRmZmZxTTQwT2QwMzROblEtTFptUWpoZHVaWXRvYjJpLUlZNEd1VUpSa0c2MG9SN1dYY1B3Y2tzaEZmVG1sZ9IBVEFVX3lxTFB0RUpobkwxTDJKaXRhaDZCdDAxcllydjE0WS1ORnBwaE9oc3JiS3IzaWlRMDI3Ui11c2FHWHB1YkJ2ZVBSdUY1RUdWZzZGUTF6Y1NhUg?oc=5",
-      "published": "2026-11-30T11:05+09:00"
-    },
-    {
-      "id": "gn-a81f4140e6",
-      "source": "뉴스",
-      "title": "[뉴스워커_바디프랜드] B2B 설치대수 25% 증가…공유 안마의자 사업 164% 성장",
-      "shop": "뉴스워커",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wMXpJZENSeDZFaGdpV0F2MV9VaHMtMFhwdVgyV3lQeFFxMlBoakZtR2EwWHd4QjU4T00zdGRmZkVKMGxpenBtTkF5c2twRE44amR2SmtzWktWNjJHcGQ3ZEpQYVFKZXNlRWlpNnFvS27SAXRBVV95cUxOeE9la2E4MmpHTkk5a3V4STNac0dFUHJkYm92c2U1SWhTZEx5dlgwZHl2MjhQc3RDWFJZS2l1YVNNbUJuSkRJalVIWTdLd0dLcGxoNGZBVXJPYlI3aFRIanZfSkRnTlllS1NnbHZJTWk3V3p1Ng?oc=5",
-      "published": "2026-11-30T11:02+09:00"
-    },
-    {
-      "id": "gn-8b01927ea0",
-      "source": "뉴스",
-      "title": "브람스안마의자, 브랜드만족도 9년 연속 수상...프리미엄 제품군 확대",
-      "shop": "공감신문",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55UkV1QmRmekpDTS1QazlVR0s4NlNDaUViejJRdF9YaG9vNkNpQnNtV1N2LTVtZEVNWjFDN3EyVWwtNVQ0ZWNaMGhlSUI0RGx1dWJDaTJrXzZIcy11SXBobmVmeVJRVElG?oc=5",
-      "published": "2026-11-30T11:01+09:00"
-    },
-    {
-      "id": "gn-b10985f1d5",
-      "source": "뉴스",
-      "title": "바디프랜드, B2B 제품 설치대수 25% 증가…공유 안마의자 164%↑",
-      "shop": "팝콘뉴스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHZ1ZEd05YWl9ZeXhMNjQ1bVZXRlRfT2R4TmQ2MVhsVkV6ZTR3c1d1M21jRUd6UGdWZlJqQUpxZHBSWU1ROEM5T2d4VWhCbVFwU0RBTXRWS1NveXRHT2ZpNnpQeXN0MXFlV3FydTJxZ9IBckFVX3lxTE5jQ0NBOVhyZ29pVXVmMkg2V3dISzI2b0UwYU9rQy1WbmhKNnpfYnJkOTFBV09RTWt5bWExTmpEV0VBb3EtVW1YMHpVckxrdHJRaV9fdVJJLVF3M2cxU3RzU3k5WV9KMmdWSDlYNHluVXpGdw?oc=5",
-      "published": "2026-11-30T10:58+09:00"
-    },
-    {
-      "id": "gn-97cc5367ea",
-      "source": "뉴스",
-      "title": "애플, 내년 상반기 'OLED 아이패드 에어' 출격…삼성D 패널 적용",
-      "shop": "전자신문",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yQUNGWmp5VnI1Y0JWQTkycXUtcFNyODI5RndnczhRNThWTy15eWRJUVNzRl9MZ3JBU3VCWHg0NTRjWVFLbzktSG5QbXl3QQ?oc=5",
-      "published": "2026-11-30T10:36+09:00"
-    },
-    {
-      "id": "gn-1462913489",
-      "source": "뉴스",
-      "title": "싸도 너무 싼 해외직구 아이폰·스탠리 텀블러, 대부분 가짜",
-      "shop": "인천투데이",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oVDdiNVR4cUNyZXVhUXJOZEdzOTZkckVNT2NLSE5WQ2RFNTk2LUNIQ01rQUJhdVh2M0JoNEh3MGZlX3hUalVRU1BKU1BZNm4wV1VUTUNmYms2SHRUVVo0QzdFMmhGVjczQ29PeG9LTjc?oc=5",
-      "published": "2026-11-30T10:30+09:00"
-    },
-    {
-      "id": "gn-81d15b4f81",
-      "source": "뉴스",
-      "title": "바디프랜드, B2B 제품 설치 대수 전년比 25% 증가",
-      "shop": "전자신문",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2ZG1ra3FDT3F6RC0wVmtJeWlOWTgtLXBOaU1vTHU5dG5OYXd3aHhZU2RyQVlwTGNMcDFUOFRBVkNSZUVwbnBjWkdtaEMtdw?oc=5",
-      "published": "2026-11-30T10:24+09:00"
-    },
-    {
       "id": "gn-f5b6038242",
       "source": "뉴스",
       "title": "SK매직, 팬까지 분리 세척하는 공기청정기로 위생·디자인 차별화",
@@ -2426,28 +779,6 @@
       "published": "2026-11-30T10:16+09:00"
     },
     {
-      "id": "gn-f02bb2f912",
-      "source": "뉴스",
-      "title": "시중가 절반도 안되는 텀블러·아이폰, 알고보니 짝퉁...연말 해외직구 주의보",
-      "shop": "Daily NTN",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKZ3pwOU10WVVFclF4TWZveGxOUkoyNmxYQ1hZYk1yMnl6Z0xQcnpJTkNNWGNDSFhsbHRDTldkUjMyOFd0MGhGRG1qWGdfdXctaE5GU1FHU3FHVnV5RmVTYW81eWJZcWhvaWc?oc=5",
-      "published": "2026-11-30T10:15+09:00"
-    },
-    {
-      "id": "gn-875ff8f8c7",
-      "source": "뉴스",
-      "title": "Ugreen, PB792 보조배터리 글로벌 시장 출시 - 45W 수납식 케이블 탑재",
-      "shop": "Mezha.net",
-      "price": "",
-      "category": "보조배터리",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2Zra3ZBc1pfRXZUQmlvOUtobjFXREQzcEtpSXl0UFliZTFGZ2ZzaUtoVzB3OGs0T3ROdGJHZUxMYlhIeDRJVlBNeWtudkNNYmtKX3ZHMnFHV29VLXFaVk1mQjRxOGpiZG1mNUtxdjVmdzBzNWZtVTNpaVZ1NkEzTjBRUnk0bXhGcVhmTWtlb3EwWUFRNXJqVQ?oc=5",
-      "published": "2026-11-30T10:11+09:00"
-    },
-    {
       "id": "gn-dac73ec221",
       "source": "뉴스",
       "title": "살아 움직이는 편지의 대륙 횡단 여정… 감성 어드벤처 ‘오리가먼트’ PS5·스위치 출시",
@@ -2457,226 +788,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tckJVRm1XYTBUM1hjR1ZfMENaaUgwZjJVTUx0eHptQmE0ZlBtVWhqb085N0FiSTB0S25HRGxjeEpZMjhoTVgyZllXWUg?oc=5",
       "published": "2026-11-30T10:08+09:00"
-    },
-    {
-      "id": "gn-aeb80fb32d",
-      "source": "뉴스",
-      "title": "짝퉁 의심 아이폰·텀블러, 75%·97%가 위조상품",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41cDZZM2lqS2ZZN1NCTUZHYUdTVDNVdnBia2FOQUlvSTJZWXB5cndrYUg3TEcyRlNWLUFGQm1lejlydW1SWkFfYUxFNnN4aGk4Tk5YYTdUdkF3QmUtYW5GONIBeEFVX3lxTE9YS093eDBCYU9CNGdqZFBMZERFU2pnVWNJb2doU0JLaUVkdDBwb2tjb1MwaGN2NkNtak54VDBVTnhVUFBRU2NHOEd6ZkxNNUl6NDBfeG1rNFdTQ1JPQnhCVkhENkdSWGk0LUY0aktPa0xrWXUySk5mZQ?oc=5",
-      "published": "2026-11-30T10:01+09:00"
-    },
-    {
-      "id": "gn-371fe688a6",
-      "source": "뉴스",
-      "title": "바디프랜드, 공유 안마의자 설치 164% 증가…B2B 성장세",
-      "shop": "매일일보",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fN3luYzFuZTFDamxzbWVnd1E0aXE3cnlSTWdTalBud1V2enY5cDZqUEVqdm9Xc1dpSS1uMEVZeEtLQnpaZ2dwWnZCV2FYTk1LMGtVSExNRHEzakJfQ0NuVTJIWEQ?oc=5",
-      "published": "2026-11-30T10:01+09:00"
-    },
-    {
-      "id": "gn-25a19c78a4",
-      "source": "뉴스",
-      "title": "어쩐지 너무 싸더라니…아이폰·스탠리 텀블러 '짝퉁' 주의",
-      "shop": "SBS Biz",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTOUJhZ1BTYTlqQ1Q3WUNUR0EtNENqSFRlMTd0VkFleXlCa242WC1LczVwajJkU09RVm9pcmRNMzJ1enl1WXVDZnlmeWdwcHl6SnZr0gFYQVVfeXFMTnlLcTFDY202Q3M5SjdkMDBZUEw3UEMyWFdzZnE4aHA3SHB1T2hNOVpiVy1ITjdvX2poLUFSYUhsTVBIaktkT2RZVmNQZ1BjM0VldUpEZHJLRA?oc=5",
-      "published": "2026-11-30T10:00+09:00"
-    },
-    {
-      "id": "gn-6a402259fd",
-      "source": "뉴스",
-      "title": "입문용부터 RTX 5070 고성능 모델까지… HP 게이밍 노트북 연말 할인",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "노트북 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kNzZyYUNLU0RlQ3VNLXl1SDQ3cHkxTjRWOEc4RUZtTWctb29xc3VtMnFsWm40RWlPUjBySmFmc2EwbmdTbHJFOXhNd3hybjgyMW12M0pTNGpqSjNaZTJhMGZTNzQ5WnNlOUtyMA?oc=5",
-      "published": "2026-11-30T09:50+09:00"
-    },
-    {
-      "id": "gn-51691c51bf",
-      "source": "뉴스",
-      "title": "해외직구 스탠리 텀블러 턱없이 싸더라니···97%가 짝퉁, 구형 아이폰은 75% 가짜",
-      "shop": "경향신문",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOHFCZXJVeE5Pdl9jdTNydkxWTXIzaDEzcFNpcjIyY2s3VF9MN0J2UF9YdmhTaV85cHQ1Rng3MkoxaEpCUkVXcTFHR09FRzZTeHhzWDFiR2p0QdIBX0FVX3lxTE1fNDZOX09TOWY0U2wwMkRoLWNUV1p0dU1rRzZLZ21VQlpFNzM2STIxc3ctM3pmTTN3Wm81ZHg3bmJseHJwb1pqNGdhSXBZRmtsbU8wRDU0TVRiUjZGVVRZ?oc=5",
-      "published": "2026-11-30T09:43+09:00"
-    },
-    {
-      "id": "gn-0e142b4f26",
-      "source": "뉴스",
-      "title": "해외직구 아이폰·스탠리 텀블러 절반 이상 ‘짝퉁’… 인천세관 1만6405건 적발",
-      "shop": "브릿지경제",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MemhGMHNBY05YM2FXMlduOWVCb29HMkUzb041cnM1eWZWR3V5VFhTd05NMWFhY1RtVXVBbjZvVGdibnN6TzlsMXh2eFcyYlhYS0VyYm9pZ2xVZw?oc=5",
-      "published": "2026-11-30T09:40+09:00"
-    },
-    {
-      "id": "gn-85d61f67b4",
-      "source": "뉴스",
-      "title": "시중가 절반도 안되는 텀블러·아이폰, ‘짝퉁 이었다’...관세청, ‘연말 해외직구 주의’ 당부",
-      "shop": "세정일보",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBORzVzVHNfdi1EaTYzMGhwZUxvT1FHWS0xVmV3Zkg3X0NDTXVrTmZzMDNzcUk3dF9lWGNxa0FVNmw4MkFWMGNsak94YVRMd3pOemxTOUlnc29VdjBQYVRmVW1DbXlYVGhybWMzYg?oc=5",
-      "published": "2026-11-30T09:37+09:00"
-    },
-    {
-      "id": "gn-a2714e91b8",
-      "source": "뉴스",
-      "title": "바디프랜드, 올해 B2B 설치대수 25%↑…공유 안마의자 164% 급증",
-      "shop": "아시아투데이",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ScGZNZXVkY0psdDdBOEdtVlBPS1l1OGUxQnp6VEx2R0FoekpoVXVXNUhzanRIUXZkcW5zN2VjdVE0aHI5dldZelVJYzVzdVdUczFSa05IeXNfRjF2X0R5UmU1b25nY05LLVEwclBR?oc=5",
-      "published": "2026-11-30T09:37+09:00"
-    },
-    {
-      "id": "gn-9afe9732fe",
-      "source": "뉴스",
-      "title": "시중가 10~35% 텀블러·아이폰 짝퉁 활개…연말 해외직구 주의보",
-      "shop": "한국세정신문",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12RVNUNWI1Q3cwUi1PaHdBTGtmeWFrWU1uYXFPcE9RUnBIY1dodTAzaGdYMkNBVDBXekV3R0lQaXhicUZXeW9ia1YyWXdRYmJIckNTVno1ajVFUllXbWVFd1FSc1M?oc=5",
-      "published": "2026-11-30T09:36+09:00"
-    },
-    {
-      "id": "gn-9ced22207d",
-      "source": "뉴스",
-      "title": "인천세관 \"해외직구 텀블러·아이폰 짝퉁 급증\"…연말까지 통관 집중 단속",
-      "shop": "중도일보",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWQmtmeENUZkIwLUstTkNlUjJOaXowQ1BWUnNxQUM0NG1LZVlza1ZiYTd4MER4TG5mUHpMS1ZRanV3QWE4R0ZNaVRtZzh4NFkyNU51dmxEWWJnemVrTHZGakRzcnI?oc=5",
-      "published": "2026-11-30T09:35+09:00"
-    },
-    {
-      "id": "gn-5e2a60c14d",
-      "source": "뉴스",
-      "title": "용인경전철, 보조배터리 화재 대응 훈련",
-      "shop": "용인신문",
-      "price": "",
-      "category": "보조배터리",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uNHBnMmlFd1ctSW9SNlE5OFZpaFZxcjhPRVpoYlJIWGNOQ3JxSTZsYlZPMzY0d3Y1OVB1YThwdkx1RU8zYUhxSXBJVTk0Y3dRZk9tLW5PX1phMWZPdDJHVWV0SHg?oc=5",
-      "published": "2026-11-30T09:34+09:00"
-    },
-    {
-      "id": "gn-b252f10382",
-      "source": "뉴스",
-      "title": "시중가 절반도 안 되는 해외직구 텀블러·아이폰…알고보니 ‘짝퉁’",
-      "shop": "이데일리",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQzRoU2NQRE9qdDdRNjAxMS1SU292TzhlMkdMQ0hUal9RUEtIRHIyNEhwTk5TMEZ6N0t6UUJDUWktU1NtemNCM21QblJlb25kRUNvTTlTelJjX19GWVc3Q3pUQTNkVm9zc2Y5dDBObWcwOVZTbmRtZUZzRkJ2d1FVVw?oc=5",
-      "published": "2026-11-30T09:32+09:00"
-    },
-    {
-      "id": "gn-5af632460d",
-      "source": "뉴스",
-      "title": "2035년 업라이트형 진공청소기 시장: 프리미엄화와 교체 주기가 성장 견인 - 뉴스 및 통계",
-      "shop": "IndexBox",
-      "price": "",
-      "category": "청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOHdTY1YyLWhQNHNGclp5WlQxSERWdy1fU0gtV0NzaUtnczZ1VU1sVzdRRXFqYzJQTk1jS3lOTERERnlnTkd2MXBqYzl4QU1YTHZGNUluQXZpNmhOUllhX0ItVjBRcS1QeXhacGZZNS1TLW9Pb1RKeFhyZXhBV01RVnJRN2dDYXdGb19JNENYcnlqNWU2bmpJcmNwZTZJdzM5SGxhb3MwSG9fNWFJdWZRSWZCVkl2WTRaX0xYY3NuMkdKeUZ1aUNvRU5HWQ?oc=5",
-      "published": "2026-11-30T09:21+09:00"
-    },
-    {
-      "id": "gn-017d798c3d",
-      "source": "뉴스",
-      "title": "PC방에서도 \"개운하네\"…바디프랜드, 공유 안마의자 설치 164%↑ - 머니투데이",
-      "shop": "머니투데이",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUTWNidHY5N2lfTHJwbFVIbTJ1MFkwRmZaSjBZdndMWlB1ZTREdHFwOUswZWI0eGZZZHFTY1dqdzhNMXhaYllhVzU1UkJSRXVXSzVQbDlVYllRaWUxaTRNSmMwY0FOZlZ4aXdWYk5TSdIBb0FVX3lxTFBUTWNidHY5N2lfTHJwbFVIbTJ1MFkwRmZaSjBZdndMWlB1ZTREdHFwOUswZWI0eGZZZHFTY1dqdzhNMXhaYllhVzU1UkJSRXVXSzVQbDlVYllRaWUxaTRNSmMwY0FOZlZ4aXdWYk5TSQ?oc=5",
-      "published": "2026-11-30T09:21+09:00"
-    },
-    {
-      "id": "gn-daff679036",
-      "source": "뉴스",
-      "title": "\"안마의자는 복지\"…바디프랜드, B2B 25% 증가",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WTmVRNjFJdTVobnkwM1d5SkJrRUdaa3RUQlZfQWhfaXVMNUMxR2s4aTQtZ1pmTFU2NXdkTEpjVnpZMFlJVUs1U0FyTUlMMjRGX1oxeEZ3NjZvbEd0Y2JzbtIBeEFVX3lxTFBLRmwtQTNTd3FpVnBtOE1UcXMxQ0JpbjVmYUZFOFdxOVE0c29oUHNTVm91ZmJFdHhfMnI4T2lseUJod0JaWFFtVWR2VEU0bXpTWDFEWlZNM3RWY0d3d00zTnp6OHNmZXd5TmhNR2hiOTVyUWpSRk1ySQ?oc=5",
-      "published": "2026-11-30T09:20+09:00"
-    },
-    {
-      "id": "gn-eba6903118",
-      "source": "뉴스",
-      "title": "서천군 서면 원두교회, 바자회 수익금 500만원 기탁",
-      "shop": "도민연합뉴스",
-      "price": "",
-      "category": "원두",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52XzR0ZEdBWkRZajFBT3ZyN2JrVmQ4bXkzQU5xMUY0LWt6dTFwcEZvanVBTlNyZ2MyaFVCdHpoMkhSLXdoNmpXM09BXy1qS0cxVlZJcndiZGItNVFDMjl1Mm9QZ0ZadmJJSUE?oc=5",
-      "published": "2026-11-30T09:09+09:00"
-    },
-    {
-      "id": "gn-a07dcf346c",
-      "source": "뉴스",
-      "title": "\"안마의자 편의성 쑥\"…세라젬, 굿디자인 장관상",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNTWlmZE5jeWpVY01MbjlheUJOdTlRMFh4ckZ2WDlOcmlhMmJKYW12Ny1TdE4yVFc4NVBlRjlGVlJoNFRfbkRQVmI1QU15X081ZzY5akxXT1Nsa21VTDdQb9IBeEFVX3lxTE1KWjNDa2NqT2RzTmhxZzUzQnBqckI3Mm9zcndsY2JWSVpVQnVRdjQ4bWpQR2RVM2hCZnN0anNWQVRNeFUxbFp0VnNiM0ZKbzRWVHR6eTUxcXY1RkcwejBtN3dYZ21pN3pqRXFTSTUxeG0zNEFHWWltaQ?oc=5",
-      "published": "2026-11-30T09:02+09:00"
-    },
-    {
-      "id": "gn-4688a6928f",
-      "source": "뉴스",
-      "title": "센텀 스파랜드에서 6시간 쉬면, 캐리어 보관료는 얼마일까",
-      "shop": "여행픽",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIOUdyUGRrdHpSdzhTVGUtX3U0dTFXVENSV0lIQjF0djZGczBZcmczcmNERU1lWlBzY1dZaEd4QTVVSHBoTU5NcWhQMnpOaXFQZzFOenREcGhPZGFWMFVrWWpKVWY2TWF1ZnBjNA?oc=5",
-      "published": "2026-11-30T09:00+09:00"
-    },
-    {
-      "id": "gn-1e65bc9bd9",
-      "source": "뉴스",
-      "title": "11월 30일 캐시워크 돈버는퀴즈 정답 총정리…온풍기·보조배터리 핵심 단어는?",
-      "shop": "CBC뉴스",
-      "price": "",
-      "category": "보조배터리",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uNHJlSEFjRHdpWlU2eV9QempSZmVPWlEyenJibkJUSXdGU29xTDF1UXk4cFZKRXUwV21INkxrRWZLMDdhczVFMHZUaFJHcVJXS1lGcFFZRzNGZFh5MUk5UFlVTGtseGRK?oc=5",
-      "published": "2026-11-30T08:40+09:00"
-    },
-    {
-      "id": "gn-8101041c17",
-      "source": "뉴스",
-      "title": "[이 시각 세계] \"저 공항 대체 어디야?\"‥날아다니는 캐리어에 경악",
-      "shop": "MBC 뉴스",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oVFVCY1NtNkdxY01UTjBhVXRoUmloblBWZ3YzY1M4cmlGR1JieW1ndHBMblpZZ09iT1dqNWRuZXpIbGlwWnpMdDVOQlJXNG51b1NyRkRwbXQyYTNsSFk0UVJWdmpvZ1Fra1U3cE45cnpVdmo2cmVZS2Jn0gF6QVVfeXFMUDhGRURmTmxmTEhSeXdsMF9QeGZPRU1YOGphQmtwTk9aS3RZU0dEa3NGYU1tcktGa2EtdmRwZlhVaVkxbUpWZVpENDllMjJlSVI3M2hsSEo1UjJCYnJVQ1FNc2RDb1R4TWxNaHU5d2JoSTFGQVVsaU03Nnc?oc=5",
-      "published": "2026-11-30T07:22+09:00"
     },
     {
       "id": "gn-7607fc8901",
@@ -2701,50 +812,6 @@
       "published": "2026-11-30T02:42+09:00"
     },
     {
-      "id": "gn-c180058fcc",
-      "source": "뉴스",
-      "title": "‘가습기 보이스’ 신성, ‘전국노래자랑’ 합천군 편 오프닝 완벽 접수!",
-      "shop": "스포츠경향",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BM1lIbUU2LUxWX05ZcUY3VE5LVkl2aU9xSzdTb3d1cVZfRHZZLUNCV3Y4YU9ETlFkZDlpMXpSVGVmbTk1UkU1OHV2Wkt3RnpQU0NoaUFfT2VGWW1PVmfSAWNBVV95cUxOS0d4aUc4MGlkX2ZLNUxzMVZNREF0NFJHSjlpWGJGV1ZqX0pJZ0JyN3dTRl9DbVB5YjVkX3VHdFlDZFRuTkNCa1NJTlhqX1ZfeWJBdXY3YUFydkhaRWlWTW51S0E?oc=5",
-      "published": "2026-11-30T00:05+09:00"
-    },
-    {
-      "id": "gn-96c5b5e393",
-      "source": "뉴스",
-      "title": "아디다스는 \"궁극적\"인 3D 프린트 러닝화를 선보인 Futurecraft STRUNG을 공개합니다",
-      "shop": "3Druck.com",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1pQMmlwMFMxbVg5YUg5RW5pLW5pekcyOEd3alJ5RUs3M004U19CXzRhNC1DTVYwYUNMMnNCMUpIZ3ZYM1BsSWJRWl9qUVpVc3MzQ0lnMTFvbHdQMFpPU1dVTXJnX20yOTFnMGM4R3hzTzg5UGdQRlRBUnFPM1dNUnFvTFdCQnZWRDFUc1VTLVR1LVl0TjRvazU1Q2o?oc=5",
-      "published": "2026-11-29T22:07+09:00"
-    },
-    {
-      "id": "gn-e87996cd42",
-      "source": "뉴스",
-      "title": "무슨 소문이 돌고 있는 걸까? Applu. 반환값(PRODUCT)RED와 빌립니다 iPhone 18iPad를 이용한 디자인 Pro?",
-      "shop": "Letem světem Applem",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTDNNVHlORlR6WGVYYjlqM3d3b1FmTnlYeVFFdnp3S0FhUk55SG5TZTluN3c5aGN6MHdYVUxaN0xscUFjcnFPXzJyOGNmVllqaC12WG1jS3Z0aHhINFphZ2JIZFREUmhkOGFsZDZXbm1DUGZPZjM0c2dNMVdOSjN3YTZORU5valBSbEJreXF2ZlNrSlVlTWhUa3BoQW1wSkZNMUxoUVBHY2s3SkwzZVRac29Wd19kQWhkX2F5aGdSa1habUI1RTZ6eHBMM1pTOGM?oc=5",
-      "published": "2026-11-29T20:03+09:00"
-    },
-    {
-      "id": "gn-d2f5bcff42",
-      "source": "뉴스",
-      "title": "“러닝화 아니에요” 월가가 찾은 제2의 호카…1조 몸값 ‘상남자 신발’ [오찬종의 매일뉴욕]",
-      "shop": "매일경제",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlUkFpYXNBZ2JMWVJkTzQzMlNtUkUxUHFvSFRFempmTUdtWjJ2UllmTUNBeXlnNUVRVDVOTGpheUFlaEhDN0xGbGc2TFBJbUUzVlE?oc=5",
-      "published": "2026-11-29T19:55+09:00"
-    },
-    {
       "id": "gn-775b6c0aa1",
       "source": "뉴스",
       "title": "닌텐도 스위치 2 마리오 카트 월드 번들 리뷰 및 구성 분석",
@@ -2754,325 +821,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTDhBU29MN0hONlExUGl5WUdpdlJ0M0VFdE5nU1ZnT21YcGlZSTJQbmdjN2w5TEUtaWtiUjlFaDdRSGtpNXJaX2NWU1A1cF9LUEtTX3h4ZnJHTDFneldNTkFCem1Tb1E?oc=5",
       "published": "2026-11-29T18:25+09:00"
-    },
-    {
-      "id": "gn-a0ec76d147",
-      "source": "뉴스",
-      "title": "레고 상반기 매출 21% 증가…성인용 세트 109만 원대",
-      "shop": "자본시장뉴스",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kbnc4WHBWVnZhb3lHc1lqSVlCS1dsWFVGSmFWVFE4aE1JcE9jcV9icC1sdWdWb0lJR3Y2dE13ZUZDMGVvQTJBbzhQOV9NNE15anhBc2ZVLVBEWnU5NGNmQlVmNURncEk?oc=5",
-      "published": "2026-11-29T18:00+09:00"
-    },
-    {
-      "id": "gn-f0647d2860",
-      "source": "뉴스",
-      "title": "Hi-Res 대응, 에디파이어 ‘S300’ [2026 베스트 어워즈–블루투스 스피커]",
-      "shop": "디지털포스트",
-      "price": "",
-      "category": "블루투스 스피커",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50d0p1dG41TWsyM2E1VGxwWTlWTkpjMGtwVEJPNmJiSUpuWU9RX1B0akhQdHU3Mm84ZjlvLTJUaVVLZjJHdVF3cTAtY1ZEZTNhNDRNR0pnTnlnOXF0bDAwbzh2eHFHU3dYMFE?oc=5",
-      "published": "2026-11-29T17:00+09:00"
-    },
-    {
-      "id": "gn-d874875225",
-      "source": "뉴스",
-      "title": "K-컬쳐 트렌드 반영, 브리츠 ‘BZ-KOR1’ [2026 베스트 어워즈–휴대용 블루투스 스피커]",
-      "shop": "디지털포스트",
-      "price": "",
-      "category": "블루투스 스피커",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PNF9RbVZwWExZMGVwTUNOVkYxLXRtZWl6OHY1X2ZXYldqVFdiVHZYZWo5c2JyOGNiWnFqVlBsclk0NlZ6TldsNG1qVmFsR3Jjd0lmMlk2anJ5NExlRTRkVlIwX2xFUVZ3eU0w?oc=5",
-      "published": "2026-11-29T17:00+09:00"
-    },
-    {
-      "id": "gn-9c02a9f74c",
-      "source": "뉴스",
-      "title": "블루투스 6.0 칩셋 적용, 브리츠 ‘MUSEPOP3’ [2026 베스트 어워즈–블루투스 이어폰]",
-      "shop": "디지털포스트",
-      "price": "",
-      "category": "블루투스 스피커",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yOFZBRzAxS3hEYTFyNXBVZ0xtcE5TLTJkdHZJV3BJRFdycDNFOFhPdVZLZldzdDZJUFJ6OTFlam9ocTl1ODVBbFdJYW80ZzRLU2hhQzlRUDJfUUFCV25pSlRZOTZTQ2w3NlE?oc=5",
-      "published": "2026-11-29T17:00+09:00"
-    },
-    {
-      "id": "gn-4659f1173f",
-      "source": "뉴스",
-      "title": "40mm 다이나믹 드라이버 적용, 브리츠 ‘BT20ANC’ [2026 베스트 어워즈–블루투스 헤드폰]",
-      "shop": "디지털포스트",
-      "price": "",
-      "category": "블루투스 스피커",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtak4wMGh1UlE0d1llWWlwWmM4Mi1IbmVRNmpCLTBIODJpZHFrMTNpZVdfVGMzVHU1TFdqaXJFY2hPeXVzVHdIWFNZZ1BpZEh0ZjF3eVFrbzBxdGgxNTBxZmFTRDNLQjZ5aERF?oc=5",
-      "published": "2026-11-29T17:00+09:00"
-    },
-    {
-      "id": "gn-e37d1b28a7",
-      "source": "뉴스",
-      "title": "USB 하나로 바로 사용, 브리츠 ‘BZ-AK65’ [2026 베스트 어워즈–사운드바]",
-      "shop": "디지털포스트",
-      "price": "",
-      "category": "블루투스 스피커",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wNVhZMGtJRDhkZXJLdnRuc0xUNkxSYUNTMnBaczh3ajF2SHFpeWpKS0RiQ0I0OFRyemk0c1JQVmZNbUdibk1ZRmhKQVFydGtvUzQyaHhpYm9RYWRraDVtQnpIX00wSHJiN09Z?oc=5",
-      "published": "2026-11-29T17:00+09:00"
-    },
-    {
-      "id": "gn-5115caaba0",
-      "source": "뉴스",
-      "title": "2026 가성비 운동화 추천 BEST 5 구매 가이드 : 소비자",
-      "shop": "재경일보",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LQ09rU2V5SmJFajFKQmJTcUZfWG42TDdsQ09CNkU4N0RPdmc4SlBjUkozai1HZDhuSkRDOF96ZmZKeUUyNTBhZkdiVQ?oc=5",
-      "published": "2026-11-29T16:30+09:00"
-    },
-    {
-      "id": "gn-f085dc5bdd",
-      "source": "뉴스",
-      "title": "\"네스프레소, 캡슐커피 원두 줄였다\" 꼼수 논란…직접 확인해보니",
-      "shop": "이데일리",
-      "price": "",
-      "category": "원두",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2drQ0hrT1ZGeGhxT1l5a3RsYnNtSFVHeXcwMEVyZTVsTXlISkFWbi1tSWdObVBKN3FEa1BIRnlrWHpDRmp6S2JhTXdjY29Cb0VsWjRzQW5OYlNWZ0h0VUNEUzhPMGMtVWRINlRkd3BvWlJNYlVjd3ZFcXVKa094Vg?oc=5",
-      "published": "2026-11-29T16:09+09:00"
-    },
-    {
-      "id": "gn-965d5d8733",
-      "source": "뉴스",
-      "title": "29일 픽스 가습기 캐시워크 돈버는퀴즈 정답 공개",
-      "shop": "한스경제",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zVEp1RnhwT2Y5MGU0Yk8xWWVaX0dJU2wyOHpsbVNnYWlCaUNzdkZHc1dkQnJRYzY4eTY2TGlzWlFXcDFjdHFNMjFOem1aazNwLWRESW5kbEVMQkx2ZmhXTlJ2SFI5SVh5RVMw0gFvQVVfeXFMTnU3a0ozTzY5cmdfR3VJVmdhS09MTTl2VEQwNTZlY2dIb2pHZ2VTTjRrMjJMdTVLbUJRQkVPejhsR1Y5QzdCckRPUzNabW9Ga1BEMDNud3Q0ZG5iVWpGT3V1SGFJRTU2dmhaeDJTNHFn?oc=5",
-      "published": "2026-11-29T16:00+09:00"
-    },
-    {
-      "id": "gn-ca04b0527a",
-      "source": "뉴스",
-      "title": "[김동성의 K-MOSA] 무인체계도 레고처럼 조립한다: K-MOSA의 핵심 개념 (2화)",
-      "shop": "디펜스투데이",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80c1RFRUNLMExyTkpmaDdVY21mdFJrT19oTUtmaG96QlNMWUpscnJnR041dHljcXlpaVc1a2h5YlplOGNEUGtUem0zUldJMm9oenlhd0xMLU9Jb1VZMGlnNjd6cFY4bl9YajVIWldR?oc=5",
-      "published": "2026-11-29T15:25+09:00"
-    },
-    {
-      "id": "gn-84d6e8a2c5",
-      "source": "뉴스",
-      "title": "[리뷰] 먼지·머리카락 흡입, 물걸레질 동시에⋯ 비쎌 무선청소기 써보니",
-      "shop": "브릿지경제",
-      "price": "",
-      "category": "청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LaVJIbWgxNmt0SWtvNXBySGt0WmpBOENiRjVnSnNzQjA5OTBpSTV5UjJ1eTRRZHhEMjJhN1QzTFJWRmwxNU0zTnZ6bUEzZDBHSm5iX25Ebw?oc=5",
-      "published": "2026-11-29T14:56+09:00"
-    },
-    {
-      "id": "gn-4344b0edd3",
-      "source": "뉴스",
-      "title": "세라젬 안마의자 ‘파우제 M4’, 굿디자인 코리아 장관상",
-      "shop": "파이낸셜포스트",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SWVFlTm9ZTkx4Zld2UEF0YVhaTHYtdzVPd0RtcmdIRW9DMjByV0tRS1ZzR3lJb05ieFBBSVRRamVyTzVqX3lCMnNnNnlEUU5pUnFOS1pod0dvME15ZUVXdmFNRjlubUdOQ3JwVU4zNXdxYnJn?oc=5",
-      "published": "2026-11-29T14:27+09:00"
-    },
-    {
-      "id": "gn-81ffca0b73",
-      "source": "뉴스",
-      "title": "세라젬, 안마의자·홈 뷰티 기기 디자인 경쟁력 인정받아",
-      "shop": "파이낸셜뉴스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tSHJ6ekQzUEtvcU9TanI4OXVGYmdqZkg2YzJGVWpMUEpLUkdJcm1PT1FVSHhxSjdVR0xtbnJjdlN0RzFBZ0JaWXdLek9IOFQycVdlNkFIZVg1Zw?oc=5",
-      "published": "2026-11-29T13:02+09:00"
-    },
-    {
-      "id": "gn-825b5f1177",
-      "source": "뉴스",
-      "title": "“짐 검사하다 기겁“…캐리어 열자 독거미·전갈이 ’우글우글’",
-      "shop": "연합뉴스TV",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45TUN1Nm9ZUzZCdWl3emxMYmpRaXRNeUp2ZnRSbkZvc0E0emZraFY3a0FpMUFvUzg1dXRTVk5NZy1BN0U5eTZ2UTFOTlM0bWlDWF9peDJobXJXb1l4NXRTbHMyWXNadnc?oc=5",
-      "published": "2026-11-29T12:26+09:00"
-    },
-    {
-      "id": "gn-74dffb7460",
-      "source": "뉴스",
-      "title": "원두값 30% 떨어졌는데, 왜 커피값은 그대로일까",
-      "shop": "OhmyNews",
-      "price": "",
-      "category": "원두",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOHRfMFpuREdEakhHVmVKQVVqMTZOS090MURoU0hYNVlIV0ZGWDBPZ25FaEdLZ3Backxha1U2ZVhhMTFRbUhLR2FHR0tiWU9oQVQzZGFSUV91LTlacjlWbFFRdTZsUUZZUUktZ1dOcmVqOGtlcGdNLXJaQm9ZVndjMnhoRzZpTl9oVVHSAXRBVV95cUxPT214TzZQZ0dSOF8tMThfb3UxS2RpWmFxa2hpeE9SOUdFOUJHcEJHbGRnVDhPZ3R6Y1BlenVzRnFZaEFyZkpZMlE0N3U5Sy10Y1Z0QzNyX1FEOGU1b0w0Y3ZSdEVwLU1NNnhLUEdYOURmdWl3TA?oc=5",
-      "published": "2026-11-29T11:36+09:00"
-    },
-    {
-      "id": "gn-b5c20e15f3",
-      "source": "뉴스",
-      "title": "세라젬, '굿디자인 코리아' 장관상 수상…안마의자·뷰티디바이스 선정",
-      "shop": "뉴스1",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oMWUxRUxLLWNDUUx3bzhLSzJheXpXb2V4dXd5bXhhVWhMMTB3ODBsTTJYV3NSOWVKLWRoLTZyYXFxZHByMG1vUy1VdmgyZFlVMDYxUHB5NWJ6MU0wSl9EUlM4Ql8?oc=5",
-      "published": "2026-11-29T10:39+09:00"
-    },
-    {
-      "id": "gn-781a8f7fe2",
-      "source": "뉴스",
-      "title": "[르포] 공장서 찍어내고 현장서 쌓는다… 일주일도 안 돼 2층 골조 세우는 ‘레고 아파트’",
-      "shop": "Chosunbiz",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSl9qa3Nmc2ZWZlRrd05XVFppMF80QzRNRTloSUxjV3ZKYnNvbEhVQW1Pc1RZMFk0UGJCTjcyYkNTWFdJTzhzMDAxajRpR2tTWDhraFpHb2NnOHMxUUZzRTByWlZZeEpnUVJJU1pfSEh6NHI0bDBWSjAxcFA2NjNOT05CcTVtcWdFMHpyNDMxejZmNFlSNlpPY9IBrAFBVV95cUxQWVNpZjl0UzRUQzd5V1ZtaUY1RDAxUy1FNVVmc0VtbVcwWDlBaW9XSTc2bmp3RjRsQ3hKTnlfTm5OLWV3dzVZaHNJaHJiVHBTOFhfcmJqQVlsMmtpeDhyU2tOamF1N3lTQTNjUjAtYkEtOUdVODJqbzRFdW9VT0o5NEctNF9nUnlxQ3JTbEZsZ2FxWUlhTDdxUDNEUklCYkszTmtMa0VDcUJ4RWt4?oc=5",
-      "published": "2026-11-29T10:31+09:00"
-    },
-    {
-      "id": "gn-1ed6cfe5fa",
-      "source": "뉴스",
-      "title": "11월 29일 캐시워크 돈버는퀴즈 정답…상생소비복권부터 미니 가습기까지",
-      "shop": "CBC뉴스",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0U1AzNzhwU2tUUEZubWZJQUFWaExjcXJvXzFRdEFpUEtKdzMzb0pfc0dHbmdkTXNmQ1REWDBOZW1UeV9pdjB3dTRYRUI4Q1VITjg2UHBnQW02Ql8xRGFDenhkeDczTmJR?oc=5",
-      "published": "2026-11-29T09:15+09:00"
-    },
-    {
-      "id": "gn-bdc65cb837",
-      "source": "뉴스",
-      "title": "[체험기] 테이블 밑도 파고들고, 물걸레는 구석까지… 로봇청소기 드리미 X60, 큰 덩치는 부담",
-      "shop": "Chosunbiz",
-      "price": "",
-      "category": "로봇청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVnBKSnVHMVVrbUJfbzlWOGdqa0hBQ21hSFRwVE1hMzdoaDRfWW1XX2RGSXRwcnh0VmtKV0FfVTZjUEFqZ3hCLUZoMkdhaU5LcGhjQWQ5cUZCaFZfWFpYVTRLYXVjcmdfNFh0T0RHMjZDN25Tb0RKcW9aRTFNYkV2M3NB0gGWAUFVX3lxTE5xWHV5MHh6QlRTYlowc245Y1JNanczVE8wOW8yNzBnRTlUMEhZTXZOc2Y4ejhJOWp6MzdBZlo1V0dRSUJlM1JvNFJ5U2oxSDk2WFI0MTBqaHBuNnV4WEZxSGFBeVIwZG9tY1NjU1JWdWZtOW5ERzhxZnFQQ1RmLVBDdlpyZTFIbUhNX19GbF83NEpuVGZGQQ?oc=5",
-      "published": "2026-11-29T08:57+09:00"
-    },
-    {
-      "id": "gn-5bddcb326a",
-      "source": "뉴스",
-      "title": "아시아나항공, 12월 17일 대한항공으로 통합…‘메가캐리어’ 출범",
-      "shop": "아세안익스프레스",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IUGxZMG5GbUh6akV2UFVtLUN4NFFhOTNsaThuOWdhbExHODVHa1dUYWltdFVoQXNybFhHaWprMEQtbGhBWHFrTnVrVEZlN1lTNTE0RnRvR1pzbFVMOWhGYzEyRGdzbkM1?oc=5",
-      "published": "2026-11-29T06:26+09:00"
-    },
-    {
-      "id": "gn-b64d900b5f",
-      "source": "뉴스",
-      "title": "맥북 에어 400달러·프로 250달러 할인…맥북 네오 세일이 맥 전반으로 번졌다",
-      "shop": "위키트리",
-      "price": "",
-      "category": "노트북 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XV2tNY0l1QzNsTHZWcUZTYmZmYjhybWlxdEhnbDJ3LVZFMmtqQnNCY2d6a2JuSnI4dlF5SER3MmNiWE1xWFVOZ2NJYTB4aUpaX1BIb0Nn?oc=5",
-      "published": "2026-11-29T05:04+09:00"
-    },
-    {
-      "id": "gn-d6094245f8",
-      "source": "뉴스",
-      "title": "레고랜드, 크리스마스 선물 받는 세 가지 방법 [PS]",
-      "shop": "스포츠동아",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jWkFjVkhZLUtLQzluVmpDelNvbG01bVJTbGRLV2NqbUJmenhaVDd0bGNBZ3UtVkxBUFpmWjVpdnFLbFNjTDBDU0NHOFl5anEtWUFTUkkwSkxoYjZQVUgtenF4Tzd0RHp3RTJ5enp5NA?oc=5",
-      "published": "2026-11-28T21:26+09:00"
-    },
-    {
-      "id": "gn-c6fff405ad",
-      "source": "뉴스",
-      "title": "인도 비슬레리 생수서 대장균군 추가 검출…식품당국 수질 검사 확대",
-      "shop": "메디컬투데이",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91cWlfb05KLWNFV25EdlJqZXI5VjY3dmhqNWZlNzBHU1V2RWE3NEZxNlBVS3ZJR0wtSDhqOU05TldSSkNVQ256SC1iRlhWU3dlc3F6SDhZSjh2UVhDbGlJV3R4eGVyVlpobW1lSw?oc=5",
-      "published": "2026-11-28T19:25+09:00"
-    },
-    {
-      "id": "gn-5683f5f730",
-      "source": "뉴스",
-      "title": "국가시험장에 아이패드·무선이어폰…응시자 3명 시험 무효 처리",
-      "shop": "글로벌이코노믹",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenZfU0hNOFdTal9SVklJOGUwalZJTVZYbmhWZG1jNk5kZTN6UVd5Nk94ekJ0LWwxTEFvWUw1enpPWUNROTFnRmtJVFNRRTMxTGNHVzhhR2VYNDdCQ0F5a3BlV1hNSGVfWnNMNGFrbXA5MWdXdXBpNVdCN291djRhcjV4dWY2YndhYnc?oc=5",
-      "published": "2026-11-28T18:58+09:00"
-    },
-    {
-      "id": "gn-de3894e4ce",
-      "source": "뉴스",
-      "title": "[영상구성] 종이접기·레고 블록…'이색' 크리스마스 트리",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84Z3FoajJFNFM2LTN5bm9JbklkRXhLcFF6TGw0TFgzNE9MLU1PVGgtNkkyX3RrNDMyd2VUWk9CNWNIUlhVbEtQVG1ycGo2anBJVmZPRlhjOWRLUTdtSGNpT9IBYEFVX3lxTE84Z3FoajJFNFM2LTN5bm9JbklkRXhLcFF6TGw0TFgzNE9MLU1PVGgtNkkyX3RrNDMyd2VUWk9CNWNIUlhVbEtQVG1ycGo2anBJVmZPRlhjOWRLUTdtSGNpTw?oc=5",
-      "published": "2026-11-28T16:08+09:00"
-    },
-    {
-      "id": "gn-6b280651cc",
-      "source": "뉴스",
-      "title": "건조기 산림 인접 전통사찰 불길 선제 차단… 금정소방, 합동 산불훈련",
-      "shop": "안전정보",
-      "price": "",
-      "category": "건조기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NTTYwRTl2b05jRFdJYmxoR3hHLU4yemtjeW05U1ZIM2ExSUZaN3hlQ0VZY25SdDRMWTlnUnJlQWlQcTlKOXR2UUh4Y3BTZzRwTU96czgzYWx2UkFDSVBQREZUeXY0SS1QS1FJ?oc=5",
-      "published": "2026-11-28T14:42+09:00"
-    },
-    {
-      "id": "gn-9ffc2fce5f",
-      "source": "뉴스",
-      "title": "화순군 미디어공작소, ‘상상에 모션을 더하다!’ 교육 실시 > 뉴스",
-      "shop": "더코리아",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fYTNOVDZVbGlmeVQ1QmRicjhzaGRSTWlfMEMtQW1hQlpINnRCNVVYU3Vac1FlXzJjQUEzYVpWOTZsMV9zS0dCZkE5Yw?oc=5",
-      "published": "2026-11-28T13:20+09:00"
-    },
-    {
-      "id": "gn-aa6e507fdb",
-      "source": "뉴스",
-      "title": "따라 신자, 무리뉴 감독이 신는 러닝화",
-      "shop": "GQ Korea",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOME1QcWs4LWRGNVlSSG82TV9mWXV2ZXIyZzhJZzFhMVBsTnp4U3IybnNlcjFDaWJiQzdKTkI2WnV6Sm1WN01ycEwzN3M0M2RTTFFIenl4NVVtWFhGT05uZkhQOWMyYkl4WGZXN09MM2dCai1xOGJkVDBNWElySEtXUml0MGh1NkhWQTFjMnZ3YThvSVliV2hyamROb2JfaGdjUkdPb09CQ0hjMU1XZFNLcUd2cHRwcXNsNzdKTE1hcFpyQ3ZweVpjSXlQQ1A5VWRvZFQwZVBJcnNnbW1fajlmU2RHeXpNZURFdjV5d1gzaEJfQ2s2eVg3U3hlcmN3cHZCSHV0QW1CUHlsUQ?oc=5",
-      "published": "2026-11-28T11:05+09:00"
-    },
-    {
-      "id": "gn-3bf66d33ea",
-      "source": "뉴스",
-      "title": "블랙프라이데이, 레고 매장에 줄 선 쇼핑객들",
-      "shop": "네이트",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VmluWk9RVnRuSjVuRmFMdjlOUEdzcmdnaUlyRDl3MDZBSGFkTlRFX09IZThkRktqS0xkTXFyLTlpcU0zanA3Zm8xWHY1WGFMZndJ?oc=5",
-      "published": "2026-11-28T10:12+09:00"
     },
     {
       "id": "gn-2f65832046",
@@ -3086,83 +834,6 @@
       "published": "2026-11-28T08:58+09:00"
     },
     {
-      "id": "gn-b8fd111b64",
-      "source": "뉴스",
-      "title": "유리, 고양시 ‘핑클’이었다..“내가 이효리 역할, 춤추고 청소기 받아” (‘나혼산’)",
-      "shop": "OSEN",
-      "price": "",
-      "category": "청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hOGZWQnlqaHozbkppUFJORFpZOHBYS1MzbGhvX2xaT2ZwTDZnd1hvdVpza3oxRllhTVJSV1Q0Q0hfc0lDcHI4Z2xOWTY1aWpJbF9ScA?oc=5",
-      "published": "2026-11-28T08:05+09:00"
-    },
-    {
-      "id": "gn-4d7c0d77ac",
-      "source": "뉴스",
-      "title": "로봇청소기 경쟁 2라운드…성능 넘어 AS로",
-      "shop": "IT조선",
-      "price": "",
-      "category": "로봇청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ObFdRWF9QTll0aVVLeG5MNWx0ejlRc0dtNVhvNVhSSHhYQ0xBdElkOVg3RWg0dTNlRkQ0UmI3T3JTTm1mTnpyRGNWQ3c5LW8xcjZfeDZQYlVlZjdUcFowYl80dm44SmhJUkY0b1JmZWTSAXRBVV95cUxQSUVvNXBic0hEMzhqT2h5SlVTRHFFcElKbTBzb3VJaGhmVmVzQVNpb3lsaEdqczVFbVl6YWdDNW9MNHNuOTR2WnhlcnVRZlVONFA4dUhnMGtqeVVXNzAxcEZTR1RFSlg0RnZmakFaZk5XbE4wLQ?oc=5",
-      "published": "2026-11-28T07:00+09:00"
-    },
-    {
-      "id": "gn-f9d536a17d",
-      "source": "뉴스",
-      "title": "美 젊은층, 술 대신 고급 생수 찾는다…프리미엄 생수 시장 2033년 452억 달러 전망",
-      "shop": "스페셜타임스",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkVURuN1g3OHdsU1NPV1lqclhFejZuelo4TFdyNlZhbzJCMmE1YS1VMTd4YkZxZ0VNalBrWVBxbEtoMnFyU09TQS1DMm9MVDl1MnNSclJhNVV5Q05UVWZxaWR1OVBsNTctcVNxNnFWZV9EdFE?oc=5",
-      "published": "2026-11-28T06:30+09:00"
-    },
-    {
-      "id": "gn-6ea942da72",
-      "source": "뉴스",
-      "title": "\"물티슈 한 장이면 충분\" 33년 세탁 장인의 세탁조 관리법",
-      "shop": "인사이트",
-      "price": "",
-      "category": "물티슈",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UQ0Y2XzdpeTU4Z0FmaU9ONFZzWFBHY0laekhrOHBMd3BCM081UmlCUUxSc3lRXzhMN05WODVYYWItMHZoaXgyZjRfbWJCdw?oc=5",
-      "published": "2026-11-28T06:21+09:00"
-    },
-    {
-      "id": "gn-e232324a7a",
-      "source": "뉴스",
-      "title": "붕어빵부터 여행용 캐리어까지…11월 마지막 주말 특가[주말e커머스]",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4RGxhbTBqeUdWSFppVm0zT0JqLXBaNGtLX1QxX3N3QXM0cXRGUkdRRUNrdmhKSjNLV3poT19acy1xNmtmNVFtNEd2RUZVX3Z4ak1MM21pWDFqYmVERUpNZdIBeEFVX3lxTE9hVklsTEpOb0lNclNhbU5XTE1OeWtCQTlfSkh1djN3dmJjTmZhMEItR0tmeVdQcXpFOEhwbnFVcExBN2dXa2lHSjFTYUlYRUwwVlhPdmxKWlNBZW54VGlZb0diMjYycDRiSFF3eTVIT0NzUjAyLURUZg?oc=5",
-      "published": "2026-11-28T06:00+09:00"
-    },
-    {
-      "id": "gn-4979910400",
-      "source": "뉴스",
-      "title": "“러닝화 아니에요” 월가가 찾은 제2의 호카 … 1조 몸값 ‘상남자 신발’",
-      "shop": "매일경제",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mVlJkMG5wUVdiSUsyQ1BtM19XVkNkMEJiT2xsY2gzRk5RVWJoWUpwQ2lFZ3JjY3REU2tKbVFiRjQtWjhrVkZSc0dQVEFiaVVRbHlKWHpR?oc=5",
-      "published": "2026-11-28T05:30+09:00"
-    },
-    {
-      "id": "gn-0d4f738a32",
-      "source": "뉴스",
-      "title": "유리, 고양시 핑클 이효리였다 “무대 서고 청소기 받아” 떡잎부터 달랐네(나혼산)",
-      "shop": "뉴스엔",
-      "price": "",
-      "category": "청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaRlNmVVg0S0tZMzBtdlV6VEdVdHN5aE1zbjI4Zm16Wm9faWpTWWZEeUoxcmJhNm92Tkl1czZuMTh5ZGlXTlYtUnBFM19FNEJGeURuVU1CNEg0Ung5N2NXLW9VazFCV1JS?oc=5",
-      "published": "2026-11-28T00:48+09:00"
-    },
-    {
       "id": "gn-6a914fea5a",
       "source": "뉴스",
       "title": "2026년 11월 27일: 서울, 세계에서 가장 오염된 도시 상위 10곳에 포함",
@@ -3172,17 +843,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSXpNV1llclpuaVhuREV1V19LYmtIbVpLVkhGenV4dDVvbmNqc0JSLUgwcVAtbmVUYlR3TjFCTXE1dzZHWDJyaFRFMFBMdGxLcjhORGJQQjcweEVxZ01qWF92Q2lHZTRmaHdmQkdpbEhlMGpXR0o4RGVrbTUtZUZISTRJUnZJU0ViWG5rTndvQlUzUTZFOGtITUE0YWhsQQ?oc=5",
       "published": "2026-11-28T00:36+09:00"
-    },
-    {
-      "id": "gn-b79079c503",
-      "source": "뉴스",
-      "title": "‘코발트블루 유리병’ 생수가 뭐길래…병당 2만원에도 MZ들에 인기",
-      "shop": "동아일보",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzeVFjXzlTTml2UEJPcm1Ja0cwWmd4SmdRc05HYndIM0I4MGxOZ3RXcDhsQ3hXRnZOUVBqSlpNUlhtSHlncFdEdjVSZ3NrUnI2Ujk1WUF4XzBNUWRFR1g5aU1mdVVLNHlxSEtpb0hIbko5Y3PSAWZBVV95cUxPQWJ0a29wTU1ySW9ONWtWMlk4X20zZVdDS0I1RW5yQUYyQk5wWmdWdUV0Nzc4aWZQTHBHWWlvdE9USHJkWHdPV1RtLXhiYkF5TXpmazl2QUtuRzJHcEJaeGxGamY5R1E?oc=5",
-      "published": "2026-11-28T00:04+09:00"
     },
     {
       "id": "gn-605587cf50",
@@ -3196,50 +856,6 @@
       "published": "2026-11-27T23:06+09:00"
     },
     {
-      "id": "gn-73b9c65269",
-      "source": "뉴스",
-      "title": "\"비싸고 아무 맛도 안나는데 왜\" 주가 50% 급등…술 대신 '이것'에 난리 난 미국인들 [월드픽]",
-      "shop": "네이트",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxRmhGendvTmZveW5xOXN0ZGk2MW45cDlhd2FSOXpVVjBXbzFJajR3YnBac0EzeEVmTGFDT2pTU0R5MExyQkh1VFFjakFJbTl0eFNn?oc=5",
-      "published": "2026-11-27T22:20+09:00"
-    },
-    {
-      "id": "gn-d65d508730",
-      "source": "뉴스",
-      "title": "한 병에 2만원인데도 '턱턱'…술 멀리하는 Z세대가 꽂힌 이것",
-      "shop": "아시아경제",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wLUNmM1ZDclFYZTQtMllxQkFRaHhDOHRRMUVRVFVpYjJPZ285VFNQXzhwd2RqbHdDQS0xM2Z3Wms0dDJSUi1xZEFGZV9pT1NCOHJoNjNUdFJBaHBQdk1RRA?oc=5",
-      "published": "2026-11-27T20:05+09:00"
-    },
-    {
-      "id": "gn-c549004daa",
-      "source": "뉴스",
-      "title": "WeverseSEVENTEEN Media - [HOSHI TAMTAM] 캐리어에 샴푸가 터진 날🧴🧳 | 야시장 꼬치 먹방😋 | 호랑이의 시선",
-      "shop": "Weverse",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TVndYLWR3UzE1X1pUMnMzUkxnOS14VzJsWjdtSmRqUzZXbnplZ1ZiM0k0Rjl3ZXQ2S0FlUDM5SGpVTEdZSXlxQktqRmdSRDdCZk5VdEluelVtUTZUS3R1VUo0Q1BUQQ?oc=5",
-      "published": "2026-11-27T19:06+09:00"
-    },
-    {
-      "id": "gn-7feb6c798f",
-      "source": "뉴스",
-      "title": "오텍캐리어, 윌리스 캐리어 탄생 150주년 맞아 상업용 냉난방기 선공개",
-      "shop": "전기신문",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EckhsSmxWRWdHZ0I4cTZ1LUNUYnladE91THp2MEFVSmFGRV9kSm01cW9sYUc4UERQMmZKS3F2R2VMS05oWVJ2MUdvM0Y5VHh3cWxaMjdMUWF2Y1c0T3B2NVlyN2xaNWlfTU5jc9IBcEFVX3lxTE1OZkVXOFJLXzJ1VlZHMEcyd01GYUFhTEFJY1AyQWZYd0NncXJEdWJsMERrY3ZJNXlPVWJGRnNlZEs0b0RkOEJEM1F1LU5EWVR3c3VUTXhUSFU2SDIxaTFkUXhDa3hlazJXUnZka3A4Sms?oc=5",
-      "published": "2026-11-27T18:42+09:00"
-    },
-    {
       "id": "gn-0f1bff97b4",
       "source": "뉴스",
       "title": "자율주행 공기 정화부터 비대면 건강 측정까지…진화하는 웰니스 로봇",
@@ -3249,17 +865,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QVHJhNGtoakVoT2VPUDQ3MWtuMUtEUkk3Q1FnLUs3aTlxQVd4dFI5ajRoU3RWaWZhdFdVcFViR0RZMlRKOTlwQnVERjRhT0FjX3VGVTFtZmxFcWNTREtQRUlHU0RvUUpJSzMtSQ?oc=5",
       "published": "2026-11-27T18:23+09:00"
-    },
-    {
-      "id": "gn-f0270aa6ab",
-      "source": "뉴스",
-      "title": "세라젬, KLPGA 신인상 김민솔·다승왕 서교림 프로에 헬스케어 제품 제공",
-      "shop": "소비자가 만드는 신문",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12Y0t2NXVxLTEzRVZpeS1YUlRPTk1WcHZ0T2xIVGplSGNBTUhQd21kbW9uTGVpV1o2bXVveVhMeDcxNm9jaVAwSHh4TlFuUFJTRndnOUVBVnN0MW8za2piWkVMVGxiY2N2X3M4RXZwY3VXcUk?oc=5",
-      "published": "2026-11-27T17:48+09:00"
     },
     {
       "id": "gn-07e865b628",
@@ -3273,50 +878,6 @@
       "published": "2026-11-27T17:27+09:00"
     },
     {
-      "id": "gn-4be8f419d5",
-      "source": "뉴스",
-      "title": "러닝화 대신 편안한 걸음에 집중…프로-스펙스, 워킹화 ‘플러버 라이트 3’ 선봬",
-      "shop": "스타패션",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44cXhOSnVWdXcwM01hdHlMcEowOEdFV3VBLWpBcTc4M0s2b29xYlpoaFdDR1NnZzZ4WFpUTUh2ZTgyZ2JxelhKTi05V1VZYmJROFVFdVNXRFh0NDcyYTFJ?oc=5",
-      "published": "2026-11-27T17:22+09:00"
-    },
-    {
-      "id": "gn-d228021642",
-      "source": "뉴스",
-      "title": "[2027수시] 깐깐해진 이번주 논술/면접 유의사항.. 부산대 ‘네일아트 금지’, 숙대 ‘텀블러 제한’, 경북대 ‘벨트도 빼라’",
-      "shop": "베리타스알파",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84NzAyTzNoMVVSYTc2MXhGek13bTRmWUdjV0xpdXVuZFh5RXZOUklHcVVqdHV3eldILWZaZ1BTVm9LYlhrdDlPUENUMWNIa05meUZYcU5RVFBDUF85MDhKdEpxMDZtZGM2LWtnbg?oc=5",
-      "published": "2026-11-27T17:17+09:00"
-    },
-    {
-      "id": "gn-8a9eee82a9",
-      "source": "뉴스",
-      "title": "경기도, 용인경전철서 배터리 화재 대비 합동훈련 실시",
-      "shop": "한국IT산업뉴스",
-      "price": "",
-      "category": "보조배터리",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PUW1CT2wyajNvM3RUYklJVzIydFp5ZC1kVkwxUlBtWTVwYVFxZFhndTRqYnI5WEJabTF5MnZjSldpRlZWT2pQdTR5UEI?oc=5",
-      "published": "2026-11-27T17:13+09:00"
-    },
-    {
-      "id": "gn-9cb6221428",
-      "source": "뉴스",
-      "title": "7명이 타도 캐리어 7개 이상 싣는다... BYD, 대형 패밀리카 ‘웨일’ 세계 최초 공개",
-      "shop": "인사이트",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uY2pFWVVSRWJ1dEo3ZU9lWU1rQlRwejlVSGRPM3J6TGN5RkNwNlQzOXRuNnVwRUdHWnJ3V0tBM1dWVFhZU2c2clRrbk9fQQ?oc=5",
-      "published": "2026-11-27T17:11+09:00"
-    },
-    {
       "id": "gn-4101792139",
       "source": "뉴스",
       "title": "캡처보드와 AI 프레임 보간으로 즐기는 ‘GTA 6’ 60프레임으로 플레이하기 [게이머 Pick&play]",
@@ -3326,28 +887,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UNmZZS2sycFV3X0tZTGdXenUwNjZ5c3BjdzdKUFZoN3VGVUxSX2lmcE0wV2RBcXN5clhRWTduLTBlU3Rnc3YwUkhhalAwOFJyTWUzRUhSamVTdDhtblVqY3NqQlVnaWxLMDdJ?oc=5",
       "published": "2026-11-27T17:00+09:00"
-    },
-    {
-      "id": "gn-5284e2eccb",
-      "source": "뉴스",
-      "title": "[사설] `텀블러 소변 테러` 솜방망이 처벌 안 된다",
-      "shop": "디지털데일리",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxRkk0Unk3MVk4aENsRWZfakxsZWdxQmtIZWxiNC13MXFqSjVhcUQwX0VqVHJRc25GZ3ZfSW13czFubGdNRGtUTnZsZExoZm93YkN2UnplUGl5bVh0X3MzX2hn?oc=5",
-      "published": "2026-11-27T17:00+09:00"
-    },
-    {
-      "id": "gn-ada999c1d0",
-      "source": "뉴스",
-      "title": "[레저 브리핑] 소노아임레디, 레고랜드, 놀유니버스",
-      "shop": "신아일보",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DSmZNVm0teGsycVNoeHFjSVZ1eGJrVUY2MENpb1Y5dkF6R29TdkJMT2dtRXVha0RxeWh5aGpGQTRWNTJRT1BiOTZrV1Q4UElMemR6VzlVa3FfTUpWUm51c0xSVEVmN2sxWVR0eWNxVUg?oc=5",
-      "published": "2026-11-27T16:57+09:00"
     },
     {
       "id": "gn-6781784b8f",
@@ -3361,61 +900,6 @@
       "published": "2026-11-27T16:21+09:00"
     },
     {
-      "id": "gn-0c00dae9ff",
-      "source": "뉴스",
-      "title": "\"공짜 물 있는데 굳이?\"…2만원 '명품 생수' 인기 폭발",
-      "shop": "한국경제",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1NWdyMk9HNzZ1ZlUtS05oRmU0TVZyRDQzSER3WXRsMDJYeEpnU1k5UlZ1anZsc3IxTFktdTdRMy1aUTluLVVldDAzc2FTd3FRNTMtaFViRzVkQQ?oc=5",
-      "published": "2026-11-27T15:49+09:00"
-    },
-    {
-      "id": "gn-0cc1f08877",
-      "source": "뉴스",
-      "title": "술 안 마시는 MZ들 덕에 ‘돈방석’ 앉았다…주가도 50% ‘쑥’, 잭팟 터진 美 업계",
-      "shop": "서울경제",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12STNnX2FsMmJmUGNTZUtBZW1iY0I4Q1BCV2NHdkNXb0lLdl8wdzVpVlFuaWtVMDhKSW43c01nd0NfTlFoakRmekwwT2ZGOGYzOVHSAVNBVV95cUxQOF9Pcm5CaEU2NkJDekhlS1c4WU1JY0VuWGZFNW5kSDZQT1hPYUdtd2pYQWJqeGJNbFNDWFpwSERHeXhVT3N5cmtQVFJCdDV2MER3SQ?oc=5",
-      "published": "2026-11-27T15:48+09:00"
-    },
-    {
-      "id": "gn-0bb4e04a04",
-      "source": "뉴스",
-      "title": "영하에도 달린다…러너들, 바라클라바·고어텍스 등 '생존템' 찾기",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NUE9OUnFrQjlWUlFxZG1IM21MLUdvdlZWN2k3OFY5SkRMbVBRbHhSWkI3b1p3WTVXeUpSV08xMHVsd01WN2RZdGg0RHVhaE9nRURoOXB1TzVrekcyTVBvR9IBeEFVX3lxTE9tQ09LclctZ1lJaFFFMHZVVHl2TnlTbVlfa2JZRmRTNmU5S3p1RjdCVS1Pbm40LXZHUTRCZnE0YTNXOHI3a2NhclA2Z1VsZm0zWDZUQkpQQWZzdDhqSXFsamlSTFdKRkhKVzZaTFRqUU9TRXBKVmUwRg?oc=5",
-      "published": "2026-11-27T15:45+09:00"
-    },
-    {
-      "id": "gn-efccd82434",
-      "source": "뉴스",
-      "title": "레고랜드, 12월 27일까지 연말 경품 이벤트 전개…총 100명에게 이용권 증정",
-      "shop": "열린뉴스통신",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SdllBVThKUTl6MXc1LWZ5Ym93ZUd4VWNKU2VMdU4ya3J4Um9idG0wXzVnSE1uWU1hU3BRa0h4aTZGdWM2Y0ZHNU9XdXprYkpnM3dMVjl4YUVXeHB6NXlHSGMwYm9hQQ?oc=5",
-      "published": "2026-11-27T15:11+09:00"
-    },
-    {
-      "id": "gn-31a51ac9d2",
-      "source": "뉴스",
-      "title": "텀블러에 소변 테러...피해 여학생에 \"이번 일, 인생에 활용하라\" [이슈톺]",
-      "shop": "YTN",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fbmRBWTV0REo4YUdETXZ6YVpnZHBqWnoyOFFCT0dwblFvZ0FieFJMSS01MEV1QmI3WlM4bzdCX3Vxdzk5RkhiOXNndXpOeDlpcFE2dUVKcXVoUHY1MlE?oc=5",
-      "published": "2026-11-27T14:50+09:00"
-    },
-    {
       "id": "gn-a39d64caa6",
       "source": "뉴스",
       "title": "[솔로이코노미] 1인가구 디자인은 작으면 끝?…LG전자 수상작으로 본 '혼삶 디자인'의 기준",
@@ -3425,325 +909,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NckxWRmltRVBqWV9qbkJBY01fVnFkanU5RFVKTmRpamY3SVRRVVlDZkp6S0lCUlJ1bkFJV0p2MEVla0tiX2d2MjZuODB0dDI2VGw0WWNhZzhFMVBfS0F1Tm5DVlJ0YmdnVlE?oc=5",
       "published": "2026-11-27T14:41+09:00"
-    },
-    {
-      "id": "gn-0ad5896f2f",
-      "source": "뉴스",
-      "title": "[똑똑한나들이] 이랜드 켄싱턴리조트 서귀포, 레고랜드, NOL, 파라다이스, 이랜드 이월드, 마리오아울렛",
-      "shop": "에너지경제신문",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91Y2ExRjZBV1h4NXdpaWRzUThYa19qU2tlQmtacVIzV01UaTBKMmR3QjNlVzh3ZjYzYkU3cERmWHJCWWpSVF9ILVBDM1dBZ3lETzRUTE05bzAwanc?oc=5",
-      "published": "2026-11-27T14:30+09:00"
-    },
-    {
-      "id": "gn-83dbdd1d67",
-      "source": "뉴스",
-      "title": "애플, 20인치 폴더블 아이패드 개발…출시 2029년 전망 [테크지식NOW]",
-      "shop": "솔루션뉴스",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KOVlUMmFnNkk1eUdpMmF3RHJNWWJqR25QbWs2TGZCVDBkekFIekt1Ym5ncDBEVktmXy1PTEFrYjN5OFBKSHVORWxFY3hOUDBWSzQyVDlKb2lJdVNOYm9UTFhnUjR5c2ZBNTBn?oc=5",
-      "published": "2026-11-27T13:21+09:00"
-    },
-    {
-      "id": "gn-4621224c91",
-      "source": "뉴스",
-      "title": "술잔 내려놓고 물병 들었다…미국서 더 뜨거워진 ‘명품 생수’",
-      "shop": "매일경제",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MZnVRa0lTMlh3V2d2VENCQlFGVlR3TFA5RGo3WXZ3MFA5cWtmU0VhWTlEajFiYm1GX1F0WlhSaGhNVnI5QlBmQkFfZEROck9scW1CaWd3?oc=5",
-      "published": "2026-11-27T12:28+09:00"
-    },
-    {
-      "id": "gn-1b29b2538c",
-      "source": "뉴스",
-      "title": "레파코리아, 반고체 배터리 기술 적용한 5,000mAh 무선충전 보조배터리 ‘C06’ 출시",
-      "shop": "테크월드",
-      "price": "",
-      "category": "보조배터리",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03UXktMmNLdFEwSmY1a2gteUpaNU43R0ZDN0hraHVvczJSbXFMenVKNTUya3NQOW5JVkY4VzFDT3FWQ0FRUHNwUWI3TG5qVXliS1FsSDJvOElEVkdqVWdQcjF4ZmtGVnA0?oc=5",
-      "published": "2026-11-27T12:12+09:00"
-    },
-    {
-      "id": "gn-e22bfeeadd",
-      "source": "뉴스",
-      "title": "[초점] '메가캐리어' 앞둔 조원태…누나·사모펀드 넘자 이번엔 호반",
-      "shop": "자본시장뉴스",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mMDBxci1nVUNwaFBZMjhKVDhyOVoybWlZWmdXMGN6ZVN3YXBaQlI5ZXI3cUl3ZmdwbmxqaXY5MmYwUWVSSGQxZHhaT2dvUFhSSXpjaTFYVGNQdUE3OGR0djJ6WlJhZGs?oc=5",
-      "published": "2026-11-27T12:00+09:00"
-    },
-    {
-      "id": "gn-f78ec509c3",
-      "source": "뉴스",
-      "title": "\"캐리어에 6개월치 무사 통과\" 구멍 뚫린 마운자로 통관…선 넘으면 밀수·약사법 위반",
-      "shop": "로톡뉴스",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05bmstRkhNZTlUdHNxR2xDaThFS3FRdDZXVDhLRkpITzU4MFN0X1NjUi1nRktyZFgwQ1FKVXl5aG9lWGVuN2diZG5DaVhrVk5MUHR1U3RfUzdHZw?oc=5",
-      "published": "2026-11-27T11:39+09:00"
-    },
-    {
-      "id": "gn-a8fd1c6277",
-      "source": "뉴스",
-      "title": "레고랜드, 크리스마스 선물 쏜다… 이용권부터 레고 상품까지",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Uazg2UXBtYnBaMEhJdTlfWTBFRUxfajJXUzZaWmNvSmZCbjlBcU42QllWRzIzdl93ZktSR1F3NzFpdXNvOEdTWkZoM1VLZU5BTXViN1ZZLUJjWVlFNkRzWVN5aGUxdnBjQnYtYw?oc=5",
-      "published": "2026-11-27T11:33+09:00"
-    },
-    {
-      "id": "gn-bea78ed0d0",
-      "source": "뉴스",
-      "title": "세라젬, '2026 KLPGA 대상 시상식'서 척추 관리 의료기기·안마의자 제공",
-      "shop": "핀포인트뉴스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FTlhOa2hMSHJWVTlNZU94Y0oyUjBjdlJLQl9YUmM2Tm9HSmVmemtWbDBsRkg0SFhZV2duZ0JxaDJGZ0J3S092U25kX0ltenZVejBnRWd5bzhYT1ZudGpuZnlpN3ZUNk9lXzlaMVI3Y2MwMjDSAXdBVV95cUxOblZpOGFES09OWXIxNWtpMjhSazQyTkc4U3A5YUg4TmJrRnZDR1dzN0F3TjN5d1MxU196dHRlRnhJMmhDNE1ZTGlHM1d2V01nUVMtcmJvV3hUVEk2OTlZRlZ3bUh4emplcnM5U1lZRy1pRHZ5ajVxUQ?oc=5",
-      "published": "2026-11-27T11:18+09:00"
-    },
-    {
-      "id": "gn-cf32ebaf46",
-      "source": "뉴스",
-      "title": "텀블러에 소변 넣은 남학생은 학교에...모르고 마신 피해 여학생은 '자퇴'",
-      "shop": "포커스타임즈",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wQng0eWtac0ZJWEpyQThLRG51U241RnJpSUhUNk9TcFA5cnlsb2RQMlVBUlhMSW1lekF6WngyZ3Y2ZTNvUUhlbGtXSWdEVVJZaDgyaFJoa1E?oc=5",
-      "published": "2026-11-27T11:17+09:00"
-    },
-    {
-      "id": "gn-ef226f23d2",
-      "source": "뉴스",
-      "title": "[돌직구 강력반]여학생 텀블러에 ‘소변’…피해 학생은 ‘자퇴’",
-      "shop": "채널A",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16bFBTRDNEVjhJaG02aUF0X202ZFJ5akNqM2U4anRDbUoyaVBQbHRJdmI3TVhYTkdKT2xKOHVwUGduUnZVb2FVS3R4MERMeHJBY05GZmpnTjdNMVZKOFZv?oc=5",
-      "published": "2026-11-27T11:06+09:00"
-    },
-    {
-      "id": "gn-4b84f12720",
-      "source": "뉴스",
-      "title": "배스킨라빈스, 무신사와 '40주년 기념 컬렉션' 선봬…티셔츠·텀블러 등",
-      "shop": "핀포인트뉴스",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KUDNyME5MTXJXc2w1c1lFNzBxZW1DUmpQMWFlQTBBU0VUZTR2ZUx1T1RGLUNnNUdjbm5ZSDZ5MkpTbXdOV2pxQVZsTVJfckg1Y3BaUTkxNkdRb3p5eDBCWWpPNWtUTUthZExNRjdwZGx4cWfSAXdBVV95cUxOdmFNbmZaV2dEQi1PRFRqR3hrVVNJVGh0d1BpaGI2MlppWFVPOEVzcmNCaHBZbXR0QWFBaFFEd1dVeXEyTS1SMWVzVzJ4U21NZ3l4emVsUkV6cFpaUG1ySHpqbXlrWkVKM3JFaF9WeDBLNTFxVzdQWQ?oc=5",
-      "published": "2026-11-27T10:53+09:00"
-    },
-    {
-      "id": "gn-91d43a83ea",
-      "source": "뉴스",
-      "title": "닥터오레고닌, 왕느릅나무로 근력·근기능 이중 기능성 인정",
-      "shop": "이지경제",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xcHJnSmxKdnVsYm8tbFQxcTBXNGdTSmRYazBtc2dKbkxXYnBHSFpJT25TMExKQ3F5ZjlXRDFOYURPb2Jmd3RxbGJBWDVkYUJHTW1WRGNtZDBSX1ppRDNSV2dfc1BVQnFiWUItMGt3?oc=5",
-      "published": "2026-11-27T10:51+09:00"
-    },
-    {
-      "id": "gn-2aa3b8d741",
-      "source": "뉴스",
-      "title": "\"술 줄이고 물 마시자\"...美 명품 생수 시장 폭발적 상승",
-      "shop": "이슈밸리",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1USnpoS3IwOVVBOUFkUTU1aThyeHRVaVd4X0d5bmpQTHdNOUJjN2VpaWZMOGhmMW42cWpSX1NySk1takJ3WmVYcElRUTQtSWZBLUY3c05lcHlxNEVsN195LUR2M25uTEtXYnpIT0dR?oc=5",
-      "published": "2026-11-27T10:19+09:00"
-    },
-    {
-      "id": "gn-fa2916ad5d",
-      "source": "뉴스",
-      "title": "“20년 만의 3관왕 김민솔부터 생애 첫 우승 주역까지”…세라젬, KLPGA 대상 시상식 부상 지원",
-      "shop": "더게이트",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnSzJUeVd0RG11QS1LbTNFMlNnRU9iZTJKYmE1a0wwVk1EQl9JZXJVMU0wOWRXWUdrZ01aUFAzdUV4NlRLQ25xU2Vyekk3Qm9JY29kNHFVRWdVWE9KaFB3QllXcjNWejJp0gFsQVVfeXFMT2c3VmlNbkNieGtVeEZDZmNxTU9CUFN0Z240bkFaODFJMEY2RHRPUUkwRGhDQXd2WkdEaXp3ejVqUEt3RGtXNzFmN2hJMng0U1k5bjBQRXJRWVdGOW5sODhXd2tEUElUWTZPdG5V?oc=5",
-      "published": "2026-11-27T10:07+09:00"
-    },
-    {
-      "id": "gn-bd9a0ed155",
-      "source": "뉴스",
-      "title": "여학생 텀블러에 소변 넣은 남학생은 학교에 남고…피해 여학생은 끝내 자퇴",
-      "shop": "미디어인뉴스",
-      "price": "",
-      "category": "텀블러",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RLS1PYXU5ckxwemxVLS1nQjU5SlJCeE9lYWI0Vmk5bzR4UnZCOVZ4LS1TZ0hISVpuLS1NQ2xSOWR1TGI4NVVxb0RFOHNvUTRfUkFVQU10ZVV1SV91UHo5ckJqUjNxS0VZSWJpbGFn?oc=5",
-      "published": "2026-11-27T10:02+09:00"
-    },
-    {
-      "id": "gn-9c0078ec95",
-      "source": "뉴스",
-      "title": "세라젬, 'KLPGA 대상 시상식'에 헬스케어 제품 부상 지원",
-      "shop": "지디넷코리아",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZzkyZGsxd2pCOUJhcjVrbTFnNlZ2T3hzUmJ1NFJCS2FVdnFMdzBxMHRnYm5aTWtTYnkwSjVQaGtRWS1ZSlBlbHdicUtrd202MmtjTzd3?oc=5",
-      "published": "2026-11-27T09:58+09:00"
-    },
-    {
-      "id": "gn-620db4d5c2",
-      "source": "뉴스",
-      "title": "술 대신 물 마시는 미국…고급 생수 시장이 커진다 : 경제",
-      "shop": "재경일보",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ieDE4ZVNTM3RYQ0NUX0Zzd1JCZk5oclc4Wjc0SHpsN1AxTTZVdTBaNHdDXzViVU8yQU9FQi1pbUpDQ09mQTFzVFNGRQ?oc=5",
-      "published": "2026-11-27T09:56+09:00"
-    },
-    {
-      "id": "gn-5d1266e7b9",
-      "source": "뉴스",
-      "title": "세라젬, ‘2026 KLPGA 대상 시상식’에 헬스케어 제품 후원",
-      "shop": "스트레이트뉴스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrMXpscDhoS0Y3ckg1X2pTbk9DQUVIc1VteTl4MWdJeXBZNzF6VnBYNTdUbWJtX1c4Z0Y1SFVyT05JdDV5SGJWU1FPTWNCcXZYTDFiUmZoek9pX3JMQlQyRXY4X0gzTFFPVGxfV0V3OU9GRUHSAXdBVV95cUxQSmowRWRySGdkemlveTVlZXk4ZzFLeXg4VW9GWHpUVUtIMldkS0pCbHV3U3RUOTN4aXRManUtUWhLUy1BcTRZRHJnbHZRQmROS2JDYXFFR1dRM24wVDI3eW5Hc2tyeW55UEJLTTdNekFNWGRIOTNRTQ?oc=5",
-      "published": "2026-11-27T09:50+09:00"
-    },
-    {
-      "id": "gn-ec8368d667",
-      "source": "뉴스",
-      "title": "\"김민솔에 의료기기\"…세라젬, KLPGA 시상 후원",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "안마의자",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53R3ZlNW1SYUZFTTV3M0FuUzVLazFHNmN1ajNuOEJFbzhRblR2VWpNOUJmLUo0anU5LXVabVlSWDlqM3RLbk1wYUpXaG92VWEtR2t2YzZseVJVeDV2VVFqMdIBeEFVX3lxTFB1Njc0ZjRjNktBUkpOaUZOTXZvWFBRN0ZoVjdoZ0F5bWg3ZXVHN2JnMndsQ2lVWWNCQ0ltREZaVm51QS03enFhM09KZnZpZ2E2cjB5V0xYelhFbGpoTVYxV0QxS2dvWXV5Y21HRlR5WFpUcTZnNXVrNA?oc=5",
-      "published": "2026-11-27T09:40+09:00"
-    },
-    {
-      "id": "gn-54217bb3f1",
-      "source": "뉴스",
-      "title": "레고랜드, 크리스마스 시즌 고객 참여 이벤트 3종 선봬",
-      "shop": "매일일보",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XSW5mY01NZG54WFMzS1R5eFYyT2c3T0ExQWxYbTZCNEJLTkppb1NQSGM2cXY2QnpCbTBiVHM3TnpHMTlLNzJka0xBZjVZZmxkbVB1Y2tHZHBiRHhZNk1ia3RpWWg?oc=5",
-      "published": "2026-11-27T09:35+09:00"
-    },
-    {
-      "id": "gn-e93555d54b",
-      "source": "뉴스",
-      "title": "술 덜 먹는 미국에 명품 생수시장 폭발적 성장세",
-      "shop": "연합뉴스",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nLXZZZllGWDlhVmhnZjhJRXdvSm9BSk1wbXZpejVFX3JjNnJ6VGhma0VwYVhsb2FIaDgwYm40d1BZQ3NybnB0dmVtT0hadV9pQmhpUFItSTFZQ0nSAWBBVV95cUxNWXBvcjNoMnNWUUF6bDktN21ac0YwX2Z3LXdnYk9uOC1UaEhubFdWUFUxZ0xJS1JxRGZ6WnRBUFFPdHFZYkxhRjE5OXE4SGdDS3hTS1JLNmZSeW5HMGNoaHE?oc=5",
-      "published": "2026-11-27T09:27+09:00"
-    },
-    {
-      "id": "gn-bc1f16e54f",
-      "source": "뉴스",
-      "title": "레고랜드, 크리스마스 선물 이벤트…\"연말 따뜻한 추억 만들기\"",
-      "shop": "세계일보",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zNm0zWVNNZHNEem5zR2FDdUZDZlVDWVFzdUtueHEyMExpVFBCTWV0X2IwSU9WTmdqRlRRUjFCNFZ2Q21ic3RxeDZTYUh0R3JHdXlPeW81S29RMzVKQ2RyQWQ4MEtpN0g5cHVF0gFUQVVfeXFMUC1qZlNZY1p5WWVlSm9zV19FTWJTZW5UZXE4ekZYY2xvTmFvTUE5QVlhU1ZpR09XdXhtMEw5Rm1TME80SzE1U2JHcmNoVlJDVUtGWEkz?oc=5",
-      "published": "2026-11-27T09:06+09:00"
-    },
-    {
-      "id": "gn-c56d6ad9c3",
-      "source": "뉴스",
-      "title": "레고랜드, ‘크리스마스 앳 레고랜드’ 시즌 연계 참여 프로그램 3종 운영",
-      "shop": "디스커버리뉴스(DISCOVERYNEWS)",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54R1k5WUR4M04xejBPLUhTdEpDM2RRRW5HcmJId3lrSU5CQlZxekpKMmVFWUt0al9oSXphR2daVHg3SUp4TDRMbW95TlNmVTZpX2ZTcllDVGZXRl9YLVdMdWVWaGZUWS1yOTFhYmE3RGJydw?oc=5",
-      "published": "2026-11-27T09:05+09:00"
-    },
-    {
-      "id": "gn-aed6d0b043",
-      "source": "뉴스",
-      "title": "2026 가성비 러닝화 추천 로켓배송 입문용 마라톤화 비교 : 소비자",
-      "shop": "재경일보",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TeFAydzR1RUdta0NpMFJsM2hhOXNsME1lOElFMTdUTFpXcTJ5bnd6d3pqTkNReTZwX29sS0haWmdTQ3NJUzUyV3hJSQ?oc=5",
-      "published": "2026-11-27T09:00+09:00"
-    },
-    {
-      "id": "gn-c34583677d",
-      "source": "뉴스",
-      "title": "닥터오레고닌 “왕느릅나무추출물, 식약처 개별인정형 원료 인정”",
-      "shop": "동아일보",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mYWVmOUw0UTdIR3l0bVAyLUtZWXFrdUlPdjhjM3Vpc1dCTjh6NkJPM0VvS3FIcVcwM2s5Nl81bVJQRUdRMUVobmdtc3gxT2JPOVlDVUt2WjNxUHl3eFBIVnR0RUpDWU4zMTdvREJqTnlqRUhXZVHSAWZBVV95cUxPWWRfdjhPMmZBUWpTYlgzTERuR1A3djdISkhsVHZUTUF1aVcwMUFHNXRyZG80MmV1d3A0WXdtamo2Z0ZzamRhNHVfdjNGcVZwaExJS0RoVFJsT0V4eERldmlDTExwRGc?oc=5",
-      "published": "2026-11-27T09:00+09:00"
-    },
-    {
-      "id": "gn-911ce47c79",
-      "source": "뉴스",
-      "title": "'점유율 1위' 생수라 믿고 마셨는데 '발암물질' 공포…모든 생수 검사한다는 '이 나라'",
-      "shop": "아시아경제",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80QXY3dkNQNW14cGxreUd0enhPXzZnMzFrTnFhc1luZVktRFplekJqbTh3cE1FY1dNeFdtLWIzeHFXNS0yTC1sZnB6STVBWWp2TE4xMFQycFA1cFhLZTliUA?oc=5",
-      "published": "2026-11-27T08:40+09:00"
-    },
-    {
-      "id": "gn-4b900fe002",
-      "source": "뉴스",
-      "title": "[초점]해외직구 겨울용품 안전관리 비상…어린이 모자·전기요 등 31개 제품 기준 위반",
-      "shop": "에너지데일리",
-      "price": "",
-      "category": "전기요",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13NWJJSUR2OFgySUpRTkVYVGxkRjZXYmlDYzUxdDZMQk5Hd1VrTG1OQTZhMkdlSkpEa3o1LWxHUWRvRXpPbW1vdm5hSHBLWEpwOF92WDJaTWxwYmJJajIwYW96b3lOYzNOSlNjTUZtc2tSQQ?oc=5",
-      "published": "2026-11-27T08:13+09:00"
-    },
-    {
-      "id": "gn-a7c0d42b14",
-      "source": "뉴스",
-      "title": "[해외 캠페인] ATK, 0.001mm 래피드 트리거·8kHz 무장한 게이밍 키보드 공개",
-      "shop": "캠페인 인사이트",
-      "price": "",
-      "category": "기계식 키보드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYU2hwOFFDLW9lTUZ6aEQyeU93SDZsTFAwdkFfeTJaYkNrb0NWRWZfd1ZCcFNKdWxDVDk4ZWpOVzdwTVdDZ0xzbWFUUFd6UThRdE9aVEJqZTFHUkdMSFZOdjN4WEdpWF9ZYkF6SkN1bHhNeUZS?oc=5",
-      "published": "2026-11-27T07:45+09:00"
-    },
-    {
-      "id": "gn-6a896fffc0",
-      "source": "뉴스",
-      "title": "애플 폴더블 아이패드, 3,000~5,000달러 거론되는데 발표는 2029년으로 밀렸다",
-      "shop": "위키트리",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aMVAwYm42WDMxQkVZc0dqTGZka1ZOa2YzSXktQ2hfSkVFT1BpTUJ6SDNBT3dTa0VzSEdxQThXRWdyaU8xQ01wYldsN1pidkx2U2psYnBR?oc=5",
-      "published": "2026-11-27T05:05+09:00"
     },
     {
       "id": "gn-e9f50c91dc",
@@ -3757,39 +922,6 @@
       "published": "2026-11-27T04:07+09:00"
     },
     {
-      "id": "gn-de02ba84dc",
-      "source": "뉴스",
-      "title": "2026 가성비 물티슈 추천 캡형 인기 순위 TOP 5 : 소비자",
-      "shop": "재경일보",
-      "price": "",
-      "category": "물티슈",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43ZWE4RnZqZkgxY0hPM2hRVXQtNU5RLUZXa2VDU1NZRjdUWEJTMDZ6ZzJ2MXUzTXJVTWlJUjRjTHFZdWxPV01iT0hSQQ?oc=5",
-      "published": "2026-11-27T04:00+09:00"
-    },
-    {
-      "id": "gn-6dc478debf",
-      "source": "뉴스",
-      "title": "\"변을 청소기로 빨아들여?\" 서장훈, 미성숙 아내 청소법에 '분노'",
-      "shop": "머니투데이",
-      "price": "",
-      "category": "청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GdzU0Y0w0RXVHLXE2ZWRYVS1hTkFVVkFfdEJEZzRoeEMtMEp6VC1PRFZqTTloYzd5RGIzbVNuUFhiVkMxb1BBUGJxcU5FUWtEVUR4dUl0QjI5cjJqOEpkcTJadVB1NlFCM1NDVWR6TWRLMTjSAXhBVV95cUxQTWhLYW0xZElpa0NrQUpXb2VBWlljUW15M2s3NzVZU2xySmUzOFFBOXpJdGZzS3RxejE3R255eG9ScWN6YkFCWkd6MnlWNVE1YVpiSHhWdDVETnpMRkNLM1lKajhFeUVBU1BScWFaeWF0U1FfQ3hyQ1E?oc=5",
-      "published": "2026-11-27T01:59+09:00"
-    },
-    {
-      "id": "gn-b1014ab3a1",
-      "source": "뉴스",
-      "title": "기내 보조배터리 2개로 반입제한, 사",
-      "shop": "이투데이",
-      "price": "",
-      "category": "보조배터리",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53R3hoejYxYzA4YnFoRjVhMXd4bFdPdExBSjBXZHB0MTNNZmdaUDdoTTRQMHV5OU85eWU2dHVmeUtSdDdLLXR3RnlUZVRNUFdGSl9vQWdlcGxVYnFuN1VKaEpvMFVwS0hv?oc=5",
-      "published": "2026-11-27T01:29+09:00"
-    },
-    {
       "id": "gn-81d25ada59",
       "source": "뉴스",
       "title": "젤다의 전설 시간의 오카리나 1.1.2 패치, Switch 2 진행 불가 버그 수정 완료",
@@ -3799,61 +931,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQeDQwZkFvdlkxYldJcWoybDBVUmdrd2NwczFIX1o4bWoxcFZ0dndnaXF6eXVQSzQ3RGFVTnpzNU51cmF1Nks3LTlITVlFdmtaR00xRFFueWpzRnF1LU5IQmJ5TnQ1SVZYM3VlVkQ2NkVQNUZuQ1RjVzlNaDV4ZWZPOEdpLXhIcURSZFZBdTFLdi13ak81X002eTZkX3VnemJWNG54Q2FjbzhNbGdfWkRYTUtpSWhXbGxOakp6d3JQcXhfRWZlQUpJZVg0SGFoNmNvNDhFd1JJMVJpVkRseFJ6RXM4ZGxxVUlIdDd5bmRxdzFnWkZsaEd6T3NMQ21KeE5aaUg1ejh4YnBhZXREcUI5TGJrWW5rWTREbTdaVFhvcVZqNlpqQkw0NndFUlU2anhnNEZZVUl4NUVFVlB4LTZzSjR5SGk4d1RRR1lrWGl1UWh3TGlHbS1pMTl5ZzV5SGtSX1dyc1Y3Z2lzSU5VWTBJMTN2Mzc1WGNqVUJlNGFVTQ?oc=5",
       "published": "2026-11-27T01:20+09:00"
-    },
-    {
-      "id": "gn-30db644a11",
-      "source": "뉴스",
-      "title": "中 직구 전기담요 주의…일부 제품 211도까지 올라",
-      "shop": "채널A",
-      "price": "",
-      "category": "전기요",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Xa3JyVHp1Y2l6Q2MwZmxNU0QzT3hSOFRETHdZYW5ZeEhzLXVCelgwT3E2c0V4WjhFWG5McGVSVE5MZUNaM3BaaVpqbHdYbGM4a3p1ZjdGRVNGaWlkelHSAWNBVV95cUxNYVZQRkh4UGRDT0RVM214QUM0dHJtRVVXM0pyWUoyQ0JJUE1MT0lMUjRzMklnd2FiV3hJQnBkbHR2N0xYV1VKQ2RUZEJvN25RYWRMVTZBTTVncXZrc2FuRC0wVm8?oc=5",
-      "published": "2026-11-26T19:44+09:00"
-    },
-    {
-      "id": "gn-2a2cff74df",
-      "source": "뉴스",
-      "title": "핸드드립 원두 10가지…골라 먹는 재미",
-      "shop": "국제신문",
-      "price": "",
-      "category": "원두",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWpWM2F6SFIxcldnNlRBaGlLbUJ5V0k0Q3B2bjNxbHJwUWp1UXlaU3ZUYVJSUkc0OWpFb1dtelQwVWkwVXZtdTh1UktTM0VUQ3dlNm1ZZ1daYWJhZ1lVNHVmSWJuTjNER0xwN0dRb0N2b2pucjVWbks5VzJwMXNkaEtoaXhtTzRtdlJBWG1B?oc=5",
-      "published": "2026-11-26T19:16+09:00"
-    },
-    {
-      "id": "gn-2ee9705e01",
-      "source": "뉴스",
-      "title": "26일 픽스 보조배터리 캐시워크 돈버는퀴즈 정답 공개",
-      "shop": "한스경제",
-      "price": "",
-      "category": "보조배터리",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ZjNCYXhyaFMta1VDeTNxSUVlTV80T0RnMllnTDVIb2VVTkxGVGFmQ3VVYzAtSFoxNEwzMS11UTFFallnWFFXVFIzY2pWckk0bHRLSnk5dmQtV2g5UjhMTXNIQXZqRHBqRUJZ0gFvQVVfeXFMT0tBRXpzeEtLZ0Z4VGVVaE1zQ1lLQXNFSElUTHd1dUhxOFR5QURTYUhabHh3SU1mREk3MzZtekNJTVlXd2piU1M0ODk5SnJSOXBxdDBqUEJSbTU4b1dIYWR6RGVIR0h5Q1otTkZObnFF?oc=5",
-      "published": "2026-11-26T19:00+09:00"
-    },
-    {
-      "id": "gn-1c8618a8f2",
-      "source": "뉴스",
-      "title": "AI 서버 열 식혀라…삼성·LG·캐리어, 데이터센터 냉각에 꽂혔다",
-      "shop": "아주경제",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XRXBVTmx6QXU0SWF2VllSaDd6NkNNZUZaODlWOUdqY3l4ei0zX0pEdC14WlZ5ZGFlNjltdkxpSnFHREhoNFhmalZ2UGx4MFhvUGxwSXdtSFFwQdIBWEFVX3lxTE9uOHFhS1Z5X2RtRWo4Z1dEcjZIQzc5d2VieE04ajIxcUFpTVlWbVFlYlo2VVFiYmh5TFY4TVNjVkhuYXZwRGFuRU5tYW1qaW0wZFJ5Qy1DbUo?oc=5",
-      "published": "2026-11-26T18:00+09:00"
-    },
-    {
-      "id": "gn-402804dd54",
-      "source": "뉴스",
-      "title": "게이밍부터 AI 노트북까지… 에스라이즈, 지마켓 블랙프라이데이 할인 출격",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "노트북 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03dzdqOU1wdmZTTTdITi1MQ1BWLTZmdjVuSFdZWUpHTjBhSlhOYmVjS3cwdjRod3B2N1l4cnFSUF9zS2xvZkkzb1VPdFhUZnY2djRWMUxoaTFMRTFhMHkta045WnpkZGR5UWc2Rw?oc=5",
-      "published": "2026-11-26T18:00+09:00"
     },
     {
       "id": "gn-adabf2c537",
@@ -3867,204 +944,6 @@
       "published": "2026-11-26T17:54+09:00"
     },
     {
-      "id": "gn-297eb7c223",
-      "source": "뉴스",
-      "title": "RTX 5060 게이밍부터 OLED AI 노트북까지… ASUS, 블랙프라이데이 특별 할인",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "노트북 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPbERMaWxXcFFjNEVIcHN4RDdnM1E5YmQ3THE3bG9IZ0VoaVVIXzFJYy01Z2l1TVJWNjVQYnQzdjhrdUIyX04za2JKWGFYcUE5bG5KbG53TXZZV3RzWFNYeDFRUDBsT1J2VlF3cA?oc=5",
-      "published": "2026-11-26T17:45+09:00"
-    },
-    {
-      "id": "gn-db896bdc31",
-      "source": "뉴스",
-      "title": "에어컨 발명 150주년…오텍캐리어, 역사·신제품 한자리에",
-      "shop": "MTN 머니투데이방송",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qTlFST1N6VWlCRHYyUlZMZUVHWHBPbEJwNkUxNmc2WEpnM3ExbTdaRnc2OF9tYVFPekhYcldKWjZqUEJ2OHltZzN6cHp5MXhQVV9UaFpONVBsb25JeGxj?oc=5",
-      "published": "2026-11-26T17:36+09:00"
-    },
-    {
-      "id": "gn-fb852a351f",
-      "source": "뉴스",
-      "title": "초록우산 경북본부, 구미생수유통 김일현 구미시 인동동행정복지센터 방문·후원금",
-      "shop": "대경일보",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyblhERVVLYzhnUkt1Z29jQWhoMUtUZnJ6MGxuVlpOclhGX2gwUzlGRV9wM0YtMmxaM2JGVWlRakxhWUNUUWtfUHJ0T1ZobjhFTzRrcnF2MEI1UnlhaHRGcWY0OFQxUlg2?oc=5",
-      "published": "2026-11-26T17:31+09:00"
-    },
-    {
-      "id": "gn-615eba6532",
-      "source": "뉴스",
-      "title": "[잡담] 에피소드 2 업데이트 기념 이벤트! 아이패드, 구글 기프트 코드 획득 기회",
-      "shop": "인벤",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ycnFjc3lubUtKZWg5d0kzV3FfejlSaHRJVUl4bVZxZkpTTF96S25NZkhHQ2p4MUlHVGdhb1pjWU9wSmMzYWVwbXlkRXFMb0RrTWdF?oc=5",
-      "published": "2026-11-26T17:23+09:00"
-    },
-    {
-      "id": "gn-99fba40ee2",
-      "source": "뉴스",
-      "title": "2026 가성비 블루투스 스피커 추천 및 구매 가이드 : 테크/과학",
-      "shop": "재경일보",
-      "price": "",
-      "category": "블루투스 스피커",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVRW82X1lwd2lsVUotMDByQU0xQ3JRQ3ZydDlGYzVqWExnYU5YQzlKdlFoX25PeDR0RTByNmJlSWprWl9mSHBxNE5sTQ?oc=5",
-      "published": "2026-11-26T17:00+09:00"
-    },
-    {
-      "id": "gn-d575c97bf8",
-      "source": "뉴스",
-      "title": "쿠첸, 핀업디자인어워드 3관왕 달성",
-      "shop": "한스경제",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iUlJHdU92a1Q4R1ZNSlEwUUd1cHIxY0Ywbll3QVpxZUo3X0tfb2QyYUp6WHNEcElMTVRwaktiblNlUWxJODQ2dlVLNHA0OGFRejYxNW01MlZkZ1JhbWZ5WHJMWnBNNWxqb1dF?oc=5",
-      "published": "2026-11-26T16:21+09:00"
-    },
-    {
-      "id": "gn-21c34bfbc0",
-      "source": "뉴스",
-      "title": "RTX 5060 탑재 'GAMING V16', 블랙프라이데이 할인 나선다",
-      "shop": "디스이즈게임",
-      "price": "",
-      "category": "노트북 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kOFpINDkxVHc4MW83b25iMGhEZE45T2k0R0xpeFZBWGRJNmQzdW5feThqUkNqZFY3WFZMZlN4cWxZYmdVUTlueHE3QTBVRzlFOU1fUw?oc=5",
-      "published": "2026-11-26T16:10+09:00"
-    },
-    {
-      "id": "gn-1c6088f656",
-      "source": "뉴스",
-      "title": "Xiaomi가 섬세한 의류용 이중 드럼 세탁건조기를 출시했다",
-      "shop": "Mezha.net",
-      "price": "",
-      "category": "건조기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEFST09hUDJLbVZrZGpyM1BBbkI4Y3RsY2d1ZFlYc1htVUR4d1JQZUVtb1FIRm50U3BnVUFjZFlkVWJkd1JuVElRSFhSSE5aZk43QTJwMFpkckVvZmlhR0NUWG1sS1JwMVE3bEtyWGl0ek9ERVE1TWpUWHQ1NDY1bld3MmNIMDZPdnRfZDNLT3k2ZTA1R1dJUi1VTXY?oc=5",
-      "published": "2026-11-26T15:48+09:00"
-    },
-    {
-      "id": "gn-576dd24ebd",
-      "source": "뉴스",
-      "title": "수돗물 이어 온기까지…수자원공사, 증평 이웃에 전기요 177세트",
-      "shop": "중부매일",
-      "price": "",
-      "category": "전기요",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IRlEzUlpNaVBDX3ZZRFBLVmpLNGJoaUgwU3B4Y1VPYWJRS2xHQWx0ZkRJbUpCNkhMS2N6V1pfNHhtbWFXSHhGYTJEZ0FkREtpdGF4UW81dGhzTXNYbF80MG9DNVlVR2xaTkxNOWhn0gFuQVVfeXFMT0hGUTNSWk1pUENfdllEUEtWaks0YmhpSDBTcHhjVU9hYlFLbEdBbHRmREltSkI2SExLY3pXWl80eG1tYVdIeEZhMkRnQWRES2l0YXhRbzV0aHNNc1hsXzQwb0M1WVVHbFpOTE05aGc?oc=5",
-      "published": "2026-11-26T15:23+09:00"
-    },
-    {
-      "id": "gn-b7408a8526",
-      "source": "뉴스",
-      "title": "성북구 길음동에 이어지는 따뜻한 나눔…전기요 지원부터 어린이집 기부까지",
-      "shop": "잡포스트",
-      "price": "",
-      "category": "전기요",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nX1ZWbmZuaVJFcXRoY0VRbV9NcmRVUWNfRW5nYmd0T1dIeWxyR29fLXQxNlZzWlltVHhYbmZDSUZVVHVKZm1rZldMbk1uY0ZWLTBaYmZoVEh4Zzg2LV95ZWlLeXNPT0ZubkptRTBB0gFyQVVfeXFMTkFVMmZyTTU2TFcxYVJqZ0VLM3JNdWtTZmJuXzQ2b1JFTzI5VmIweFlCa08zTEFqeHZ6MXk2M1ZrX1YteHNHT2pFVTJiTnJ0b1FYWGNmVWx2ZXBnUXE5QmtzUGg5Q2VlTkJIWFI2ZERqcml3?oc=5",
-      "published": "2026-11-26T15:16+09:00"
-    },
-    {
-      "id": "gn-257090470b",
-      "source": "뉴스",
-      "title": "[현장] 러닝화 넘어 의류까지…온(On), 도산에 스포츠웨어 단독 매장 연 이유",
-      "shop": "글로벌경제신문",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1scjRrRmxpcWhnZUs4Rk1PSWMtOGRWMThwR19sclBFWlppcDhQNnFTMFJDWG5zMU83aFpYcjloMmlIU2tnVU5jaGZCX3VuMGtwcHhyeDQwalo1bWF3bkZ1NVVyT2dnX3RUbUdpMdIBcEFVX3lxTE11OG91X0hFT19xd1F5aUE2RFBHQVpsQmNFc3dXNVFtUEtNNWxILVA2Vi1JZlV2aEJienFibXZ0ZVIzNWFQd3dSdUEtR3FMbm1MbXdnemUzTFAwUFlid2VuVEVMdVFWOXJWd1NVS0dRV20?oc=5",
-      "published": "2026-11-26T15:03+09:00"
-    },
-    {
-      "id": "gn-1f7ba78bcf",
-      "source": "뉴스",
-      "title": "오텍캐리어, 12월 출시 예정 상업용 인버터 냉난방기 선공개",
-      "shop": "기계설비신문",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rbHd6UVJmUnNfYXUyWElLWThCVndsbjVIUFU3d3dnOWV2NmljY0pUam9weXBzdG5uMk5Md2UwclpLSHZ0dlpzQW9qWHNYbGhKYlRWZEx1eUJTck96U1E5cWp0ZUlLTHVkQ3ExWQ?oc=5",
-      "published": "2026-11-26T13:52+09:00"
-    },
-    {
-      "id": "gn-790616c156",
-      "source": "뉴스",
-      "title": "레고랜드, 크리스마스 선물 보따리 푼다…공연·체험 등 이벤트 풍성",
-      "shop": "쿠키뉴스",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NOUJwQTVobnJ5dl8wVTZGM2pMNmtqTE40Z21OalRNZEJaWmlaQTRUYlF0NldNTWZFYmNkMk5USWlTU3JMNlNuSy1MNW4wTm00dGJKRnlqN1NUSmpxZ3hJbHNBRQ?oc=5",
-      "published": "2026-11-26T13:07+09:00"
-    },
-    {
-      "id": "gn-e4ffe938b1",
-      "source": "뉴스",
-      "title": "[현장] 28년 쓴 에어컨이 서촌 한옥에…캐리어, ‘23m 바람’ 냉난방기 첫 공개",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "캐리어",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yMHhDbXljdVhPZ2I2UUNLZ3Q1RXZLb1NQVWNsdlFkX1hDSW5NV1Q0ak5LWmFocHRUN3JYNmJJU1Z1VlRVMUJ6SzVnWG5LeDMyMzdyS1FiV3kxOGhoQVZtRjZTaVIzRVJZRnJUdg?oc=5",
-      "published": "2026-11-26T13:01+09:00"
-    },
-    {
-      "id": "gn-ae5ca13854",
-      "source": "뉴스",
-      "title": "KT-에브리포터블, 보조배터리 대여 인프라 확대 MOU",
-      "shop": "경기일보",
-      "price": "",
-      "category": "보조배터리",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tWXNyUWVBN0oteTJfTGtRamFTSnA2LS1tTGFNMUNrOXZVOEJ3S05aTDhqQkdFVVlmTFByT2pwdHBBT2VzMzZhUVhtR1VZbHZWRlh3MS12WEFYZWc?oc=5",
-      "published": "2026-11-26T12:50+09:00"
-    },
-    {
-      "id": "gn-81de4f8762",
-      "source": "뉴스",
-      "title": "\"애플, 연말까지 신제품 쏟아낸다…'레드 에어팟 맥스2'부터 iOS 27.3까지\"",
-      "shop": "지디넷코리아",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Jd3ZLcGdsMDlqYTFNeW04MjY5QXdJbVQ3Ti03anFPQmhrOTR5YURZU19UTTBFRl93MjlyaWdOZGwyTUxPMXFfMk0zVUN4aWUyT0k4Vkt3?oc=5",
-      "published": "2026-11-26T11:22+09:00"
-    },
-    {
-      "id": "gn-83d59a74dc",
-      "source": "뉴스",
-      "title": "오멘 16 무상 A/S에 14% 할인, HP 노트북 블프 혜택은",
-      "shop": "디스이즈게임",
-      "price": "",
-      "category": "노트북 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PSmM0V0NXd19JNVcxY3ZDWm01a0xTeE11Rk9VSm9JMnA1Q1AxaFRQWjB1RnpsRERqMWxaNGhsUk41c1M1Zkx5eFc4M3pjdGpvWEdvag?oc=5",
-      "published": "2026-11-26T10:55+09:00"
-    },
-    {
-      "id": "gn-57c7bb255d",
-      "source": "뉴스",
-      "title": "천안서북소방서, 건조기 날씨 산불 위험…성거산·봉서산 화기 주의 당부",
-      "shop": "한국사회복지저널",
-      "price": "",
-      "category": "건조기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pbHdkeURxV2JQSWRTNFlzbFZPVjd4ajdNZzJDUGl2R0VIb1hwVlZTOE9PU0Rrck1NdF8tTUJvWFpTeXlJbENqQW5xeUNsdWdSZHNRbWlfNjRPNkdBUE9ub0FaS2lkZ3NoUzd3?oc=5",
-      "published": "2026-11-26T10:48+09:00"
-    },
-    {
       "id": "gn-4728768c54",
       "source": "뉴스",
       "title": "창밖 오존 괜찮나…실내 침투해 공기 오염시키고 사람 감정 흔든다",
@@ -4074,94 +953,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpM0FIeG9VQ28zd2xGVWJpcmFOeTBoLVdzbTdkSnBFZ3d1cVpKNk9Sc0dDWWRKVF94d1pNanJwekx3TWVuQlpXQl9EZWJDcURSYW0zSTVuOUZfNDg?oc=5",
       "published": "2026-11-26T10:39+09:00"
-    },
-    {
-      "id": "gn-7dcaec085c",
-      "source": "뉴스",
-      "title": "레고그룹, '스타워즈 50주년' 신제품 7종 공개",
-      "shop": "아시아경제",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3amJISjRsZFRJZzRFY3ZZWTBxWi1MUE1HMUFOZG13bTZRaE9ZR0pZaXA0V3dQNzFzWHp3VU4tZGdPSWVDcThlUThSVDVUeVFNeHRiSmVPaWd0TWNXVHBhaA?oc=5",
-      "published": "2026-11-26T10:34+09:00"
-    },
-    {
-      "id": "gn-99e7de7c9a",
-      "source": "뉴스",
-      "title": "생수병에 내 얼굴, 티셔츠엔 새우깡…유통업계가 옷까지 만드는 이유",
-      "shop": "세계일보",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LR1RXLWxWWVBHUjVjdW9ZalQ2RDlyZmptbExSbHRSYlFJWXVaWURnVFpHV2JlanYta1FUMF9qcFBxMi13MzRFMWZYaldhMDAzeFpVSi1wUUvSAVRBVV95cUxPSkM1V09SWGZhMUh5aXVxcGUxVlgzSVpXN1BnbDdCU1VBZkFiVjRub091QnNRTHJUSGIwXzlabnhaOF9IVm5Dci05ZEMweE44OE9oeF8?oc=5",
-      "published": "2026-11-26T10:32+09:00"
-    },
-    {
-      "id": "gn-92eb2dd151",
-      "source": "뉴스",
-      "title": "천안서북소방서, 건조기 산불 예방 안전수칙 준수 당부",
-      "shop": "웹이코노미",
-      "price": "",
-      "category": "건조기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Da0czbFhjcWlEbWN1bTlEOGlDWWhreXpBZzM1WlkzNG94VmVhR1VyMzFwOVZXUjBRc3lmejlTOUFCUUk3SnhHT3QtX0tfc044d3lIQl8tM3JodzVnaWp2NExNemV4dWNqdVpLUGJ3a0hQUQ?oc=5",
-      "published": "2026-11-26T09:03+09:00"
-    },
-    {
-      "id": "gn-fe3e3e956c",
-      "source": "뉴스",
-      "title": "레고랜드 \"9m 레고 크리스마스 트리 앞에서 찰칵~\"",
-      "shop": "싱글리스트",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBreW5yX3NETnZBXzhhZFVpaVN0Z0I4UHY2blJGcTRHbkZNdGRlSDVPcm1IRXNEREZVWmc3THk0cThXUUo5WUZveUI0UHdtaXlmQzFRRjR5MjIzRGRlc2FTYzVFankwUQ?oc=5",
-      "published": "2026-11-26T08:05+09:00"
-    },
-    {
-      "id": "gn-7581250008",
-      "source": "뉴스",
-      "title": "레고랜드 코리아 리조트, 겨울 시즌 ‘크리스마스 앳 레고랜드’ 운영 시작",
-      "shop": "로이슈",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBseWJFcldJVXZnUTVWMXJvWlNtaXZ5dC1jQS1sVnVZWXZva1p3RWxHMDIwenBrV1lzb2Z3amI3ZmxLSUNUNW8xQkNTSEpiRnNzUFF3dGJUV2dodEhJMXlwVWsxUjY4ZUFxMm5IQ244OFVlclhWRXVZbnV3?oc=5",
-      "published": "2026-11-25T23:28+09:00"
-    },
-    {
-      "id": "gn-9e0bd15547",
-      "source": "뉴스",
-      "title": "화순군 미디어공작소, 아이패드·AI 활용 모션 애니메이션 교육 진행",
-      "shop": "웹이코노미",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jQy11SzJxZmpQR0lZbGNvNWdleXpIbl9KcnZqV3lJQ3pqZlNJd2xMRDZjRW5rbmZfZURoSEFPcEhnQVlLdXd4UUJYTUpFcTRkWjVRRkUxb0pVbFBNRlc1clJkSWFZajd5SDZUb1VWampGZw?oc=5",
-      "published": "2026-11-25T23:10+09:00"
-    },
-    {
-      "id": "gn-326a7f1863",
-      "source": "뉴스",
-      "title": "온 스위스 러닝화 브랜드…강남 도산공원에 단독 매장 연다 : 기업·산업",
-      "shop": "재경일보",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xY1lHZXJ3NGJkdVEzTk9oa1JWM3JLLUNiOWlQOGpRbXRTQll4UGcyUlRYdmlrcm9vMGkyR2FpT0VDR0dNLWd1Y2JBUQ?oc=5",
-      "published": "2026-11-25T22:10+09:00"
-    },
-    {
-      "id": "gn-66a9b34431",
-      "source": "뉴스",
-      "title": "'남자들도 신는다고?'…사흘 만에 80억 잭팟 터진 '장원영 신발' [장서우의 하입:hype]",
-      "shop": "한국경제",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QT25vaTkwUW00bkNoQlJQcDZvdXNRaGZlY2JtcW9XYVNjdlJwOTRVM1RRZVQyQ2N3NWhzdzhMQnVXVHRyeDdnMno1RG50U2czRExYZldrN3ZqZw?oc=5",
-      "published": "2026-11-25T19:00+09:00"
     },
     {
       "id": "gn-546f1f19f9",
@@ -4219,28 +1010,6 @@
       "published": "2026-11-25T14:21+09:00"
     },
     {
-      "id": "gn-57bcd078e6",
-      "source": "뉴스",
-      "title": "9ｍ 레고 트리 아래 모인 가족 관람객…'크리스마스 앳 레고랜드' 현장 공개",
-      "shop": "열린뉴스통신",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54ZFYxM1g4TkIxd2pGaXNfR0F5R3oyWUFXRWJSQ3RtNDV3ZW01ZF8tandWMGoxWE1hblhvck1mX1hUcjNRX1pZZFpvbXl4dXRGLWZCem9pQ29JM014SWpZU1FhQWpSZw?oc=5",
-      "published": "2026-11-25T14:10+09:00"
-    },
-    {
-      "id": "gn-155f6d154f",
-      "source": "뉴스",
-      "title": "애플 '아이폰 18e' 후면 카메라 디자인 변경 전망⋯아이패드 프로 닮은 사각형 모듈 적용",
-      "shop": "엠투데이",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBra0FISmpzU25Mc0lqTjEyc1VwYV9xUUlFUmg0RXE0QkkzMDM0bWhsYzYwa2VmWWZjSEhiV2dzYmZaVUhQamppd1ljcHQ1bWwtVGdGc1pxR1hpamxrX1lUeVBKVllBd1lhOW11dGNsWQ?oc=5",
-      "published": "2026-11-25T14:06+09:00"
-    },
-    {
       "id": "gn-5f90eff193",
       "source": "뉴스",
       "title": "LG전자, GD 상품선정 산업통상부장관상· 디자인진흥원장상 수상",
@@ -4252,48 +1021,15 @@
       "published": "2026-11-25T13:48+09:00"
     },
     {
-      "id": "gn-d923d37047",
+      "id": "gn-ba7fb581ad",
       "source": "뉴스",
-      "title": "아이폰 18e 카메라 섬 재설계, 아이패드 프로처럼 바뀐다",
-      "shop": "디지털포커스",
+      "title": "LG전자, 9개 제품 '2026 우수디자인' 선정…장관상 등 수상",
+      "shop": "포인트데일리",
       "price": "",
-      "category": "아이패드",
+      "category": "공기청정기",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WaHlGNjRockQtbVViQnM4S0x4djk5VEtfd1NGcEZjWHVfcWp1TWZOaTdzVWZ1emhiemlTdVJYRTNmN1Bmak92U2hoTGp2czRDWEdteV9LeG81czZjT3NPWkg2cWpVRGVyMTUtdlhieUQ?oc=5",
-      "published": "2026-11-25T13:27+09:00"
-    },
-    {
-      "id": "gn-528bc0bdb8",
-      "source": "뉴스",
-      "title": "레고랜드, 온 가족 위한 크리스마스 시즌 현장 공개",
-      "shop": "ACROFAN",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTXBtczZZd0QxZTByMHNIZ3BkeTF4cWZVRDljeDExYTdhZF94QnhpdzVkb2hicHpWMHlhTnNBRjExNEtiay1aVWxMVm4yX1VLaFVQSms0Uk5hTWs?oc=5",
-      "published": "2026-11-25T12:41+09:00"
-    },
-    {
-      "id": "gn-115af3716c",
-      "source": "뉴스",
-      "title": "러닝화 브랜드 '온'…130평짜리 강남 매장서 패션쇼 연 까닭 [현장+]",
-      "shop": "한국경제",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yX0JvNnNRLTRGblMwTXh6eEcybGpYNVZKYVh2RnhIUXBvYUkwa0ZGRDVqZTNIOHd3QTc1cTRDN2J1eHBkVl9LcUlVczBkRTVsRmdZR3JPTXQ3Zw?oc=5",
-      "published": "2026-11-25T11:56+09:00"
-    },
-    {
-      "id": "gn-3726aef383",
-      "source": "뉴스",
-      "title": "쿠팡 검색 순위로 본 물티슈 TOP 5, 가격·배송 한눈에 비교 : 소비자",
-      "shop": "재경일보",
-      "price": "",
-      "category": "물티슈",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16WTFrOFlHUmNteVo1MHdqaC1nd0RNT3VqY1locU5IaFlELXhIWlV3Ukd3c0V5T1EtMFBIRjQ1Q2M4UjJFSmVXVTBMNA?oc=5",
-      "published": "2026-11-25T11:47+09:00"
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BMXNEckh2dmRMcU5rRXpVeHdkMHBpT3FMdW5CV243UEpzX1QwU3E1bWhKX3NaMXBHSDV0ZzAwcUxXWFp2OHhMTzNmYy1WVGlVUzZ4OHU3Z2RhM3ZxenFwY1pUdmRPSTRoVTd2U3ZTM0vSAXRBVV95cUxPeXVJYUxiTGRkYTQwY0dBSUhhcXM4OVdZendwdGRuZG90cVF5ZGRvTU5MTVJqWnFrUGZVM2tmTTBOWlR1SkpqZkFhQXo1TUFYQ2piM0d2Nm1XaUEyMEgwWUhHSWRCcmc1M3JlM0dVSER1QUgwbw?oc=5",
+      "published": "2026-11-25T13:36+09:00"
     },
     {
       "id": "gn-7cae18adcb",
@@ -4305,39 +1041,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vV1F4TGVYVGxydl9mV29ucmVCZ0c0dDl1MXJiQUM2TWJPREhXWWVxMWM5NWF2Z3lLQVotYkZSeXN2YWZZeXg4YTF3LWoyVmticzVJMW5zTTdRWDl2Q3N1b2dwWFY?oc=5",
       "published": "2026-11-25T11:34+09:00"
-    },
-    {
-      "id": "gn-39ca043ad3",
-      "source": "뉴스",
-      "title": "효천신협, 효목2동에 겨울이불 10채·전기요 5채 기탁",
-      "shop": "유스연합",
-      "price": "",
-      "category": "전기요",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LRUEtRl9tZVJqYzUxWGU4WWRvYVZCRUpwdi1OX1RFNHoydDEwek1YUGVfS1VfdGFiVV82cHdVdHUydFVlU2JPcFMxMURmU25JS3RJ?oc=5",
-      "published": "2026-11-25T11:28+09:00"
-    },
-    {
-      "id": "gn-7467752c29",
-      "source": "뉴스",
-      "title": "'엄마, 전쟁 나?' 묻던 딸... 결국, 생수 묶음을 샀다",
-      "shop": "OhmyNews",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hdHg0cFV4T3k4bXBVNThub2poR2M3ZDEzOTluR0t5YmFSeEFvdnBIQWs3RU9oNENRbzFZdHZpcHZHRUdtWGktTlQ4UHBXel90d0ZRQkk1VXZuWUlvQzZGaDFHdFVlMmQ3a1lRM2FDQ290S3UwM0dJ?oc=5",
-      "published": "2026-11-25T11:26+09:00"
-    },
-    {
-      "id": "gn-2f96aca62f",
-      "source": "뉴스",
-      "title": "애플 '프로덕트 레드' 부활하나…12월 1일 신제품 4종 기대",
-      "shop": "디지털투데이",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fd09ieG5qUUR1Rm1pTjFsMEExT3BCelhTM1VpRzI2Y3RaQ213OEhjSTFPWGhEQm1NNFpIdlFQVmVPeHROamgwaUNKR1NJUVc2b3pxaUdWblFZQnVNQkRDbFc4a1hQTWplcldSeWYwSmdZT2M?oc=5",
-      "published": "2026-11-25T11:13+09:00"
     },
     {
       "id": "gn-fa15f973e8",
@@ -4371,17 +1074,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aRE5IZThXTXpiTGtxUmNHMGxYSzIwVkQ1WFI2TE9EZk5JVXE4SlhDbEpwZXpjU2ZHZG5DTG96Nm9vTTFKNlNHUVpidlFwVUpzT2VtbmN0QXhYZlV2NG5GdEdsdXZOYXZJNU9rY0tGQdIBc0FVX3lxTFBVTXR1ZnlPd1g2MndpY2VGZlZYSk14aHdZWVJpckt5M3RpUHlubmM3QWNLeXBHRWpEcFBPZFUtSlFUWFVPQ2E5ekUtTXJ3QVNQeDBlNzEyaVhEWHZrYnVXWHlUZTd4Y2dNemw2bEEyeUZ2X28?oc=5",
       "published": "2026-11-25T11:01+09:00"
-    },
-    {
-      "id": "gn-8c4d3fee2d",
-      "source": "뉴스",
-      "title": "산타도 레고로 왔다…레고랜드의 크리스마스",
-      "shop": "핀포인트뉴스",
-      "price": "",
-      "category": "레고",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDk5b1FpREhPbUN2eG9XRGlGeFRCakRPcDJNRUhFS1hCWDA1bGpEemRLQWdldWhTTXFZSXlvOV84QzV6dFFTNVVhX2EyaG1pTTBvSTJhbXNzWnZnbG80Vl9wQXJvd2N0Ukx3dE9PR1BnMFXSAXdBVV95cUxQTUhyZ25mWk9sMWdmTGF1VjQzWUM3QjBQSkVpTmg0bG9iUzVZTWxya3h0Sk03dEd5YW9VWWo1SXpFODl5Sng0S1puWmFlWFY2ZXdVb2RUQ1Qxd0ljbFprTVhWUDkwREpKYXJRU3RYZHVsb3RBcFFaTQ?oc=5",
-      "published": "2026-11-25T10:47+09:00"
     },
     {
       "id": "gn-ee9d1c8997",
@@ -4472,6 +1164,17 @@
       "published": "2026-11-25T10:00+09:00"
     },
     {
+      "id": "gn-4f145ef51b",
+      "source": "뉴스",
+      "title": "LG전자, 2026 우수디자인에 9개 제품 선정…장관상 등 수상",
+      "shop": "데일리안",
+      "price": "",
+      "category": "공기청정기",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRFFFNjZMTnZrQXduU0ZoSFJhcV9uVU9RcUx6Ui1xYkpVczNqUm4wMThaaVU3cERJZ3JPN1VVQks2eTJMQ0RzeE4zZ19YMUpSUGFJRjNTODMtSGhjcHFtUWw3TDFCdGR5Y2xSSU5tX0o4ajZTZ2pMYWtDbTEyeVM1TlZsZExBSFBDc01MalBxMV9UWlhhRFhsQXFVanpaWExkQkVHczIyTG9rd0tMSl9fRktoWk5ZaHZKUWxPdnpjbWpBRTRkNVVfWWlfRm9kamZtQUhIZFRwUTE?oc=5",
+      "published": "2026-11-25T10:00+09:00"
+    },
+    {
       "id": "gn-b4c77c4ea8",
       "source": "뉴스",
       "title": "LG전자, 스피커·공기청정기 등 9개 제품 우수디자인 선정",
@@ -4483,83 +1186,6 @@
       "published": "2026-11-25T09:53+09:00"
     },
     {
-      "id": "gn-f615d90262",
-      "source": "뉴스",
-      "title": "로봇청소기가 갑자기 욕설…“우리집 안전도 불안하다”[Who, What, Why]",
-      "shop": "문화일보",
-      "price": "",
-      "category": "로봇청소기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SmJrcDlCLWNheFdHaGIyWUg5WUpBUHlKRjVvS0JOZXRZYWVJUmk4RDZoem13ZFp0VWZwTGpUMkVzeElpM0JaX0ZadlY5b21h?oc=5",
-      "published": "2026-11-25T09:17+09:00"
-    },
-    {
-      "id": "gn-a6024986ef",
-      "source": "뉴스",
-      "title": "[2026 KDA Winner] 아임에코샘 생수",
-      "shop": "디자인플러스",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iSWlfdXcycnRFZFZmbjktYW1wbTZseDdTUXljUC1PTW13ZFpnMER4aFNWVV9PVXd6V1N6TnlaYW9YQ2E3VkhQZnVueVg?oc=5",
-      "published": "2026-11-25T07:00+09:00"
-    },
-    {
-      "id": "gn-f5c1e2eb3f",
-      "source": "뉴스",
-      "title": "매일 2ℓ 생수 2000만병치 오염수 토해내는 가자…청정구역 1%도 안 남아",
-      "shop": "한겨레",
-      "price": "",
-      "category": "생수",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yVjZnRmlOd0hYa2VRZGZmcV9Dc0NDUDVEU2JxZWtXRVl4bGVHSUtDb3Q2VVIxdTVBLVFuODRsQVIyRDVfaUlTSlFJVWREQ0lOSC1fZjFQRnBRemZzcDBSN3BLRnpobjJfVmJVQ1lrTDRyOWs?oc=5",
-      "published": "2026-11-25T00:40+09:00"
-    },
-    {
-      "id": "gn-1e0b4634c4",
-      "source": "뉴스",
-      "title": "애플, 프로덕트(레드) 홈팟 미니·에어팟 맥스 출시 준비",
-      "shop": "시드원",
-      "price": "",
-      "category": "에어팟",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3akxnYV81ZDMtTGFjLV8wQ3hHTFZodlJ0Z1FPNnVnSUdBQjlfTUxjQXJ3THFxTC1VZU9kcjlDRXBSdnZUV3NRb1NiVUxnVmxycDJpYngxR2RNRWhyeWgxTndKQnBmU0RmQmc?oc=5",
-      "published": "2026-11-24T23:57+09:00"
-    },
-    {
-      "id": "gn-d70dcc8b78",
-      "source": "뉴스",
-      "title": "\"최대 80% 할인\" \"아이패드 49.99불\"",
-      "shop": "캐나다 한국일보",
-      "price": "",
-      "category": "아이패드",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IYWlYTFFzaFg2c3p1WmUyOWtabkdaQUszd2YtUjdONWNrc0FqX3dwcEJVOFcyRVFRbXNCMGJ3QlZwZFdpcE5xYzRLdFRwNE5VVExB?oc=5",
-      "published": "2026-11-24T23:32+09:00"
-    },
-    {
-      "id": "gn-e73ade1ab0",
-      "source": "뉴스",
-      "title": "조지루시? 스텐팟? 아이 있는 집 인기 가습기 4종 비교",
-      "shop": "헬스조선",
-      "price": "",
-      "category": "가습기",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DMHlDTEZpZFB2bWJyRFd2TVk5VVdEdXM0LTF0MWJINjBaejkybmpDeXVSamhONW0ydWNEYmJqOGM0NkxTaFZrNzYySjBIWUJTMzMtU3A1ZE9ENlZGX21zckU1MTFpdERXc3JEczFrY1kyeHp1bGhua3RPM1RuNzQ?oc=5",
-      "published": "2026-11-24T21:00+09:00"
-    },
-    {
-      "id": "gn-bc74308cc9",
-      "source": "뉴스",
-      "title": "러닝화로 뜬 온, 패션 격전지 도산서 프리미엄 의류 승부수[현장]",
-      "shop": "뉴시스",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rVFotSFhJSTR3dnlVYW1HMFNrR1hMVDhTekZqRWt0SU9CUXcyU1poelh0OURweUJaa2lQXzNPeWN2X0pRWnZFQkhWVWFxRFJyZy0yRklIdWhfcUFwMUJrcNIBeEFVX3lxTE9taE9yMk9ld1hVVy13Q2F0clZieTNaR1YyRGlVRUpyT0JiZDE5bktLQXdmdml3OU8yTGtXU2w0TEF1YlNGZnFvSmpjNFZFemtxLTFtWFRfbGJJckd0RlFSV2xnN3RZN21rR2xOenJkY2dRMU1RMTM4ZQ?oc=5",
-      "published": "2026-11-24T17:30+09:00"
-    },
-    {
       "id": "gn-0748f7cdb7",
       "source": "뉴스",
       "title": "Sovereign Tower, 스팀 유저들과 다시 쓴 완성판으로 스위치 상륙",
@@ -4569,17 +1195,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDdCd0c2d3Q4dUUxZ1ZTZ3UxSWQ2WGJNTXVLY3BXem1tUEhSUWxiT1ZpRUJmUmhtSHpHTHIyZF9GQTB3QzZxSWNvREZvOTBYTEdqNk40NjZqTnVzdktFVjNHcmpZaFRqUWFzVlR6NGxISkdYVVJqQmhZOHhVOU1CLTBpLWdEdkcxQ1h1OW13?oc=5",
       "published": "2026-11-24T17:00+09:00"
-    },
-    {
-      "id": "gn-be95c7d7a2",
-      "source": "뉴스",
-      "title": "“‘러닝화 에르메스’라고? 그게 다가 아냐”…온, 프리미엄 스포츠웨어 승부",
-      "shop": "매일경제",
-      "price": "",
-      "category": "러닝화",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nQ2ZzSmtWWnZ3NkNSVF8tQ012bi1SaFl0MEFDSHg0R1FVaHpfRHh5aktnYVl3RWJSOVFabExVZUlJWmpHWV95bDhLMzVYVnZ0LTZxU2FB?oc=5",
-      "published": "2026-11-24T16:43+09:00"
     }
   ]
 }
