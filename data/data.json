@@ -1,12 +1,35 @@
 {
-  "updated": "2026-12-01T15:58+09:00",
+  "updated": "2026-12-01T16:08+09:00",
   "note": "",
   "queries": [
-    "모니터 할인",
-    "닌텐도 스위치 할인"
+    "닌텐도 스위치 할인",
+    "SPA 브랜드 할인",
+    "COS 할인"
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-8d0287a25a",
+      "source": "뽐뿌",
+      "title": "[롯데온] 오쏘몰 이뮨 멀티비타민 30회분x2박스 총60회분 (139,180원/무료)",
+      "shop": "롯데온",
+      "price": "139,180원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753123",
+      "published": "2026-12-01T16:04+09:00"
+    },
+    {
+      "id": "pp-3c54bb5b43",
+      "source": "뽐뿌",
+      "title": "한끼 대용 토핑 넘치는 든든한 간식 피자설기[8개 세트 14,900원]  두가지맛(불고기맛,페퍼로니맛)",
+      "shop": "",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753122",
+      "published": "2026-12-01T15:55+09:00"
+    },
     {
       "id": "pp-3ede00fc26",
       "source": "뽐뿌",
@@ -327,26 +350,15 @@
       "published": "2026-12-01T13:32+09:00"
     },
     {
-      "id": "gn-228fe14b52",
+      "id": "gn-1342fcd108",
       "source": "뉴스",
-      "title": "OLED 포터블 모니터가 17만원대… 크로스오버존, 연말 파격 할인",
-      "shop": "뉴스탭",
+      "title": "블랙프라이데이 최고의 할인 혜택이 있는 닌텐도 스위치 게임 7가지",
+      "shop": "VCGamers",
       "price": "",
-      "category": "모니터 할인",
+      "category": "닌텐도 스위치 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QX2lIUTZZbEJoN0hKQXNXY0o3OU1hM3BLak44RTRwSkNzVlFKTkFETng0TnZsbHBIc2pxeWxiM1lpUlpSdDhCYW9YLXZFUk9aOXpKQlpERF9VV05VcWt2Sk5sV1RlSW9VZGVKTA?oc=5",
-      "published": "2026-12-01T08:14+09:00"
-    },
-    {
-      "id": "gn-4fe6e49a97",
-      "source": "뉴스",
-      "title": "크로스오버, 인기 모니터 20종 연말 특가… 최대 41만2000원 할인",
-      "shop": "뉴스탭",
-      "price": "",
-      "category": "모니터 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11Vy1sUnl4MGx5Y2ZfeEF1NlNQek9IbEROWDNDTndHQUZzdXlpdHRHamFacWNJNlNTRTNWalByN0t0U1IySmdRei1OWWhuTGdnZUZiRFVyczhlbllqeXQ3RTVNczA1REdjNVNSbA?oc=5",
-      "published": "2026-11-30T10:35+09:00"
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeDFvbUtJSWhKZmhPLW4zUmNOTFFFdm12YlhBX1dmUGxNYWFfNmI0ZHNVVW5INVI1VlNuZlRXSy1kQTl1LWlNVjN6Q2hrQzdyS3pFeC1CZkp0bUdiSWFRRUQ4S3laMTdacjItX3hET2dmLS04RERwV3JNTDJZYWVzVkU1NkJ4TldvaUoxeFJNOVRDSTZKQi1qUG9MWVFwUXVVTEtIRld1SGtMcXZZQnNfcG1jQVFEeUNXdWZRbUpkbzBMQXN2ejQxZzlnSGtfaWphU24xOUhWcXNiSGZqS0Zsa2daUGllZGhpUDdyeXNoMnNpWkhLUTdtc3A3Sjh6U3JsU2o3Si14TjZFMU1GQUt0eUJoQnJfU3AwTUYwQThhVDZDUDhnX01FVXA2dlNUSU1zaHZuYS1FVkxWRm5CNlBMVnRFUFpWRWZTZkJjUg?oc=5",
+      "published": "2026-11-29T16:03+09:00"
     },
     {
       "id": "gn-e9f50c91dc",
@@ -360,26 +372,15 @@
       "published": "2026-11-27T04:07+09:00"
     },
     {
-      "id": "gn-b0c05f1d52",
+      "id": "gn-58c6503230",
       "source": "뉴스",
-      "title": "LG 27인치 QHD 300Hz 게이밍 모니터 아마존 역대급 특가 할인 정보 안내",
+      "title": "삼성 스위치 2 microSD Express 카드 블랙 프라이데이 할인, $44.99에 판매",
       "shop": "games.gg",
       "price": "",
-      "category": "모니터 할인",
+      "category": "닌텐도 스위치 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVjEtdUhGTXhlZzJmNVR1YWRvNTFRVjV6b0JnRG5faHR1NFVoUWdBNU1oX2xNTENVbzVOYkl6UVZBcVFKUi1uNksyUnJHVGg4WDVXeW50TTZ6UHAyVUliOWNWeHZtSWNlcWZkTVdpWm45LWRDbkktMGtQNS1mYk0yS2lDRllLSnY2eEFvRXhEZDlYUVBjQUtheTBYQ0FwSkE0aUY1V1M3ZWd1VUllUHdxZUFhSWo5V2EzNk45bWwyVFVBZU5sOUE5LVF4d3JGdWY5amVrYjc5UXBsZDdvdTF6eUx4NW4yTk9C?oc=5",
-      "published": "2026-11-26T04:31+09:00"
-    },
-    {
-      "id": "gn-b04aefb9fa",
-      "source": "뉴스",
-      "title": "LG 울트라기어 27GX700A-B 게이밍 모니터 블랙 프라이데이 $200 할인",
-      "shop": "games.gg",
-      "price": "",
-      "category": "모니터 할인",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbUFXdEJLRVItM0Q2T1k5X0pLQUpsSUc0bDBWU2Y4TWIxME5hd21yZlR4TVRoU0N0UDdCbi10bGRiWjNNT2xrMTZoQURJN3c0eHBCNnNpUmZKYlBBUlg2VFJYZGc1RzBQR0xvOFE2bjRRNFZJb2xLQVNBcDg0NUw1SmpOYjA0dzdnUlJfSG9IRjhUb1JDSlF3Q1VhODdMeTQ2ZUJuNDdrVEQzUUU5N09CRlhfeGpBN1A2WnU5bmVFM1N1LWNOamhqclRtZ3pGT2lEY09RNUowaXY1U2JScWRKZnptTU9YME5fdFZ6dHZiemxNd29zNGUyeDUyZEVNbTZLQ1J0ME1oenRHbjVpN1JpdHJKSnNNbG13TWdfcw?oc=5",
-      "published": "2026-11-26T04:31+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNNGJ6MEl3NW03dTBSVDZKZkR0cHpFazVTNExNRGRsMWpmaXcwUlhsME94cE1QajZ1YkhVXzFkcGFtdm91YjNjR18tUElpVC1sTFZrYkdfcEt3WVRXSDhGZUc3dGFINGdMQ3VsTzl1MkJBSGVuelcxcThibnFjS29PUlN2MS1RS1RBeVNDNzFRb2FIT0RfTnlHdFQ2OE5fZ0RRaEcwTmhxZnhCU1l3M2VQVnE3UlRTeWZSNUNDcW11azB3UzY0S1d3T3loTGp5OVJSLTJaT1dYSmpKNkVEU3A1VkJkVDZRWDFCYkQ3WGxjNU1PTXZpXzU3QklMcDBrenhJUWtZa25iWkl4WS1tUXVvMFhvTEx2YVpJQTJFc29XZmtWVzMyTmVSNWpMU0kwaVFnRWwteFZMeURVRDZxd1lTUmVOb1hGQ3pSaEE?oc=5",
+      "published": "2026-11-26T23:30+09:00"
     }
   ]
 }
