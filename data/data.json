@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-01T15:57+09:00",
+  "updated": "2026-12-01T15:58+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치",
     "모니터",
-    "공기청정기"
+    "공기청정기",
+    "모니터 할인"
   ],
   "errors": [],
   "items": [
@@ -526,6 +527,28 @@
       "published": "2026-12-01T10:27+09:00"
     },
     {
+      "id": "gn-c8cd3b5eaa",
+      "source": "뉴스",
+      "title": "삼성디스플레이, 日 ‘명품 모니터’에 QD-OLED 공급",
+      "shop": "서울경제",
+      "price": "",
+      "category": "모니터",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01MHhDYXhlZlktMkx6dVZpNWIzcEs4NlRiMDVHUUVSNS05RFp6OXp2U09hOWRkVjBvUzRleHEwUlNLaTZwSk1OSl9MRUZfR1E5VWfSAVNBVV95cUxNdlQ2Y3lXdFBldmZZS3lIbWtoUHNGeFBjZGN6NW5JNV9nZW90dUtTX3VNV0VUYWVVR3RrUXB3SFRCWHc0dVJVcmpmTC1UelBDaElDNA?oc=5",
+      "published": "2026-12-01T10:23+09:00"
+    },
+    {
+      "id": "gn-4488e83251",
+      "source": "뉴스",
+      "title": "삼성D, '명품 모니터' 日에이조에 QD-OLED 공급 |",
+      "shop": "연합인포맥스",
+      "price": "",
+      "category": "모니터",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uU1k3QWlNbmtYV0JtTjNyM2xNWmM1WTFWTkdVcjM2RzJOaEVwVC02REVwRVVCaVdYSmhUNkx0QWF5V2VvaVU1OEZBd201WWpsUTZWaDJVNEhqODE3X01YNTNUQ24yOS1TRF9IakF2cWwydGQ0?oc=5",
+      "published": "2026-12-01T10:20+09:00"
+    },
+    {
       "id": "gn-e2546cdd34",
       "source": "뉴스",
       "title": "십자 드라이버 하나면 끝…닌텐도 스위치2, 배터리 교체 쉬워졌다",
@@ -535,17 +558,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zVUlqdk5RbFJHNGNZbmJ1bEl2dUFfSllPRDZfZlVLOWlWZ1M3RWVHekpnbENtQ3FwZFZla1lfTkh0QzAzM2FJaGEwaEZDanh4ejZrbTk3VlpnV1U4azJrNlBybWFUeHdXSnNTaF9FdlpPSWs?oc=5",
       "published": "2026-12-01T10:12+09:00"
-    },
-    {
-      "id": "gn-f080f3e2bd",
-      "source": "뉴스",
-      "title": "삼성D, '명품 모니터' 日에이조에 QD-OLED 공급",
-      "shop": "연합인포맥스",
-      "price": "",
-      "category": "모니터",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zTTNGckZ1dzVPQmMxbTZYWlhXbERHYVhrbGJNem9tbWhqSUJHWFRvYW0weUs5WGVTWTNfdHc4S09EdDkxSFNIdXJGcGZXWXZ3WkFUNjdya1doMDlqaDRfQUsxZVNNQU1nY0hlODcxWG0?oc=5",
-      "published": "2026-12-01T10:11+09:00"
     },
     {
       "id": "gn-d11a5d22df",
@@ -689,17 +701,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrMHdMSEpnall2V001QkZtOWdVS1A3TEpsVEh4TzFmdm1FdUc4VUJORnlSZU55Z1ZuSm11QmtNa1FhZ3ZyX1JicHgzckdDU2gyZmJYSy1IZ0plQQ?oc=5",
       "published": "2026-12-01T09:14+09:00"
-    },
-    {
-      "id": "gn-230146bffb",
-      "source": "뉴스",
-      "title": "삼성디스플레이, 日 에이조에 QD-OLED 공급… 전문가용 모니터 공략",
-      "shop": "Chosunbiz",
-      "price": "",
-      "category": "모니터",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRjRaQXFQMURlNUhmd0ttcDdwU2pjaDFHV08tM3d6Q0hVbjYtRkNoTS1pVVIza09senBiOXQ4ci1nU3hKSG45eGxkblNPaDMwb25jdUFJQXJfR3BIbHdGemVQenVSNnJTa1M4WXI4Z3E1NW04cFBFWUJCNTNUS0JEbXV30gGWAUFVX3lxTE9Da3lZcjJvUjlUSkU2a1BsbVVZVTVZVVRLVWtSNlh1aEhGVTJZMS1mWEZ5ZFN0cUFkZ1dtXzVaeVFpV2VGdVN3UFJSbHdISURhMmY2Y3ZQSUVFeDVBUHA1QmxWMjFPY2VJVUsta09zMWlwaVc2M2luQVM1dVF0R0ZBUklrTlI0NTRWNGhZcTExRzFITjFaUQ?oc=5",
-      "published": "2026-12-01T09:04+09:00"
     },
     {
       "id": "gn-c2a176f4d2",
