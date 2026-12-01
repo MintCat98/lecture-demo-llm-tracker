@@ -1,8 +1,145 @@
 {
-  "updated": "2026-12-01T14:45+09:00",
+  "updated": "2026-12-01T15:45+09:00",
   "note": "",
+  "queries": [
+    "다이슨 할인",
+    "노트북 할인",
+    "이마트 행사"
+  ],
   "errors": [],
   "items": [
+    {
+      "id": "gn-6819d24d60",
+      "source": "뉴스",
+      "title": "카카오뱅크, 매일 100원 넣어도 다이슨 쿠폰",
+      "shop": "한국경제",
+      "price": "",
+      "category": "다이슨 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWdWZDbVNSV2FBZGZHa1hrRVRYR2ZVZWRRMUdXWGZKR1dGM0lBck1ockJoUEszOHd0aVlXd3ZFbC0zZlpXRmx3aTRYTS16WDZqaWU1SWhYNTkydw?oc=5",
+      "published": "2026-12-01T15:37+09:00"
+    },
+    {
+      "id": "pp-b4bffb5b9e",
+      "source": "뽐뿌",
+      "title": "[G마켓] 국내산 시원한 전라도 동치미 5kg (8,720원/무료)",
+      "shop": "G마켓",
+      "price": "8,720원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753118",
+      "published": "2026-12-01T15:32+09:00"
+    },
+    {
+      "id": "pp-aee69dff5b",
+      "source": "뽐뿌",
+      "title": "[11번가] 해남 호박고구마 특상 농할쿠폰가 5kg (11,500원/무료)",
+      "shop": "11번가",
+      "price": "11,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753117",
+      "published": "2026-12-01T15:32+09:00"
+    },
+    {
+      "id": "pp-3f9892fac4",
+      "source": "뽐뿌",
+      "title": "[지마켓] 감귤,고구마,사과,바리스타룰스,라리,폰타나,국거리,붕어빵,수미감자,꼬막,홍가리비,농심,튀김,고메,오뚜기,원할머니,리챔,목우촌,오리온,삼육두유 등 (다양/무료)",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753116",
+      "published": "2026-12-01T15:26+09:00"
+    },
+    {
+      "id": "pp-61ab3180b0",
+      "source": "뽐뿌",
+      "title": "[지마켓] 주연테크 게이밍 모니터 X24F144W 24인치 FHD IPS 144Hz (79,980원/무배)",
+      "shop": "지마켓",
+      "price": "79,980원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753115",
+      "published": "2026-12-01T15:20+09:00"
+    },
+    {
+      "id": "pp-357c95106f",
+      "source": "뽐뿌",
+      "title": "[지마켓] 삼립호빵 4가지 맛 12입 1박스 + +단팥호빵1입 (11,920원/무료)",
+      "shop": "지마켓",
+      "price": "11,920원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753114",
+      "published": "2026-12-01T15:18+09:00"
+    },
+    {
+      "id": "pp-709715c19c",
+      "source": "뽐뿌",
+      "title": "[무신사] 브라운브레스키즈 리버시블 덕다운 점퍼 (120,170원/무배)",
+      "shop": "무신사",
+      "price": "120,170원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753113",
+      "published": "2026-12-01T15:16+09:00"
+    },
+    {
+      "id": "pp-7d2e54dcc8",
+      "source": "뽐뿌",
+      "title": "[네이버] S급 리퍼 360도 회전 사각 5단 트롤리 틈새 수납장 (39,900원/네멤무료)",
+      "shop": "네이버",
+      "price": "39,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753112",
+      "published": "2026-12-01T15:11+09:00"
+    },
+    {
+      "id": "pp-5c7885122c",
+      "source": "뽐뿌",
+      "title": "[무신사] 무신사스탠다드 속기모 벨티드 유틸리티 팬츠 (36,140원/무료)",
+      "shop": "무신사",
+      "price": "36,140원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753111",
+      "published": "2026-12-01T14:57+09:00"
+    },
+    {
+      "id": "pp-15528f7fd6",
+      "source": "뽐뿌",
+      "title": "[롯데온] 일리 네스프레소 호환 캡슐 커피 5종 50캡슐+50캡슐 총100캡슐 (네페52,900원/무료)",
+      "shop": "롯데온",
+      "price": "네페52,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753110",
+      "published": "2026-12-01T14:56+09:00"
+    },
+    {
+      "id": "pp-4d399da9fe",
+      "source": "뽐뿌",
+      "title": "[29CM] 디스커스 애슬레틱 스웨트 셔츠 2팩 (49,200원/무료)",
+      "shop": "29CM",
+      "price": "49,200원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753109",
+      "published": "2026-12-01T14:44+09:00"
+    },
+    {
+      "id": "pp-3741a33646",
+      "source": "뽐뿌",
+      "title": "[옥션] 제주 모슬포 대방어 400g+100g (27,200원/무료배송)",
+      "shop": "옥션",
+      "price": "27,200원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753108",
+      "published": "2026-12-01T14:43+09:00"
+    },
     {
       "id": "pp-806b97ce0b",
       "source": "뽐뿌",
@@ -400,6 +537,17 @@
       "published": "2026-11-28T06:00+09:00"
     },
     {
+      "id": "gn-4a0eefe477",
+      "source": "뉴스",
+      "title": "이마트 3사, 겨울 딸기 동시 할인 행사 진행",
+      "shop": "데일리바이트(DAILY BYTE)",
+      "price": "",
+      "category": "이마트 행사",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjFtYVdrNFByMXBiTHJaWk5YZ3hwTkZBejZvaTIwakVVaEdUcEp1YWt0cVpUWG41ZXNDSHV6b19YSk1TbW05bEpSTnpYYk1ROWR0aDNDTWJEQjFGRUU4SlZyb3I4UXd2eWlzOUQ1QzdXWGNPN2U3YnpxcS1udUZZTl9wSjlzVm5pQ3JvbDQ3MC1LN1NCQnc?oc=5",
+      "published": "2026-11-28T06:00+09:00"
+    },
+    {
       "id": "gn-f14d88ae00",
       "source": "뉴스",
       "title": "이마트, 주말 먹거리·생활용품 '특별 할인전' 개최",
@@ -521,6 +669,17 @@
       "published": "2026-11-26T16:10+09:00"
     },
     {
+      "id": "gn-f313967bcd",
+      "source": "뉴스",
+      "title": "[포토] 이마트, 크리스마스 트리 최대 30% 할인 행사",
+      "shop": "파이낸스투데이",
+      "price": "",
+      "category": "이마트 행사",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96RFNfbDFxSHk0SEdkT1c1ank4LUhpc1AxUmZuOUpWcUdTTnV0WERNRFRDNVByRTJvd3dJQzRPSmpyWkJFUmUtRHBhckh3QlRTRDVPWVZoU0dkOURTUHdIcmkzdEh3U2p3RWd3NA?oc=5",
+      "published": "2026-11-26T15:48+09:00"
+    },
+    {
       "id": "gn-67918b73ac",
       "source": "뉴스",
       "title": "이마트 크리스마스용품 할인 행사 진행, 트리·장식용품 최대 30% 할인",
@@ -554,26 +713,15 @@
       "published": "2026-11-26T10:55+09:00"
     },
     {
-      "id": "gn-93927f3815",
+      "id": "gn-93a09591b2",
       "source": "뉴스",
-      "title": "크리스마스 트리가 6000원대?…이마트, 성탄용품 할인 행사",
-      "shop": "경향신문",
+      "title": "이마트, 크리스마스 트리·장식용품 최대 30% 할인 행사 진행",
+      "shop": "핸드메이커",
       "price": "",
       "category": "이마트 행사",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzZXB5b003MExOdzVUT1g4WmVDY0xxVEFLTzkxY1R2blJ0dk5hYktkNUtTQzNMODRSaF9vSUhDMmh4N1dVc1d6WUd4ZzlDRkVkNXM0NnVpTXpIQdIBX0FVX3lxTE9PTjBsWVk5N19JbkFqNkJ3Uy1qTm9vZW5nWHBoZERyS0xsdFd6X0ZTUUJCaUZaZFNnaXlMZlktc19PMU9SblhUOEcwaTBOc1pvTmt0RS1BRVRYWEh5WGNB?oc=5",
-      "published": "2026-11-26T08:21+09:00"
-    },
-    {
-      "id": "gn-b65dd66138",
-      "source": "뉴스",
-      "title": "이마트 겨울철 먹거리 할인 행사, 민물장어와 모둠회 포함 최대 40% 할인",
-      "shop": "비즈니스포스트",
-      "price": "",
-      "category": "이마트 행사",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBheFFqcGltRDBGRFJ2S2RITnk2NU1yeDJOWFhxbnVlUTJWZjdOZjdkM0MzckVKUXFlNEI0cEJ6QmNqMVkzdllVLWNhQUYzUm5ZR3JvaFhkUzNkYkpSVlJyWlFYdV9WU2laLWUyQ2FvT2xCTTg?oc=5",
-      "published": "2026-11-25T10:23+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YbUNTLTZqd0tsVTRMRk1CVFNWRUNsc0tJQy14a1FYT0ItY3JVcWtPWnNkOEI3RVhCdUVndUtjVDVQRGVpN3BwMkp3NWxSMUkxazJnRFhWcmZCdlhibTFlX1NKbW93OEHSAWtBVV95cUxPbExmWXp3MVpDMFFJUUNjbDkyay1JUm9pZmd4YzJVNTRBVzVNLWx4TGlleXFKbjNIZmMyLUVDUmZyQWxlemlQRXlxWGNqQU1lamp5dUlBUHpNVWVzTHFNR3JCdXUtZm1JWHNvcw?oc=5",
+      "published": "2026-11-26T10:25+09:00"
     }
   ]
 }
