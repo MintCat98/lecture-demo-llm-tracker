@@ -14,7 +14,7 @@
     },
     {
       "keyword": "COS",
-      "query": "COS"
+      "query": "COS -gomu"
     }
   ]
 }
