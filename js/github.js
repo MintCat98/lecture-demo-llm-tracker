@@ -139,11 +139,17 @@
   // 그 실행이 끝나면 결과(conclusion: 'success', 'failure' …)를, 너무 오래 걸리면 'timeout'을 돌려줘요.
   async function runCollect({ every = 5000, timeout = 5 * 60000 } = {}) {
     if (!conn) throw new Error('GitHub에 연결돼 있지 않아요');
-    const c = conn;
-    const base = `/repos/${c.owner}/${c.repo}/actions/workflows/${WORKFLOW_FILE}`;
+    let c = conn, base, before;
     const latest = async () => (await api(`${base}/runs?event=workflow_dispatch&per_page=1`, { token: c.token })).workflow_runs[0];
-    let before;
     try {
+      // 연결한 뒤 저장소 이름이 바뀌었으면 새 이름으로 고쳐 둬요. 옛 이름으로 보낸 실행 요청(POST)은 새 주소로 넘어가지 못해요
+      const info = await api(`/repos/${c.owner}/${c.repo}`, { token: c.token });
+      if (conn !== c) return 'cancelled';
+      if (info.owner.login !== c.owner || info.name !== c.repo) {
+        c = conn = { ...c, owner: info.owner.login, repo: info.name };
+        try { localStorage.setItem(STORE_KEY, JSON.stringify(conn)); } catch (err) {}
+      }
+      base = `/repos/${c.owner}/${c.repo}/actions/workflows/${WORKFLOW_FILE}`;
       before = await latest();   // 요청 전의 마지막 실행. 이것보다 새 실행이 내가 돌린 실행
       await api(`${base}/dispatches`, { method: 'POST', body: { ref: c.branch }, token: c.token });
     } catch (err) {
