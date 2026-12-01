@@ -239,13 +239,13 @@ const saved = (() => { try { return JSON.parse(localStorage.getItem(STORE_KEY)) 
 let hadSavedKeywords = Array.isArray(saved.keywords);         // 처음 온 브라우저면 keywords.json의 목록으로 시작해요
 const state = {
   keywords: saved.keywords || [],                              // 키워드 목록 + 순서
-  queries: saved.queries || {},                                // { 키워드: Google 뉴스 검색어 } (없으면 키워드 그대로 검색)
+  queries: saved.queries || {},                                // 1단계 필터의 포함어 { 키워드: '키워드 포함어' } (없으면 키워드 그대로)
   selected: saved.selected || [],                              // 선택한 키워드
   kwSort: saved.kwSort || 'manual',                            // manual | asc | desc
   dealSort: saved.dealSort || 'end',                           // end | start
   expanded: !!saved.expanded,                                  // 태그 박스 펼침
   aiCache: saved.aiCache || {},                              // AI 판단 결과 { '글id|키워드': { ok: true(맞음) | false(안 맞음), hash: 판단할 때 쓴 prompt.md의 해시 } }
-  excludes: saved.excludes || {},                              // { 키워드: [제외어] }
+  excludes: saved.excludes || {},                              // 1단계 필터의 제외어 { 키워드: [제외어] }
   dismissed: saved.dismissed || [],                            // 닫은 제안 id
   sugCache: saved.sugCache || {},                              // { '키워드|검색어': { query: 추천 검색어 } | false(추천 없음) }
   dirty: !!saved.dirty,                                        // 저장소에 아직 저장하지 못한 키워드 변경이 있는지
@@ -270,7 +270,15 @@ let REMOTE = null;          // 저장소의 keywords.json 목록 [{ keyword, que
 let syncTimer = null, scheduledSig = null, failedSig = null, syncing = false;
 let pollGen = 0, pollTimer = null;
 
-const queryOf = (k) => state.queries[k] || k;
+// 1단계(키워드) 필터 → Google 뉴스 검색어. 예: 키워드 '모니터', 포함어 '할인', 제외어 '해외' → '모니터 할인 -해외'
+const baseQuery = (k) => state.queries[k] || k;                                                         // 키워드 + 포함어
+const queryOf = (k) => [baseQuery(k), ...(state.excludes[k] || []).map((w) => '-' + w)].join(' ');   // 제외어는 -단어로 붙여요
+// 거꾸로: 저장소의 검색어 → 포함어 부분과 제외어 목록
+function splitQuery(keyword, query) {
+  const tokens = String(query).split(/\s+/).filter(Boolean);
+  const isEx = (t) => /^-./.test(t);
+  return { base: tokens.filter((t) => !isEx(t)).join(' ') || keyword, excludes: tokens.filter(isEx).map((t) => t.slice(1)) };
+}
 const kwList = () => state.keywords.map((k) => ({ keyword: k, query: queryOf(k) }));
 const sig = (list) => JSON.stringify(list.map((x) => [x.keyword, x.query]).sort());   // 순서만 바뀐 건 같은 것으로 봐요
 function toKwList(data) {
@@ -377,8 +385,16 @@ async function loadKeywords() {
     try { list = toKwList(await fetchStatic(KEYWORDS_URL)); } catch (e) { render(); return; }
   }
   if (REMOTE && state.dirty) { set({}); return; }   // 저장하지 못한 변경이 남아 있으면 그걸 다시 저장해요
-  const patch = { queries: Object.fromEntries(list.filter((x) => x.query !== x.keyword).map((x) => [x.keyword, x.query])) };
-  if (REMOTE || !hadSavedKeywords) {
+  const follow = !!REMOTE || !hadSavedKeywords;   // 연결돼 있거나 처음 온 브라우저면 keywords.json을 그대로 따라요
+  const patch = { queries: {}, excludes: { ...state.excludes } };
+  for (const x of list) {
+    const f = splitQuery(x.keyword, x.query);
+    if (f.base !== x.keyword) patch.queries[x.keyword] = f.base;
+    if (!follow) continue;                          // 연결하지 않은 브라우저의 제외어는 그 브라우저 것 그대로 둬요
+    if (f.excludes.length) patch.excludes[x.keyword] = f.excludes; else delete patch.excludes[x.keyword];
+  }
+  if (follow) {
+    for (const k of Object.keys(patch.excludes)) if (!list.some((x) => x.keyword === k)) delete patch.excludes[k];   // 없어진 키워드의 제외어 정리
     // 연결돼 있거나 처음 온 브라우저면 keywords.json의 목록을 따라요 (화면에서 정한 순서는 유지)
     const remote = list.map((x) => x.keyword);
     patch.keywords = state.keywords.filter((k) => remote.includes(k)).concat(remote.filter((k) => !state.keywords.includes(k)));
@@ -420,7 +436,8 @@ function sortedKeywords() {
   if (state.kwSort === 'desc') list.sort((a, b) => b.localeCompare(a, 'ko'));
   return list;
 }
-function isExcluded(d) { return (state.excludes[d.kw] || []).some((w) => d.title.includes(w)); }
+// 1단계 필터의 뒷부분: 그 키워드의 제외어가 제목에 하나라도 있으면 빼요 (띄어쓰기·대소문자 무시)
+function isExcluded(d) { return (state.excludes[d.kw] || []).some((w) => norm(d.title).includes(norm(w))); }
 // 글을 짧은 지문(해시)으로 바꿔요 (FNV-1a 32비트). 내용이 한 글자만 달라도 값이 달라져서, prompt.md를 고쳤는지 알 수 있어요
 function hashText(text) {
   let h = 0x811c9dc5;
@@ -501,13 +518,13 @@ function renderTagBox() {
   const chips = sortedKeywords().map((k) => {
     const sel = state.selected.includes(k);
     const ex = state.excludes[k] || [];
-    const q = queryOf(k);
+    const q = baseQuery(k);
     const qLabel = q === k ? '' : q.startsWith(k + ' ') ? '+' + q.slice(k.length + 1) : '검색: ' + q;
     return `<div class="chip${sel ? ' sel' : ''}${state.flash === k ? ' flash' : ''}${manual ? ' manual' : ''}" data-k="${esc(k)}" ${manual ? 'draggable="true"' : ''}>
       ${manual ? icon.grip : ''}
       <button type="button" class="chip-k" data-act="toggle" aria-pressed="${sel}">${esc(k)}</button>
       ${qLabel ? `<button type="button" class="chip-ex" data-act="unquery" aria-label="검색어 ${esc(q)}${obj(q)} ${esc(k)}${ro(k)} 되돌리기">${esc(qLabel)}</button>` : ''}
-      ${ex.length ? `<button type="button" class="chip-ex" data-act="unexclude" aria-label="제외어 ${esc(ex.join(', '))} 빼기">${ex.map((w) => '−' + esc(w)).join(' ')}</button>` : ''}
+      ${ex.map((w) => `<button type="button" class="chip-ex" data-act="unexclude" data-w="${esc(w)}" aria-label="제외어 ${esc(w)} 빼기">−${esc(w)}</button>`).join('')}
       <button type="button" class="chip-x" data-act="delete" aria-label="${esc(k)} 삭제">${icon.x}</button>
     </div>`;
   }).join('');
@@ -791,7 +808,7 @@ async function suggestQueries() {
   const bullets = (titles) => (titles.length ? titles.map((t) => '- ' + t).join('\n') : '- (none)');
   try {
     for (const kw of targets) {
-      const key = sugKey(kw), query = queryOf(kw);
+      const key = sugKey(kw), query = baseQuery(kw);
       try {
         // 한 번에 넣을 수 있는 글자 수가 제한돼 있어서 제목은 5개씩만 보여줘요
         const kept = newsOf(kw).filter((d) => verdict(d.id) === true).slice(0, 5).map((d) => d.title);
@@ -837,7 +854,11 @@ document.addEventListener('click', (e) => {
   const k = chip && chip.dataset.k;
 
   if (act === 'toggle') set({ selected: state.selected.includes(k) ? state.selected.filter((x) => x !== k) : state.selected.concat(k) });
-  else if (act === 'unexclude') { const ex = { ...state.excludes }; delete ex[k]; set({ excludes: ex }); }
+  else if (act === 'unexclude') {   // 태그의 −제외어 하나만 빼요 (set → 검색어에서도 빠져요)
+    const ex = { ...state.excludes, [k]: (state.excludes[k] || []).filter((w) => w !== el.dataset.w) };
+    if (!ex[k].length) delete ex[k];
+    set({ excludes: ex });
+  }
   else if (act === 'unquery') { const q = { ...state.queries }; delete q[k]; set({ queries: q }); }   // 검색어를 키워드 그대로 되돌려요
   else if (act === 'delete') set({ dialog: k });
   else if (act === 'clear') set({ selected: [] });
@@ -862,9 +883,10 @@ document.addEventListener('click', (e) => {
   else if (act === 'dialog-close' || (act === 'dialog-close-bg' && e.target === el)) set({ dialog: null });
   else if (act === 'dialog-delete') {
     const d = state.dialog;
-    const q = { ...state.queries };
+    const q = { ...state.queries }, ex = { ...state.excludes };
     delete q[d];
-    set({ dialog: null, keywords: state.keywords.filter((x) => x !== d), selected: state.selected.filter((x) => x !== d), queries: q });
+    delete ex[d];
+    set({ dialog: null, keywords: state.keywords.filter((x) => x !== d), selected: state.selected.filter((x) => x !== d), queries: q, excludes: ex });
   }
   else if (act === 'gh-open') set({ ghDialog: { repo: GH.detectRepo(), token: '', busy: false, error: '' } });
   else if (act === 'gh-close') set({ ghDialog: null });
