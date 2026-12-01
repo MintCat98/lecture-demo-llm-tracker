@@ -93,7 +93,7 @@ function renderTagBox() {
   </section>`;
 }
 
-/* 키워드 개선 에이전트 (agent.js): 태그 박스 바로 아래에 지금 점수, 고른 행동, 승인/거절 버튼을 보여줘요 */
+/* 키워드 개선 에이전트 (agent.js): 태그 박스 바로 아래에 지금 점수, 고른 행동, 승인/거절 버튼, 회차별 기록을 보여줘요 */
 function renderAgent() {
   const a = state.agent;
   if (!a) return '';
@@ -119,12 +119,19 @@ function renderAgent() {
   const stepLine = s
     ? `행동 ${s.action} · 값 ${s.value ? `‘${s.value}’` : '없음'}${s.rejected ? ` · 버린 까닭: ${s.why}` : ''}${s.reason ? ` · 이유: ${s.reason}` : ''}`
     : '';
+  // 기록: 회차마다 고른 행동, 어떻게 됐는지, 점수 변화, 이유
+  const log = a.log.map((e) => {
+    const what = `${e.round}회차 · ${e.action}${e.value ? ` ‘${e.value}’` : ''} · ${e.result}${e.why ? ` (${e.why})` : ''}`;
+    const score = `점수 ${e.before}/10 → ${e.after === null ? '다시 판단하는 중' : `${e.after}/10`}`;
+    return `<li>${esc(`${what} · ${score}`)}${e.reason ? `<span>${esc(`이유: ${e.reason}`)}</span>` : ''}</li>`;
+  }).join('');
   return `<section class="agent" aria-label="키워드 개선 에이전트">
     <div class="agent-body">
       <p class="agent-head">${esc(head)}</p>
       <p class="agent-title" role="status">${esc(title)}</p>
       ${stepLine ? `<p class="agent-step">${esc(stepLine)}</p>` : ''}
       ${evidence.length ? `<ul class="agent-ev">${evidence.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+      ${log ? `<ol class="agent-log" aria-label="에이전트 기록">${log}</ol>` : ''}
     </div>
     ${buttons ? `<div class="group">${buttons}</div>` : ''}
   </section>`;
