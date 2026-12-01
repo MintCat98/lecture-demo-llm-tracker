@@ -9,6 +9,7 @@
 
 - 자동: GitHub Actions(`.github/workflows/collect.yml`)가 15분마다 `collect.py`를 실행해서 `data/data.json`을 갱신합니다.
 - 직접 한 번 돌려보기: 터미널에 `python3 collect.py` 입력 (Windows는 `python collect.py`)
+- 오래된 글 지우기: 수집할 때마다, 수집한 지 한 달(30일)이 지난 글을 `data/data.json`에서 자동으로 지웁니다. 기간은 `config.json`의 `keep_days`로 바꿉니다. (`fresh_days`는 새로 받을 글의 발행일 기준: 최근 7일)
 
 ## 키워드 바꾸기
 

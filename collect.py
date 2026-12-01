@@ -1,6 +1,7 @@
 """뽐뿌 핫딜 RSS와 Google 뉴스 검색 RSS를 모아서 data/data.json으로 저장합니다.
 
 - 검색어는 keywords.json에서 읽습니다. 이 파일은 웹페이지가 키워드를 바꿀 때 대신 고쳐 줍니다.
+- 수집한 지 한 달(config.json의 keep_days)이 지난 글은 수집할 때마다 자동으로 지웁니다.
 - 수강생은 이 파일을 고치지 않습니다. (보관 기간·개수는 config.json)
 - 표준 라이브러리만 써서 pip 설치 없이 돌아갑니다.
 - 실행: python3 collect.py   (Windows는 python collect.py)
@@ -197,7 +198,8 @@ def load_old():
 
 def main():
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
-    keep_days = int(config.get("keep_days", 7))
+    keep_days = int(config.get("keep_days", 30))     # 수집한 지 이만큼(일) 지난 글은 지웁니다
+    fresh_days = int(config.get("fresh_days", 7))    # 발행된 지 이만큼(일) 지난 글은 새로 받지 않습니다
     max_items = int(config.get("max_items", 300))
     max_per_query = int(config.get("max_per_query", 30))
     queries = load_queries()
@@ -228,14 +230,31 @@ def main():
     old_items, old_data = load_old()
     # 검색어를 바꾸거나 키워드를 지웠으면, 예전 검색어로 모은 뉴스는 버립니다.
     old_items = [it for it in old_items if it["source"] != "뉴스" or it.get("category") in queries]
-    cutoff = iso(datetime.now(KST) - timedelta(days=keep_days))
-    merged = [it for it in new_items + old_items if it["published"] >= cutoff]
-    merged = dedupe(sorted(merged, key=lambda it: it["published"], reverse=True))
-    merged = cap(merged, max_items, max_per_query)
-    old_ids = {it["id"] for it in old_items}
-    fresh = sum(1 for it in merged if it["id"] not in old_ids)
 
-    print(f"뽐뿌 {counts['뽐뿌']}건, 뉴스 {counts['뉴스']}건 가져옴 → 새 글 {fresh}건, 저장 {len(merged)}건")
+    now = datetime.now(KST)
+    # 글마다 처음 수집한 시각(collected)을 적어 둡니다. 예전 data.json에는 이 값이 없어서 발행 시각으로 대신합니다.
+    collected = {}
+    for it in old_items:
+        it.setdefault("collected", it["published"])
+        collected[it["id"]] = it["collected"]
+
+    # 새로 가져온 글: 최근 fresh_days 안에 발행된 글만 받고, 처음 보는 글에는 지금 시각을 수집 시각으로 적습니다.
+    # (이 기준이 없으면, 지운 글을 Google 뉴스가 다시 돌려줄 때마다 새 글처럼 되살아납니다.)
+    fresh_cutoff = iso(now - timedelta(days=fresh_days))
+    fresh_items = [it for it in new_items if it["published"] >= fresh_cutoff]
+    for it in fresh_items:
+        it["collected"] = collected.get(it["id"], iso(now))
+
+    # 예전 글: 수집한 지 keep_days가 지났으면 지웁니다.
+    keep_cutoff = iso(now - timedelta(days=keep_days))
+    kept_items = [it for it in old_items if it["collected"] >= keep_cutoff]
+    expired = len(old_items) - len(kept_items)
+
+    merged = dedupe(sorted(fresh_items + kept_items, key=lambda it: it["published"], reverse=True))
+    merged = cap(merged, max_items, max_per_query)
+    added = sum(1 for it in merged if it["id"] not in collected)
+
+    print(f"뽐뿌 {counts['뽐뿌']}건, 뉴스 {counts['뉴스']}건 가져옴 → 새 글 {added}건, 오래돼서 지운 글 {expired}건, 저장 {len(merged)}건")
     for err in errors:
         print(f"[실패] {err['source']}: {err['message']}")
 

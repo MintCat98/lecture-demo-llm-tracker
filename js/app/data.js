@@ -1,6 +1,6 @@
 /*
  * 데이터 읽기: 수집 결과(data/data.json)를 가져와요.
- * data.json 형식: { updated, queries, items: [{ id, source: '뽐뿌'|'뉴스', title, shop, price, link, published }] }
+ * data.json 형식: { updated, queries, items: [{ id, source: '뽐뿌'|'뉴스', title, shop, price, link, published, collected }] }
  * GitHub에 연결돼 있으면 저장소에서 바로 읽고(github.js), 아니면 페이지와 같이 배포된 파일을 읽어요.
  *
  *   ITEMS, DATA_UPDATED, DATA_QUERIES   마지막으로 읽은 data.json 내용

@@ -2,7 +2,8 @@
   "ppomppu": {
     "rss": "https://www.ppomppu.co.kr/rss.php?id=ppomppu"
   },
-  "keep_days": 7,
+  "fresh_days": 7,
+  "keep_days": 30,
   "max_items": 300,
   "max_per_query": 30
 }
