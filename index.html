@@ -724,10 +724,11 @@ async function judge(ready) {
     // 저장된 결과가 없거나, 저장할 때의 해시가 지금 prompt.md와 다른 글만 모델에게 보내요
     promptHash = hashText(await AI.loadPrompt('ai/prompt.md'));   // '#' 메모 줄은 빼고 계산 (메모만 고치면 다시 판단하지 않아요)
     const pending = allDeals().filter((d) => verdict(d.id) === undefined);
+    const counts = `새로 판단 ${pending.length}건 / 저장된 결과 ${allDeals().length - pending.length}건`;   // 진단 줄에 보여줄 내용
     if (pending.length) {
       set({ llm: 'judging', judged: allDeals().length - pending.length });
       await ready;
-      showAiStatus('모델 준비 완료 · 판단 중');
+      showAiStatus(`${counts} · 판단 중`);
       const interests = await KoTranslate.toEnglish(state.keywords.slice());   // 관심사(키워드)도 영어로
       const session = await AI.createSession(await AI.loadPrompt('ai/prompt.md', { interests }));   // 판단 기준
       const schema = await AI.loadSchema('ai/schema.json');                                              // 답 형식
@@ -747,7 +748,8 @@ async function judge(ready) {
     if (suggestTargets().length) {
       try { await ready; await suggestQueries(); } catch (e) { console.warn('검색어 추천을 건너뛰어요:', e); }   // 에이전트 단계: 결과를 보고 검색어를 제안
     }
-    AI.showDiagnosis(aiDiag);
+    await AI.showDiagnosis(aiDiag);
+    aiDiag.textContent += ` · ${counts}`;
   } catch (e) {
     console.error(e);
     set({ llm: 'idle' });
