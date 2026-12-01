@@ -471,7 +471,8 @@ function dealsFor(kw) {
 /* 필터 제안: LLM이 추천해 둔 포함어·제외어(state.sugCache)를 지금 데이터로 다시 확인해서 한 번에 하나씩 보여줘요 */
 const sugKey = (kw) => kw + '|' + queryOf(kw);
 const sugOf = (kw) => { const c = state.sugCache[sugKey(kw)]; return c === false || (c && 'add' in c) ? c : undefined; };   // 예전 형식은 없는 것으로 봐요
-const passedOf = (kw) => allDeals().filter((d) => d.kw === kw && !isExcluded(d));   // 그 키워드의 1단계 필터를 통과한 글
+const passedDeals = () => allDeals().filter((d) => !isExcluded(d));                 // 1단계(키워드) 필터를 통과한 글: 키워드가 제목에 있고 제외어는 없음
+const passedOf = (kw) => passedDeals().filter((d) => d.kw === kw);                  // 그중 한 키워드의 글
 const newsOf = (kw) => passedOf(kw).filter((d) => d.src === '뉴스');
 const removedNews = (kw) => newsOf(kw).filter((d) => verdict(d.id) === false);
 function currentSuggestion() {
@@ -536,7 +537,7 @@ function renderTagBox() {
 
   let right = '';
   if (state.llm === 'judging') {
-    const total = allDeals().length;
+    const total = passedDeals().length;
     right += `<div class="status" role="status"><span>새 소식 ${total}개를 살펴보고 있어요</span><div class="bar"><div style="width:${Math.round(state.judged / total * 100)}%"></div></div></div>`;
   }
   if (!LLM_SUPPORTED) {
@@ -743,10 +744,12 @@ async function judge(ready) {
   try {
     // 저장된 결과가 없거나, 저장할 때의 해시가 지금 prompt.md와 다른 글만 모델에게 보내요
     promptHash = hashText(await AI.loadPrompt('ai/prompt.md'));   // '#' 메모 줄은 빼고 계산 (메모만 고치면 다시 판단하지 않아요)
-    const pending = allDeals().filter((d) => verdict(d.id) === undefined);
-    const counts = `새로 판단 ${pending.length}건 / 저장된 결과 ${allDeals().length - pending.length}건`;   // 진단 줄에 보여줄 내용
+    // 2단계(AI)는 1단계(키워드) 필터를 통과한 글만 봐요. 제외어에 걸린 글은 모델에게 보내지 않아요
+    const passed = passedDeals();
+    const pending = passed.filter((d) => verdict(d.id) === undefined);
+    const counts = `새로 판단 ${pending.length}건 / 저장된 결과 ${passed.length - pending.length}건`;   // 진단 줄에 보여줄 내용
     if (pending.length) {
-      set({ llm: 'judging', judged: allDeals().length - pending.length });
+      set({ llm: 'judging', judged: passed.length - pending.length });
       await ready;
       showAiStatus(`${counts} · 판단 중`);
       const interests = await KoTranslate.toEnglish(state.keywords.slice());   // 관심사(키워드)도 영어로
@@ -764,7 +767,7 @@ async function judge(ready) {
       }
       session.destroy();
     }
-    set({ llm: 'on', judged: allDeals().length });
+    set({ llm: 'on', judged: passed.length });
     if (suggestTargets().length) {
       try { await ready; await suggestFilters(); } catch (e) { console.warn('필터 추천을 건너뛰어요:', e); }   // 에이전트 단계: 결과를 보고 1단계 필터를 제안
     }
@@ -820,7 +823,7 @@ async function suggestFilters() {
   showAiStatus('키워드 필터를 살펴보고 있어요');
   const session = await AI.createSession(await AI.loadPrompt('ai/suggest-prompt.md', { fallback: SUGGEST_PROMPT }));
   const schema = await AI.loadSchema('ai/suggest-schema.json', SUGGEST_SCHEMA);
-  const allKept = allDeals().filter((d) => !isExcluded(d) && verdict(d.id) === true).map((d) => norm(d.title));
+  const allKept = passedDeals().filter((d) => verdict(d.id) === true).map((d) => norm(d.title));
   const bullets = (titles) => (titles.length ? titles.map((t) => '- ' + t).join('\n') : '- (none)');
   try {
     for (const kw of targets) {
