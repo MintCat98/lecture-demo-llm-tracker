@@ -37,10 +37,10 @@ const passedOf = (kw) => passedDeals().filter((d) => d.kw === kw);              
 
 // 1단계(키워드) 필터 → Google 뉴스 검색어. 예: 키워드 '모니터', 포함어 '할인', 제외어 '해외' → '모니터 할인 -해외'
 const baseQuery = (k) => state.queries[k] || k;                                                         // 키워드 + 포함어
-const queryOf = (k) => [baseQuery(k), ...(state.excludes[k] || []).map((w) => '-' + w)].join(' ');   // 제외어는 -단어로 붙여요
+const queryOf = (k) => [baseQuery(k), ...(state.excludes[k] || []).map((w) => (/\s/.test(w) ? `-"${w}"` : '-' + w))].join(' ');   // 제외어는 -단어 (두 단어면 -"두 단어")
 // 거꾸로: 저장소의 검색어 → 포함어 부분과 제외어 목록
 function splitQuery(keyword, query) {
-  const tokens = String(query).split(/\s+/).filter(Boolean);
+  const tokens = String(query).match(/-"[^"]+"|\S+/g) || [];
   const isEx = (t) => /^-./.test(t);
-  return { base: tokens.filter((t) => !isEx(t)).join(' ') || keyword, excludes: tokens.filter(isEx).map((t) => t.slice(1)) };
+  return { base: tokens.filter((t) => !isEx(t)).join(' ') || keyword, excludes: tokens.filter(isEx).map((t) => t.slice(1).replace(/"/g, '')) };
 }

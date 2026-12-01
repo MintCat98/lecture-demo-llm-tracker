@@ -23,7 +23,8 @@ const state = {
   llm: 'idle', judged: 0, dialog: null, flash: null, open: {}, drag: null,
   sync: 'idle',        // idle | saving | collecting | late | error  (GitHub 동기화)
   syncError: null,
-  ghDialog: null       // GitHub 연결 창 { repo, token, busy, error }
+  ghDialog: null,      // GitHub 연결 창 { repo, token, busy, error }
+  agent: null          // 키워드 개선 에이전트의 진행 상황 (agent.js). 돌리지 않았으면 null
 };
 function persist() {
   const { keywords, queries, selected, kwSort, dealSort, expanded, aiCache, excludes, dirty } = state;

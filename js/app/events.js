@@ -34,6 +34,10 @@ document.addEventListener('click', (e) => {
   else if (act === 'clear') set({ selected: [] });
   else if (act === 'more') set({ expanded: !state.expanded });
   else if (act === 'llm-on') runLlm();
+  else if (act === 'agent-run') runAgent();
+  else if (act === 'agent-approve') agentApprove();
+  else if (act === 'agent-decline') agentDecline();
+  else if (act === 'agent-close') set({ agent: null });
   else if (act === 'llm-off') set({ llm: 'idle' });
   else if (act === 'similar') { state.open[el.dataset.id] = !state.open[el.dataset.id]; render(); }
   else if (act === 'prev') document.getElementById('board').scrollBy({ left: -336, behavior: 'smooth' });

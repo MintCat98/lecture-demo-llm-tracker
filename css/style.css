@@ -80,6 +80,13 @@ h1 { margin: 0; font-family: 'Pretendard', 'Noto Sans KR', sans-serif; font-size
 .note { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
 .empty-kw { margin: 0; padding: 8px 0; text-align: center; font-size: 15px; line-height: 1.6; color: var(--muted); }
 
+.agent { background: var(--surface); border-radius: 16px; padding: 20px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+.agent-body { display: flex; flex-direction: column; gap: 4px; flex: 1 1 480px; min-width: 0; }
+.agent-head { margin: 0; font-size: 15px; line-height: 1.6; }
+.agent-title { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.45; }
+.agent-step { margin: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
+.agent-ev { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+
 .board-wrap { display: flex; flex-direction: column; gap: 16px; }
 .board { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; padding-bottom: 4px; scroll-behavior: smooth; scrollbar-width: none; }
 .board::-webkit-scrollbar { display: none; }

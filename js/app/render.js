@@ -1,7 +1,7 @@
 /*
  * 화면 그리기: state와 데이터를 HTML로 바꿔요. 모양 규칙은 docs/DESIGN.md, 스타일은 css/style.css.
  *
- *   render()                    전체 다시 그리기 (set()이 불러요): 태그 박스 → 칸반 보드 → GitHub 한 줄 → 창
+ *   render()                    전체 다시 그리기 (set()이 불러요): 태그 박스 → 에이전트 → 칸반 보드 → GitHub 한 줄 → 창
  *   updateLast()                "마지막 수집: n분 전"
  *   sortedKeywords(), dealsFor(kw)   화면에 보여줄 순서대로 고른 키워드와 글
  */
@@ -67,10 +67,11 @@ function renderTagBox() {
   }
   if (!LLM_SUPPORTED) {
     right += `<p class="note">Chrome에서 열면 관심사에 맞는 글만 골라볼 수 있어요</p>`;
-  } else if (state.llm === 'on') {
-    right += `<button type="button" class="btn btn-sec on-surface" data-act="llm-off">모든 글 보기</button>`;
   } else {
-    right += `<button type="button" class="btn btn-pri" data-act="llm-on" ${state.llm === 'judging' ? 'disabled' : ''}>관심사에 맞는 글만 보기</button>`;
+    right += `<button type="button" class="btn btn-sec on-surface" data-act="agent-run" ${agentActive() || state.llm === 'judging' ? 'disabled' : ''}>에이전트 실행</button>`;
+    right += state.llm === 'on'
+      ? `<button type="button" class="btn btn-sec on-surface" data-act="llm-off">모든 글 보기</button>`
+      : `<button type="button" class="btn btn-pri" data-act="llm-on" ${state.llm === 'judging' ? 'disabled' : ''}>관심사에 맞는 글만 보기</button>`;
   }
 
   return `<section class="box" aria-label="키워드">
@@ -89,6 +90,43 @@ function renderTagBox() {
       </div>
       <div class="group end">${right}</div>
     </div>
+  </section>`;
+}
+
+/* 키워드 개선 에이전트 (agent.js): 태그 박스 바로 아래에 지금 점수, 고른 행동, 승인/거절 버튼을 보여줘요 */
+function renderAgent() {
+  const a = state.agent;
+  if (!a) return '';
+  const s = a.step;
+  const scoreOf = (o) => `${o.score.match}/${o.score.total}`;
+  const now = a.after || a.obs;
+  const head = '에이전트' + (now
+    ? ` · 점수 ${a.after ? `${scoreOf(a.obs)} → ${scoreOf(a.after)}` : scoreOf(now)} (키워드 ${now.counts.keyword}건 중 AI가 남긴 글 ${now.counts.ai}건)`
+    : '');
+  const btn = (act, label) => `<button type="button" class="btn btn-sec on-surface" data-act="${act}">${label}</button>`;
+  let title = a.result, evidence = [], buttons = btn('agent-close', '닫기');
+  if (a.status === 'judging') { title = '키워드와 AI 판단으로 글을 살펴보고 있어요'; buttons = ''; }
+  else if (a.status === 'thinking') { title = '다음 행동을 고르고 있어요'; buttons = ''; }
+  else if (a.status === 'applying') { title = '키워드와 AI 판단을 다시 돌리고 있어요'; buttons = ''; }
+  else if (a.status === 'error') title = `에이전트를 끝까지 돌리지 못했어요 · ${a.error}`;
+  else if (a.status === 'proposal') {
+    const gone = passedDeals().filter((d) => norm(d.title).includes(norm(s.value)));   // 이 단어를 넣으면 빠질 글
+    title = `제외어 ‘${s.value}’${obj(s.value)} 추가하면 ${new Set(gone.map((d) => d.item)).size}건이 빠져요`;
+    evidence = [...new Set(gone.map((d) => d.title))].slice(0, 3);
+    buttons = btn('agent-decline', '거절하기') + btn('agent-approve', '승인하기');
+  }
+  // agent-loop.js가 고른 행동 그대로: action, value, reason (버린 제안이면 그 까닭도)
+  const stepLine = s
+    ? `행동 ${s.action} · 값 ${s.value ? `‘${s.value}’` : '없음'}${s.rejected ? ` · 버린 까닭: ${s.why}` : ''}${s.reason ? ` · 이유: ${s.reason}` : ''}`
+    : '';
+  return `<section class="agent" aria-label="키워드 개선 에이전트">
+    <div class="agent-body">
+      <p class="agent-head">${esc(head)}</p>
+      <p class="agent-title" role="status">${esc(title)}</p>
+      ${stepLine ? `<p class="agent-step">${esc(stepLine)}</p>` : ''}
+      ${evidence.length ? `<ul class="agent-ev">${evidence.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+    </div>
+    ${buttons ? `<div class="group">${buttons}</div>` : ''}
   </section>`;
 }
 
@@ -227,7 +265,7 @@ function updateMore() {
 function render() {
   const oldBoard = document.getElementById('board');
   const scroll = oldBoard ? oldBoard.scrollLeft : 0;
-  app.innerHTML = renderTagBox() + renderBoard();
+  app.innerHTML = renderTagBox() + renderAgent() + renderBoard();
   const board = document.getElementById('board');
   if (board) {
     board.style.scrollBehavior = 'auto';

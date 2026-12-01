@@ -3,7 +3,9 @@
  * 판단 기준은 ai/prompt.md, 답 형식은 ai/schema.json.
  * 결과는 prompt.md의 해시와 함께 state.aiCache에 저장해서, 같은 글을 같은 기준으로 두 번 판단하지 않아요.
  *
- *   runLlm()            "관심사에 맞는 글만 보기"를 눌렀을 때 (모델 준비 → judge)
+ *   runLlm()            "관심사에 맞는 글만 보기"를 눌렀을 때 (모델 준비 → judgeAll)
+ *   await judgeAll(ready)   키워드 → AI 판단을 한 번 돌리기 (agent.js도 불러요)
+ *   prepareModels()     모델 준비 시작 (클릭 핸들러 안에서 먼저 불러요)
  *   verdict(id)         저장된 판단 결과 true | false | undefined
  *   isHiddenByLlm(d)    AI 필터가 켜져 있고 안 맞는다고 판단한 글인지
  */
@@ -22,19 +24,29 @@ function isHiddenByLlm(d) { return state.llm !== 'idle' && verdict(d.id) === fal
 const aiDiag = document.getElementById('ai-diag');
 const showAiStatus = (msg) => { aiDiag.textContent = msg; };
 let running = false;
-function runLlm() {
-  if (running) return;
-  running = true;
-  // 모델 다운로드는 클릭 직후(사용자 활성화가 살아 있을 때)에만 시작돼요 → 어떤 await보다 먼저 호출
+
+// 모델 다운로드는 클릭 직후(사용자 활성화가 살아 있을 때)에만 시작돼요 → 버튼 클릭 핸들러 안에서, 어떤 await보다 먼저 불러요
+function prepareModels() {
   const ready = Promise.all([
     AI.prepare((p) => showAiStatus(`언어 모델 다운로드 ${Math.round(p * 100)}%`)),
     KoTranslate.prepare((p, key) => showAiStatus(`번역 모델(${key}) 다운로드 ${Math.round(p * 100)}%`)),
   ]);
   ready.catch(() => {});   // 모델 준비 실패는 모델이 실제로 필요할 때(await ready)만 알려요. 저장된 결과만으로 끝나면 모델이 없어도 돼요
-  judge(ready);
+  return ready;
 }
 
-async function judge(ready) {
+function runLlm() {
+  if (running) return;
+  judgeAll(prepareModels()).catch((e) => {
+    console.error(e);
+    set({ llm: 'idle' });
+    showAiStatus('AI 준비 실패: ' + e.message);
+  });
+}
+
+// 키워드 → AI 판단을 한 번 돌려요. 끝나면 AI 필터가 켜진 상태가 되고, 실패하면 오류를 던져요
+async function judgeAll(ready) {
+  running = true;
   try {
     // 저장된 결과가 없거나, 저장할 때의 해시가 지금 prompt.md와 다른 글만 모델에게 보내요
     promptHash = hashText(await AI.loadPrompt('ai/prompt.md'));   // '#' 메모 줄은 빼고 계산 (메모만 고치면 다시 판단하지 않아요)
@@ -64,10 +76,6 @@ async function judge(ready) {
     set({ llm: 'on', judged: passed.length });
     await AI.showDiagnosis(aiDiag);
     aiDiag.textContent += ` · ${counts}`;
-  } catch (e) {
-    console.error(e);
-    set({ llm: 'idle' });
-    showAiStatus('AI 준비 실패: ' + e.message);
   } finally {
     running = false;
   }
