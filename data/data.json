@@ -1,14 +1,206 @@
 {
-  "updated": "2026-12-01T17:34+09:00",
+  "updated": "2026-12-02T09:28+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
     "SPA 브랜드 할인",
     "COS 할인",
-    "COS"
+    "COS -gomu"
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-7597519b02",
+      "source": "뽐뿌",
+      "title": "[지마켓] 냉동 목전지 슬라이스 2kg (15,900원/무료)",
+      "shop": "지마켓",
+      "price": "15,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753324",
+      "published": "2026-12-02T09:23+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-f82d7cfc04",
+      "source": "뽐뿌",
+      "title": "[지마켓] 산과들에 허니버터아몬드18g 30봉 (카드 12,990원/무료)",
+      "shop": "지마켓",
+      "price": "카드 12,990원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753323",
+      "published": "2026-12-02T09:21+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-78ec742e83",
+      "source": "뽐뿌",
+      "title": "[11번가] 칼슘 마그네슘 아연 비타민 영양제 6개월분 (11,900원/무료)",
+      "shop": "11번가",
+      "price": "11,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753322",
+      "published": "2026-12-02T09:12+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-9ff6479338",
+      "source": "뽐뿌",
+      "title": "[올리브영] 메디힐 마데카소사이드 더마세럼 총 110ml 오특 (19,900원/유배)",
+      "shop": "올리브영",
+      "price": "19,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753321",
+      "published": "2026-12-02T09:04+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-2a081dd913",
+      "source": "뽐뿌",
+      "title": "[무신사] 마리떼 키즈 클래식 로고 넥워머 (19,690원/무료)",
+      "shop": "무신사",
+      "price": "19,690원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753320",
+      "published": "2026-12-02T09:02+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-1d5c621bc2",
+      "source": "뽐뿌",
+      "title": "[롯데온] 메가커피 핫 아메리카노 등 금액권 할인 (1,360원~/무료)",
+      "shop": "롯데온",
+      "price": "1,360원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753319",
+      "published": "2026-12-02T09:01+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-e24d5080f0",
+      "source": "뽐뿌",
+      "title": "[카카오톡딜] 마이핫 핫팩 40개(12,500원/무료배송)",
+      "shop": "카카오톡딜",
+      "price": "12,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753318",
+      "published": "2026-12-02T08:55+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-3cea15affd",
+      "source": "뽐뿌",
+      "title": "[G마켓] 다이슨 V8 플러피 무선 청소기(267,910원/무료)",
+      "shop": "G마켓",
+      "price": "267,910원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753317",
+      "published": "2026-12-02T08:52+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-e537b611cd",
+      "source": "뽐뿌",
+      "title": "[G마켓] 저온압착 더진한 참기름 350ml+350ml (11,940원/무배)",
+      "shop": "G마켓",
+      "price": "11,940원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753316",
+      "published": "2026-12-02T08:52+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-324b351cf1",
+      "source": "뽐뿌",
+      "title": "[이랜드몰] ADIDAS ULTRABOOST 5X JH9044 올블랙  (113,400원/무료)",
+      "shop": "이랜드몰",
+      "price": "113,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753315",
+      "published": "2026-12-02T08:48+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-21ef2f8fdf",
+      "source": "뽐뿌",
+      "title": "[지마켓] (12월신상) 주방용품/조리도구 외 (3,370원~/2개이상무료)",
+      "shop": "지마켓",
+      "price": "3,370원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753314",
+      "published": "2026-12-02T08:19+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-ebdf9c8bd6",
+      "source": "뽐뿌",
+      "title": "[GSSHOP]온더바디 발을 씻자 510ml 2개+리필형 500ml 2개(16,610원/무료)",
+      "shop": "GSSHOP",
+      "price": "16,610원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753313",
+      "published": "2026-12-02T08:17+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-bf8b6c84fb",
+      "source": "뽐뿌",
+      "title": "[ssg] [기획세트] 제로&클리어 900ml*2(바이칸 청소솔 인팩) 14,900원/3,000원",
+      "shop": "ssg",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753312",
+      "published": "2026-12-02T08:12+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-00fd81e28f",
+      "source": "뽐뿌",
+      "title": "[지마켓] 도루코 베이직 5중날 (핸들1 + 면도날7)",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753311",
+      "published": "2026-12-02T08:03+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "pp-e47e612803",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 인테리어 컬러 3구 멀티탭 (6,760원/무료배송)",
+      "shop": "오늘의집",
+      "price": "6,760원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753310",
+      "published": "2026-12-02T08:01+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
+    {
+      "id": "gn-df61259c9d",
+      "source": "뉴스",
+      "title": "스퀘어 에닉스, PS·닌텐도 스토어 연말 할인 행사 돌입",
+      "shop": "게임메카",
+      "price": "",
+      "category": "닌텐도 스위치 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBITlotRWFoT1VzVFdSdzVmNVQwS3F6RnlaOWVab2pEZWZBbnhWVjI3YzNzd3loblI1THo4QTJJZG9VZjNRRWZwRlJzT3NuUklZc2ZzZlZJMGLSAVtBVV95cUxNRjB5SW45dFFsRVM3YnBWS0w3dGRVUlp4S09Obl9Ma1JBQ3pFU204bUhDclBEUDlaYTlKNkhEWjhlYW5ucGxWVUNETWZPXzZkRTRNUWlXand5Q0pB?oc=5",
+      "published": "2026-12-02T05:56+09:00",
+      "collected": "2026-12-02T09:28+09:00"
+    },
     {
       "id": "pp-dff2e04ed6",
       "source": "뽐뿌",
@@ -18,7 +210,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753159",
-      "published": "2026-12-01T17:30+09:00"
+      "published": "2026-12-01T17:30+09:00",
+      "collected": "2026-12-01T17:30+09:00"
     },
     {
       "id": "pp-cc7131af9b",
@@ -29,7 +222,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753158",
-      "published": "2026-12-01T17:26+09:00"
+      "published": "2026-12-01T17:26+09:00",
+      "collected": "2026-12-01T17:26+09:00"
     },
     {
       "id": "pp-41f7046989",
@@ -40,7 +234,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753157",
-      "published": "2026-12-01T17:23+09:00"
+      "published": "2026-12-01T17:23+09:00",
+      "collected": "2026-12-01T17:23+09:00"
     },
     {
       "id": "pp-783f1c3ff9",
@@ -51,7 +246,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753156",
-      "published": "2026-12-01T17:23+09:00"
+      "published": "2026-12-01T17:23+09:00",
+      "collected": "2026-12-01T17:23+09:00"
     },
     {
       "id": "pp-096921ff5d",
@@ -62,7 +258,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753155",
-      "published": "2026-12-01T17:19+09:00"
+      "published": "2026-12-01T17:19+09:00",
+      "collected": "2026-12-01T17:19+09:00"
     },
     {
       "id": "pp-ef96ecb2a3",
@@ -73,7 +270,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753154",
-      "published": "2026-12-01T17:19+09:00"
+      "published": "2026-12-01T17:19+09:00",
+      "collected": "2026-12-01T17:19+09:00"
     },
     {
       "id": "pp-a120f7509a",
@@ -84,7 +282,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753153",
-      "published": "2026-12-01T17:13+09:00"
+      "published": "2026-12-01T17:13+09:00",
+      "collected": "2026-12-01T17:13+09:00"
     },
     {
       "id": "pp-d9a507e161",
@@ -95,7 +294,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753152",
-      "published": "2026-12-01T17:12+09:00"
+      "published": "2026-12-01T17:12+09:00",
+      "collected": "2026-12-01T17:12+09:00"
     },
     {
       "id": "pp-b8fed18a1c",
@@ -106,7 +306,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753151",
-      "published": "2026-12-01T17:11+09:00"
+      "published": "2026-12-01T17:11+09:00",
+      "collected": "2026-12-01T17:11+09:00"
     },
     {
       "id": "pp-7e0554f305",
@@ -117,7 +318,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753150",
-      "published": "2026-12-01T17:11+09:00"
+      "published": "2026-12-01T17:11+09:00",
+      "collected": "2026-12-01T17:11+09:00"
     },
     {
       "id": "pp-09e5387b1d",
@@ -128,7 +330,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753149",
-      "published": "2026-12-01T17:10+09:00"
+      "published": "2026-12-01T17:10+09:00",
+      "collected": "2026-12-01T17:10+09:00"
     },
     {
       "id": "pp-e5be55e2a5",
@@ -139,7 +342,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753148",
-      "published": "2026-12-01T17:10+09:00"
+      "published": "2026-12-01T17:10+09:00",
+      "collected": "2026-12-01T17:10+09:00"
     },
     {
       "id": "pp-4adee26be8",
@@ -150,7 +354,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753147",
-      "published": "2026-12-01T17:10+09:00"
+      "published": "2026-12-01T17:10+09:00",
+      "collected": "2026-12-01T17:10+09:00"
     },
     {
       "id": "pp-46db005fcb",
@@ -161,7 +366,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753146",
-      "published": "2026-12-01T17:09+09:00"
+      "published": "2026-12-01T17:09+09:00",
+      "collected": "2026-12-01T17:09+09:00"
     },
     {
       "id": "pp-6ec24914f8",
@@ -172,7 +378,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753145",
-      "published": "2026-12-01T17:07+09:00"
+      "published": "2026-12-01T17:07+09:00",
+      "collected": "2026-12-01T17:07+09:00"
     },
     {
       "id": "pp-8d0287a25a",
@@ -183,7 +390,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753123",
-      "published": "2026-12-01T16:04+09:00"
+      "published": "2026-12-01T16:04+09:00",
+      "collected": "2026-12-01T16:04+09:00"
     },
     {
       "id": "pp-3c54bb5b43",
@@ -194,7 +402,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753122",
-      "published": "2026-12-01T15:55+09:00"
+      "published": "2026-12-01T15:55+09:00",
+      "collected": "2026-12-01T15:55+09:00"
     },
     {
       "id": "pp-3ede00fc26",
@@ -205,7 +414,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753121",
-      "published": "2026-12-01T15:52+09:00"
+      "published": "2026-12-01T15:52+09:00",
+      "collected": "2026-12-01T15:52+09:00"
     },
     {
       "id": "pp-b77a82fa30",
@@ -216,7 +426,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753120",
-      "published": "2026-12-01T15:47+09:00"
+      "published": "2026-12-01T15:47+09:00",
+      "collected": "2026-12-01T15:47+09:00"
     },
     {
       "id": "pp-fe1e41c32c",
@@ -227,7 +438,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753119",
-      "published": "2026-12-01T15:43+09:00"
+      "published": "2026-12-01T15:43+09:00",
+      "collected": "2026-12-01T15:43+09:00"
     },
     {
       "id": "pp-b4bffb5b9e",
@@ -238,7 +450,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753118",
-      "published": "2026-12-01T15:32+09:00"
+      "published": "2026-12-01T15:32+09:00",
+      "collected": "2026-12-01T15:32+09:00"
     },
     {
       "id": "pp-aee69dff5b",
@@ -249,7 +462,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753117",
-      "published": "2026-12-01T15:32+09:00"
+      "published": "2026-12-01T15:32+09:00",
+      "collected": "2026-12-01T15:32+09:00"
     },
     {
       "id": "pp-3f9892fac4",
@@ -260,7 +474,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753116",
-      "published": "2026-12-01T15:26+09:00"
+      "published": "2026-12-01T15:26+09:00",
+      "collected": "2026-12-01T15:26+09:00"
     },
     {
       "id": "pp-61ab3180b0",
@@ -271,7 +486,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753115",
-      "published": "2026-12-01T15:20+09:00"
+      "published": "2026-12-01T15:20+09:00",
+      "collected": "2026-12-01T15:20+09:00"
     },
     {
       "id": "pp-357c95106f",
@@ -282,7 +498,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753114",
-      "published": "2026-12-01T15:18+09:00"
+      "published": "2026-12-01T15:18+09:00",
+      "collected": "2026-12-01T15:18+09:00"
     },
     {
       "id": "pp-709715c19c",
@@ -293,7 +510,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753113",
-      "published": "2026-12-01T15:16+09:00"
+      "published": "2026-12-01T15:16+09:00",
+      "collected": "2026-12-01T15:16+09:00"
     },
     {
       "id": "pp-7d2e54dcc8",
@@ -304,7 +522,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753112",
-      "published": "2026-12-01T15:11+09:00"
+      "published": "2026-12-01T15:11+09:00",
+      "collected": "2026-12-01T15:11+09:00"
     },
     {
       "id": "pp-5c7885122c",
@@ -315,7 +534,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753111",
-      "published": "2026-12-01T14:57+09:00"
+      "published": "2026-12-01T14:57+09:00",
+      "collected": "2026-12-01T14:57+09:00"
     },
     {
       "id": "pp-15528f7fd6",
@@ -326,7 +546,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753110",
-      "published": "2026-12-01T14:56+09:00"
+      "published": "2026-12-01T14:56+09:00",
+      "collected": "2026-12-01T14:56+09:00"
     },
     {
       "id": "pp-4d399da9fe",
@@ -337,7 +558,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753109",
-      "published": "2026-12-01T14:44+09:00"
+      "published": "2026-12-01T14:44+09:00",
+      "collected": "2026-12-01T14:44+09:00"
     },
     {
       "id": "pp-3741a33646",
@@ -348,7 +570,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753108",
-      "published": "2026-12-01T14:43+09:00"
+      "published": "2026-12-01T14:43+09:00",
+      "collected": "2026-12-01T14:43+09:00"
     },
     {
       "id": "pp-806b97ce0b",
@@ -359,7 +582,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753107",
-      "published": "2026-12-01T14:34+09:00"
+      "published": "2026-12-01T14:34+09:00",
+      "collected": "2026-12-01T14:34+09:00"
     },
     {
       "id": "pp-5819bb7459",
@@ -370,7 +594,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753106",
-      "published": "2026-12-01T14:29+09:00"
+      "published": "2026-12-01T14:29+09:00",
+      "collected": "2026-12-01T14:29+09:00"
     },
     {
       "id": "pp-47ed2215f4",
@@ -381,7 +606,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753105",
-      "published": "2026-12-01T14:27+09:00"
+      "published": "2026-12-01T14:27+09:00",
+      "collected": "2026-12-01T14:27+09:00"
     },
     {
       "id": "pp-f0c61e3a94",
@@ -392,7 +618,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753104",
-      "published": "2026-12-01T14:22+09:00"
+      "published": "2026-12-01T14:22+09:00",
+      "collected": "2026-12-01T14:22+09:00"
     },
     {
       "id": "pp-d2a97ffe1d",
@@ -403,7 +630,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753103",
-      "published": "2026-12-01T14:18+09:00"
+      "published": "2026-12-01T14:18+09:00",
+      "collected": "2026-12-01T14:18+09:00"
     },
     {
       "id": "pp-4824901bf2",
@@ -414,7 +642,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753102",
-      "published": "2026-12-01T14:18+09:00"
+      "published": "2026-12-01T14:18+09:00",
+      "collected": "2026-12-01T14:18+09:00"
     },
     {
       "id": "pp-5bc16e02ca",
@@ -425,7 +654,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753101",
-      "published": "2026-12-01T14:11+09:00"
+      "published": "2026-12-01T14:11+09:00",
+      "collected": "2026-12-01T14:11+09:00"
     },
     {
       "id": "pp-783406a525",
@@ -436,7 +666,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753100",
-      "published": "2026-12-01T14:08+09:00"
+      "published": "2026-12-01T14:08+09:00",
+      "collected": "2026-12-01T14:08+09:00"
     },
     {
       "id": "pp-6df8f988ab",
@@ -447,7 +678,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753099",
-      "published": "2026-12-01T14:05+09:00"
+      "published": "2026-12-01T14:05+09:00",
+      "collected": "2026-12-01T14:05+09:00"
     },
     {
       "id": "pp-577500ea43",
@@ -458,7 +690,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753098",
-      "published": "2026-12-01T14:04+09:00"
+      "published": "2026-12-01T14:04+09:00",
+      "collected": "2026-12-01T14:04+09:00"
     },
     {
       "id": "pp-304e30a696",
@@ -469,7 +702,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753097",
-      "published": "2026-12-01T14:02+09:00"
+      "published": "2026-12-01T14:02+09:00",
+      "collected": "2026-12-01T14:02+09:00"
     },
     {
       "id": "pp-ed62c1f2d0",
@@ -480,7 +714,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753096",
-      "published": "2026-12-01T14:00+09:00"
+      "published": "2026-12-01T14:00+09:00",
+      "collected": "2026-12-01T14:00+09:00"
     },
     {
       "id": "pp-744703bdb8",
@@ -491,7 +726,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753095",
-      "published": "2026-12-01T13:59+09:00"
+      "published": "2026-12-01T13:59+09:00",
+      "collected": "2026-12-01T13:59+09:00"
     },
     {
       "id": "pp-87907de400",
@@ -502,7 +738,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753094",
-      "published": "2026-12-01T13:46+09:00"
+      "published": "2026-12-01T13:46+09:00",
+      "collected": "2026-12-01T13:46+09:00"
     },
     {
       "id": "pp-52a9261a6e",
@@ -513,7 +750,8 @@
       "category": "",
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753093",
-      "published": "2026-12-01T13:32+09:00"
+      "published": "2026-12-01T13:32+09:00",
+      "collected": "2026-12-01T13:32+09:00"
     },
     {
       "id": "gn-1342fcd108",
@@ -524,18 +762,8 @@
       "category": "닌텐도 스위치 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeDFvbUtJSWhKZmhPLW4zUmNOTFFFdm12YlhBX1dmUGxNYWFfNmI0ZHNVVW5INVI1VlNuZlRXSy1kQTl1LWlNVjN6Q2hrQzdyS3pFeC1CZkp0bUdiSWFRRUQ4S3laMTdacjItX3hET2dmLS04RERwV3JNTDJZYWVzVkU1NkJ4TldvaUoxeFJNOVRDSTZKQi1qUG9MWVFwUXVVTEtIRld1SGtMcXZZQnNfcG1jQVFEeUNXdWZRbUpkbzBMQXN2ejQxZzlnSGtfaWphU24xOUhWcXNiSGZqS0Zsa2daUGllZGhpUDdyeXNoMnNpWkhLUTdtc3A3Sjh6U3JsU2o3Si14TjZFMU1GQUt0eUJoQnJfU3AwTUYwQThhVDZDUDhnX01FVXA2dlNUSU1zaHZuYS1FVkxWRm5CNlBMVnRFUFpWRWZTZkJjUg?oc=5",
-      "published": "2026-11-29T16:03+09:00"
-    },
-    {
-      "id": "gn-522435a80e",
-      "source": "뉴스",
-      "title": "gomu on X: \"Loviewer 나 여기서 기다려요!! #데못죽 #cos\"",
-      "shop": "Howl.Link",
-      "price": "",
-      "category": "COS",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhY1lZUlRxQ202aGpzUHlKUTI1MTZ0Rm1jM0NZMmxJeVA2NHEyV1Nyb00tOVd2UWN3ZEpF?oc=5",
-      "published": "2026-11-28T22:48+09:00"
+      "published": "2026-11-29T16:03+09:00",
+      "collected": "2026-11-29T16:03+09:00"
     },
     {
       "id": "gn-e9f50c91dc",
@@ -546,7 +774,8 @@
       "category": "닌텐도 스위치 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNVV92b2N4UnE0SEstbnJpbmU1LWtGNTNyd0VKTk13QjZNZWUwcWpqT0JRVkZzWVh1VXg1aTB3U241SmFUNjV6c19jZHR3eVFaWHV0MzhoUmk3VkVlYzBmaEpYeTlhdmRORjVDNnZwYlRDQkxfejRTb21tbERQVmhaejdBUU5iQ2dIUEFpM1RBcHFVSFViRkZ0ZFA3WVEtOUFIWVcxUkxDRGw1M0pnb0JoN2pEYUZhdExSU2d1ZzNhTGxRS1VRRnM5MU5jX195T2s1WjRROXZ4Mlp2RzhPUlZzZ09FcFBBdEc5RGlZUU82MFRoX1lYVF9KSmFRZ0F2amlKMndoQ0NGdy1aYnAzb3N1WmNDN2FYcmF4aUdWSmFlbWVTczJmTm8wVTQ1U091UF9qWEdXQklGMTFsUXlNR216MU82bUZwaEhpZjB2TVpyNllnX2pXZGpidEpqRUg3UTYteWExQ0F0bFFGYVl1NzRpSHY0YmFjS3dxbWZEaGtTb2xsVUN1XzFTWlZGVUw?oc=5",
-      "published": "2026-11-27T04:07+09:00"
+      "published": "2026-11-27T04:07+09:00",
+      "collected": "2026-11-27T04:07+09:00"
     },
     {
       "id": "gn-58c6503230",
@@ -557,18 +786,20 @@
       "category": "닌텐도 스위치 할인",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNNGJ6MEl3NW03dTBSVDZKZkR0cHpFazVTNExNRGRsMWpmaXcwUlhsME94cE1QajZ1YkhVXzFkcGFtdm91YjNjR18tUElpVC1sTFZrYkdfcEt3WVRXSDhGZUc3dGFINGdMQ3VsTzl1MkJBSGVuelcxcThibnFjS29PUlN2MS1RS1RBeVNDNzFRb2FIT0RfTnlHdFQ2OE5fZ0RRaEcwTmhxZnhCU1l3M2VQVnE3UlRTeWZSNUNDcW11azB3UzY0S1d3T3loTGp5OVJSLTJaT1dYSmpKNkVEU3A1VkJkVDZRWDFCYkQ3WGxjNU1PTXZpXzU3QklMcDBrenhJUWtZa25iWkl4WS1tUXVvMFhvTEx2YVpJQTJFc29XZmtWVzMyTmVSNWpMU0kwaVFnRWwteFZMeURVRDZxd1lTUmVOb1hGQ3pSaEE?oc=5",
-      "published": "2026-11-26T23:30+09:00"
+      "published": "2026-11-26T23:30+09:00",
+      "collected": "2026-11-26T23:30+09:00"
     },
     {
-      "id": "gn-7b947c1298",
+      "id": "gn-d28139e22c",
       "source": "뉴스",
-      "title": "ECB 지명자 Hernández de Cos, 스테이블코인보다 토큰화 예금 선호",
-      "shop": "FinanceFeeds",
+      "title": "경복대 대학일자리플러스센터, 남양주시 청년 COS 2급 과정 전원 합격",
+      "shop": "경기신문",
       "price": "",
-      "category": "COS",
+      "category": "COS -gomu",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MX1dzajB0dmZhRFgyT1E4TVc1dlZpV2gxWjZYaHIyUC02QVdDc3A5dzU5aFpUYlNKX2UtZWMtOG5nQ1ptSGQtYUw1YXVpUFFDYVBLRHl5dUc0TUVxejhfeVlfRmFxR1NUUnViMmRqT1dqTmRDdUJj?oc=5",
-      "published": "2026-11-25T19:37+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83NzM1WGUxNV83TkRacmxST3NYZEh0TEFVYnBTQ3U1cF9RMjFMWkd2ZmJ2OFlhdzRJeXVVRXBFN1hFck9zSGdQeVpzREMxUjdodzJRQnpGVmt3MFlQcXJNTU1B?oc=5",
+      "published": "2026-11-25T17:51+09:00",
+      "collected": "2026-12-02T09:28+09:00"
     },
     {
       "id": "gn-7e455342c0",
@@ -576,10 +807,11 @@
       "title": "COS, 향수 라인업 확대…고체 향수 첫선",
       "shop": "한국섬유신문",
       "price": "",
-      "category": "COS",
+      "category": "COS -gomu",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NNVJXYmU4alJMYTJPU0RVSnlPZE1CdjlaTzBLMUc0bm5HNGk3bFRWQ0NUbE1TdzFaSWJiaXdoQWgyQmRyeUs2ODdmeVlyN0M1R0l0OXoxRFVQMmQ0WGtvcVUtVmJoSWpR?oc=5",
-      "published": "2026-11-25T10:27+09:00"
+      "published": "2026-11-25T10:27+09:00",
+      "collected": "2026-12-02T09:28+09:00"
     }
   ]
 }
