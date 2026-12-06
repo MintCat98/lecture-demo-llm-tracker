@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:54+09:00",
+  "updated": "2026-12-06T09:52+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -9,6 +9,90 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-a7971514e1",
+      "source": "뽐뿌",
+      "title": "[11번가] 오리온 치즈크림 샌드 나 77g 10개(티멤8,280원/무료)",
+      "shop": "11번가",
+      "price": "티멤8,280원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754344",
+      "published": "2026-12-06T09:42+09:00",
+      "collected": "2026-12-06T09:52+09:00"
+    },
+    {
+      "id": "pp-a483fc4c86",
+      "source": "뽐뿌",
+      "title": "[지마켓]칸쵸10개(8250원/무료)",
+      "shop": "지마켓",
+      "price": "8250원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754343",
+      "published": "2026-12-06T09:41+09:00",
+      "collected": "2026-12-06T09:52+09:00"
+    },
+    {
+      "id": "pp-d08956f158",
+      "source": "뽐뿌",
+      "title": "[G마켓]클리어뷰 스프레이형 발수코팅제 300ml(9,900원/무배)",
+      "shop": "G마켓",
+      "price": "9,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754341",
+      "published": "2026-12-06T09:20+09:00",
+      "collected": "2026-12-06T09:52+09:00"
+    },
+    {
+      "id": "pp-e55039ea16",
+      "source": "뽐뿌",
+      "title": "[롯데온] 스타벅스 캡슐커피 90캡슐 5+4박스 골라담기 + 머그컵 증정 (47,740원/무료)",
+      "shop": "롯데온",
+      "price": "47,740원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754340",
+      "published": "2026-12-06T09:09+09:00",
+      "collected": "2026-12-06T09:52+09:00"
+    },
+    {
+      "id": "pp-2680c308da",
+      "source": "뽐뿌",
+      "title": "[롯데온] 바이오가이아 유산균 비타민D 10ml 4개 (103,380원/무배)",
+      "shop": "롯데온",
+      "price": "103,380원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754339",
+      "published": "2026-12-06T09:03+09:00",
+      "collected": "2026-12-06T09:52+09:00"
+    },
+    {
+      "id": "pp-ebfd4f3487",
+      "source": "뽐뿌",
+      "title": "[깨끗한나라몰] 촉앤감 프리미엄 와이드30m90롤(토스 40960/무배) 적립체감가 38462원",
+      "shop": "깨끗한나라몰",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754338",
+      "published": "2026-12-06T05:26+09:00",
+      "collected": "2026-12-06T09:52+09:00"
+    },
+    {
+      "id": "pp-536bb767c5",
+      "source": "뽐뿌",
+      "title": "[CJ온] 대상웰라이프 뉴케어 당플랜 클래식 인절미맛(200mlx16팩) (24,800원/무배)",
+      "shop": "CJ온",
+      "price": "24,800원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754337",
+      "published": "2026-12-06T04:19+09:00",
+      "collected": "2026-12-06T09:52+09:00"
+    },
     {
       "id": "pp-24273e0fbf",
       "source": "뽐뿌",
