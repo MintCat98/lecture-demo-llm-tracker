@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:29+09:00",
+  "updated": "2026-12-07T08:36+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -10,9 +10,81 @@
   "errors": [],
   "items": [
     {
+      "id": "pp-f60c613cfb",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 매일두유 고단백+고단백 검은콩 190ml 총 48팩(26,469원/무배)",
+      "shop": "오늘의집",
+      "price": "26,469원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754503",
+      "published": "2026-12-07T08:29+09:00",
+      "collected": "2026-12-07T08:36+09:00"
+    },
+    {
+      "id": "pp-2db06869fa",
+      "source": "뽐뿌",
+      "title": "[네이버] 꿀설기(기본,쑥,우유,호박,백설기) 낱개 포장 냉동 간식 떡, 10개 (5,400/4,000)",
+      "shop": "네이버",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754502",
+      "published": "2026-12-07T08:27+09:00",
+      "collected": "2026-12-07T08:36+09:00"
+    },
+    {
+      "id": "pp-886510e811",
+      "source": "뽐뿌",
+      "title": "[네이버] 동원 케바삭 후라이드 치킨 250g 5개 고추마요 순살치킨 (17,910원/무료)",
+      "shop": "네이버",
+      "price": "17,910원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754501",
+      "published": "2026-12-07T08:23+09:00",
+      "collected": "2026-12-07T08:36+09:00"
+    },
+    {
+      "id": "pp-0358c4aecd",
+      "source": "뽐뿌",
+      "title": "[G마켓] 껍질째먹는 꿀 세척사과 5kg (17,900원/무배)",
+      "shop": "G마켓",
+      "price": "17,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754500",
+      "published": "2026-12-07T08:07+09:00",
+      "collected": "2026-12-07T08:36+09:00"
+    },
+    {
+      "id": "pp-eeccbc749b",
+      "source": "뽐뿌",
+      "title": "[지마켓] 오뚜기 피자 이딸리아나 페퍼로니 3종 2판+2판 골라담기 (24,550원/무료)",
+      "shop": "지마켓",
+      "price": "24,550원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754499",
+      "published": "2026-12-07T08:00+09:00",
+      "collected": "2026-12-07T08:36+09:00"
+    },
+    {
+      "id": "pp-beff404a0c",
+      "source": "뽐뿌",
+      "title": "[종근당건강몰]락토핏 골드 390포 외 코어, 맥스, 아임비타(43,253원/무료)",
+      "shop": "종근당건강몰",
+      "price": "43,253원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754498",
+      "published": "2026-12-07T03:13+09:00",
+      "collected": "2026-12-07T08:36+09:00"
+    },
+    {
       "id": "pp-7e11edb417",
       "source": "뽐뿌",
-      "title": "[깨끗한나라몰][끌올] 역대가 촉앤감 프리미엄 와이드30m90롤(토스 38400/무배)",
+      "title": "[깨끗한나라몰][끌올] 역대가 촉앤감 프리미엄 와이드30m90롤(토스 38400/무배) 체감가 35674원",
       "shop": "깨끗한나라몰",
       "price": "",
       "category": "",
