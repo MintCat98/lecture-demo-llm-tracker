@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:52+09:00",
+  "updated": "2026-12-12T13:04+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,24 +7,223 @@
     "COS 할인",
     "COS -gomu"
   ],
-  "errors": [
-    {
-      "source": "뉴스: SPA 브랜드 할인",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
     {
-      "id": "gn-235148d9ab",
+      "id": "pp-f55c5e9fad",
+      "source": "뽐뿌",
+      "title": "[네이버] 롯데시네마 어벤져스 둠스데이 2D 전용 관람권 (네멤 9,290원/무료)",
+      "shop": "네이버",
+      "price": "네멤 9,290원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755992",
+      "published": "2026-12-12T12:35+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-d7495fccca",
+      "source": "뽐뿌",
+      "title": "[네이버] 오토모 슈퍼 소닉붐 스테이션 청소기 AVC-CL25KR (198,000원 / 무료배송)",
+      "shop": "네이버",
+      "price": "198,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755991",
+      "published": "2026-12-12T12:11+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-0a9478ba62",
+      "source": "뽐뿌",
+      "title": "[G마켓] 할리스 시그니처 페트 커피 골라담기 1+1 (23,940원/무료)",
+      "shop": "G마켓",
+      "price": "23,940원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755990",
+      "published": "2026-12-12T12:01+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-2d016a1010",
+      "source": "뽐뿌",
+      "title": "[지마켓] 하리보 드럼통 젤리 6종 골라담기+증정 (13,790원 / 무료배송)",
+      "shop": "지마켓",
+      "price": "13,790원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755989",
+      "published": "2026-12-12T12:00+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-cb42f1fff8",
+      "source": "뽐뿌",
+      "title": "로지텍코리아 공식 G560 LIGHTSYNC 2.1채널 PC스피커(88,000/무배)",
+      "shop": "",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755988",
+      "published": "2026-12-12T11:57+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-35163af115",
+      "source": "뽐뿌",
+      "title": "[29CM] 블랙야크 공용 클라이밍 스톤마스터 라이트 다운자켓 (카카오194,000원/무료)",
+      "shop": "29CM",
+      "price": "카카오194,000원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755987",
+      "published": "2026-12-12T11:56+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-f5c614450b",
+      "source": "뽐뿌",
+      "title": "[떠리몰] 밀크아트 대용량 플레인요거트 1 x  2개 (10,620원/무료)",
+      "shop": "떠리몰",
+      "price": "10,620원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755986",
+      "published": "2026-12-12T11:54+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-d96b7152e4",
+      "source": "뽐뿌",
+      "title": "[토스] 산파트리지오 유기농 엑스트라버진 올리브오일 500ml 2병 (15,830원/무료)",
+      "shop": "토스",
+      "price": "15,830원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755985",
+      "published": "2026-12-12T11:52+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-5263da57eb",
+      "source": "뽐뿌",
+      "title": "[W컨셉] 리드볼트 오딧 플랩 캐리어 20인치 (281,600원/무료배송)",
+      "shop": "W컨셉",
+      "price": "281,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755984",
+      "published": "2026-12-12T11:47+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-ec15c9b6ed",
+      "source": "뽐뿌",
+      "title": "[네이버] 스칸디나 세탁바구니 18L (1,280원/무배)",
+      "shop": "네이버",
+      "price": "1,280원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755983",
+      "published": "2026-12-12T11:40+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-7dc28fb9bc",
+      "source": "뽐뿌",
+      "title": "[11번가] 송병장 대용량 핫팩 150g 30개 (쿠폰가 11,900원/무료)",
+      "shop": "11번가",
+      "price": "쿠폰가 11,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755982",
+      "published": "2026-12-12T11:32+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-a6357e5dc3",
+      "source": "뽐뿌",
+      "title": "[네이버] 도국 우거지 감자탕 1kg x 3팩 (14,880원/무료)",
+      "shop": "네이버",
+      "price": "14,880원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755981",
+      "published": "2026-12-12T11:30+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-e7038f1ff0",
+      "source": "뽐뿌",
+      "title": "[롯데온] 타미힐피거 병행수입 맨투맨 1+1 (33,400원/무배)",
+      "shop": "롯데온",
+      "price": "33,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755980",
+      "published": "2026-12-12T11:28+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-d7c3761c01",
+      "source": "뽐뿌",
+      "title": "[네이버] 삼성 비스포크 AI 냉장고 4도어 1등급 RM70F90M1ZD (2,023,200원/무료)",
+      "shop": "네이버",
+      "price": "2,023,200원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755979",
+      "published": "2026-12-12T11:13+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "pp-27f6fa0e68",
+      "source": "뽐뿌",
+      "title": "[떠리몰] 라이프밀 식물성 단백질바 초코/그레인 10개 1박스 (6,990원/무배)",
+      "shop": "떠리몰",
+      "price": "6,990원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755978",
+      "published": "2026-12-12T11:10+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "gn-fc6e3c1a7f",
+      "source": "뉴스",
+      "title": "컴투스홀딩스, '가이더스 제로' 닌텐도 스위치 버전 출시…2주간 20% 할인",
+      "shop": "IT타임스",
+      "price": "",
+      "category": "닌텐도 스위치 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53dFBXNXE0R1htVzhlSVVPMm51VVFQSktwX1cwcHoybVFBSm9oSHplZEF6M0FMYldLNnV6RE1rSFBWUEJTek92SnlzaUpWT005MkQ3Vnl0YlItTmFocDF6aXBTNTdUa0ZB?oc=5",
+      "published": "2026-12-12T11:08+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "gn-764e3bb9a8",
+      "source": "뉴스",
+      "title": "가수 마크 리(Mark Lee), COS(코스) 겨울 컬렉션으로 완성한 ‘모던 클래식’ 공항패션",
+      "shop": "뉴스에이",
+      "price": "",
+      "category": "COS -gomu",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yWDYtWWV3UUpTaVlKMDR2RVdzTWJ3Z1hYeFZ6YllSNGVLS0syVC1yUERwd1E0eUswekhqc2YtN2dRWUw1NkxxVkxyeDRvN1RGZ3Iyc1FTV3hsTm1nUmRkdnlGdTNxV2pUMEE?oc=5",
+      "published": "2026-12-12T05:20+09:00",
+      "collected": "2026-12-12T13:04+09:00"
+    },
+    {
+      "id": "gn-4f26818345",
       "source": "뉴스",
       "title": "컴투스홀딩스, 액션 로그라이크 ‘가이더스 제로’ 닌텐도 스위치 출시",
       "shop": "월드투데이",
       "price": "",
       "category": "닌텐도 스위치 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05aU5DTENRcU5UWHJuaWR0aWNpYXZ0WUdNcWhfa2FqcWNmSUc4SnE3X0Nnb0dUQkhpZTJ5YXVsRGtFekZ5dG13M3BuV3VwelEyX1ZSUzhYNnVGc2JINHlxWFdGcmt4S3hJeFNlUDF3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsQU5KVUZNN3ZEblEtbFpUTzZoZXB6TjhDZWJYdUs5cEE2cG5sSnJQdmdxbjNkeVptVE80U3VLNWIyaWhJY0lDWW1FVmZrSUNZM0tzY2pYVDFvZEhpUnVLTFVJaXUwb1NXaERCRFNpYw?oc=5",
       "published": "2026-12-11T19:43+09:00",
-      "collected": "2026-12-11T19:52+09:00"
+      "collected": "2026-12-12T13:04+09:00"
     },
     {
       "id": "pp-8170ca9b82",
@@ -219,16 +418,16 @@
       "collected": "2026-12-11T19:52+09:00"
     },
     {
-      "id": "gn-181ac0f710",
+      "id": "gn-e47dfcd884",
       "source": "뉴스",
-      "title": "컴투스홀딩스 ‘가이더스 제로’ 스위치 버전 출시…2주간 20% 할인",
-      "shop": "뉴스퀘스트",
+      "title": "'가이더스 제로', 닌텐도 스위치로도 나왔다…2주간 20% 할인",
+      "shop": "디스이즈게임",
       "price": "",
       "category": "닌텐도 스위치 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DTlc4TDN5MnNZc09fV1o2NUI3dktRRmg3b185emlKamd2TzFhOFM0SXZzX0dwYnJMdkpzSFhQbWlaSmtMYWp6VUxxU2JKazlJajVDb1hQU1RubHlnZ21wSDU4SEtJN0Zfc3VITE9ndw?oc=5",
-      "published": "2026-12-11T10:10+09:00",
-      "collected": "2026-12-11T19:52+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0NWNrUDBZeDdOcTJDYjlKTHB6c213OVBzTEpEZld3UzdOc25iV2ttQk9qV25DQjB2OF8zM3ZvMTRNN2prN0xYc2F0anh3Wjl2MWQyNw?oc=5",
+      "published": "2026-12-11T10:16+09:00",
+      "collected": "2026-12-12T13:04+09:00"
     },
     {
       "id": "gn-1e2906fadd",
@@ -241,6 +440,18 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XVk5BcGU4QmJLR3pQSmI5U2F1YlhJX3pQMW56Q0F6SWJyRlNaLW5NMktGdjEwbEE5QVA3LU5fNFhTc3ZRR2lycTFGN254TnlvZUwySmVyZzZ6LXdNdk5CVkx5cm83QQ?oc=5",
       "published": "2026-12-11T09:11+09:00",
       "collected": "2026-12-11T19:52+09:00"
+    },
+    {
+      "id": "gn-1e618baf7b",
+      "source": "뉴스",
+      "title": "마리오아울렛, 연말 쇼핑 축제 'MARIO HOLIDAY MARKET’",
+      "shop": "한국섬유신문",
+      "price": "",
+      "category": "SPA 브랜드 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xQ0hQc2tGSHg3UkJYVnR1WW5oQVNlRkNnWTdKYllZWW1lVDRxZ3lvdGp0T3hRWVhQSXpVUTQxbEVRQW41WkU5c0c5U21ONDd5MkpzcEt5OHF3ZTB1aVZNMG5neWR2UTg4?oc=5",
+      "published": "2026-12-11T09:00+09:00",
+      "collected": "2026-12-12T13:04+09:00"
     },
     {
       "id": "pp-581bee3d7c",
@@ -3663,162 +3874,6 @@
       "collected": "2026-12-02T09:28+09:00"
     },
     {
-      "id": "pp-78ec742e83",
-      "source": "뽐뿌",
-      "title": "[11번가] 칼슘 마그네슘 아연 비타민 영양제 6개월분 (11,900원/무료)",
-      "shop": "11번가",
-      "price": "11,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753322",
-      "published": "2026-12-02T09:12+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-9ff6479338",
-      "source": "뽐뿌",
-      "title": "[올리브영] 메디힐 마데카소사이드 더마세럼 총 110ml 오특 (19,900원/유배)",
-      "shop": "올리브영",
-      "price": "19,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753321",
-      "published": "2026-12-02T09:04+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-2a081dd913",
-      "source": "뽐뿌",
-      "title": "[무신사] 마리떼 키즈 클래식 로고 넥워머 (19,690원/무료)",
-      "shop": "무신사",
-      "price": "19,690원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753320",
-      "published": "2026-12-02T09:02+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-1d5c621bc2",
-      "source": "뽐뿌",
-      "title": "[롯데온] 메가커피 핫 아메리카노 등 금액권 할인 (1,360원~/무료)",
-      "shop": "롯데온",
-      "price": "1,360원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753319",
-      "published": "2026-12-02T09:01+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-e24d5080f0",
-      "source": "뽐뿌",
-      "title": "[카카오톡딜] 마이핫 핫팩 40개(12,500원/무료배송)",
-      "shop": "카카오톡딜",
-      "price": "12,500원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753318",
-      "published": "2026-12-02T08:55+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-3cea15affd",
-      "source": "뽐뿌",
-      "title": "[G마켓] 다이슨 V8 플러피 무선 청소기(267,910원/무료)",
-      "shop": "G마켓",
-      "price": "267,910원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753317",
-      "published": "2026-12-02T08:52+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-e537b611cd",
-      "source": "뽐뿌",
-      "title": "[G마켓] 저온압착 더진한 참기름 350ml+350ml (11,940원/무배)",
-      "shop": "G마켓",
-      "price": "11,940원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753316",
-      "published": "2026-12-02T08:52+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-324b351cf1",
-      "source": "뽐뿌",
-      "title": "[이랜드몰] ADIDAS ULTRABOOST 5X JH9044 올블랙  (113,400원/무료)",
-      "shop": "이랜드몰",
-      "price": "113,400원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753315",
-      "published": "2026-12-02T08:48+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-21ef2f8fdf",
-      "source": "뽐뿌",
-      "title": "[지마켓] (12월신상) 주방용품/조리도구 외 (3,370원~/2개이상무료)",
-      "shop": "지마켓",
-      "price": "3,370원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753314",
-      "published": "2026-12-02T08:19+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-ebdf9c8bd6",
-      "source": "뽐뿌",
-      "title": "[GSSHOP]온더바디 발을 씻자 510ml 2개+리필형 500ml 2개(16,610원/무료)",
-      "shop": "GSSHOP",
-      "price": "16,610원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753313",
-      "published": "2026-12-02T08:17+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-bf8b6c84fb",
-      "source": "뽐뿌",
-      "title": "[ssg] [기획세트] 제로&클리어 900ml*2(바이칸 청소솔 인팩) 14,900원/3,000원",
-      "shop": "ssg",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753312",
-      "published": "2026-12-02T08:12+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-00fd81e28f",
-      "source": "뽐뿌",
-      "title": "[지마켓] 도루코 베이직 5중날 (핸들1 + 면도날7)",
-      "shop": "지마켓",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753311",
-      "published": "2026-12-02T08:03+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-e47e612803",
-      "source": "뽐뿌",
-      "title": "[오늘의집] 인테리어 컬러 3구 멀티탭 (6,760원/무료배송)",
-      "shop": "오늘의집",
-      "price": "6,760원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753310",
-      "published": "2026-12-02T08:01+09:00",
-      "collected": "2026-12-02T09:28+09:00"
-    },
-    {
       "id": "gn-df61259c9d",
       "source": "뉴스",
       "title": "스퀘어 에닉스, PS·닌텐도 스토어 연말 할인 행사 돌입",
@@ -3829,30 +3884,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBITlotRWFoT1VzVFdSdzVmNVQwS3F6RnlaOWVab2pEZWZBbnhWVjI3YzNzd3loblI1THo4QTJJZG9VZjNRRWZwRlJzT3NuUklZc2ZzZlZJMGLSAVtBVV95cUxNRjB5SW45dFFsRVM3YnBWS0w3dGRVUlp4S09Obl9Ma1JBQ3pFU204bUhDclBEUDlaYTlKNkhEWjhlYW5ucGxWVUNETWZPXzZkRTRNUWlXand5Q0pB?oc=5",
       "published": "2026-12-02T05:56+09:00",
       "collected": "2026-12-02T09:28+09:00"
-    },
-    {
-      "id": "pp-dff2e04ed6",
-      "source": "뽐뿌",
-      "title": "[네이버] 오다닭 오븐 순살 닭다리살 구이 6종 10+10+10팩 총30팩 스팀 스테이크 (56,900원/무료)",
-      "shop": "네이버",
-      "price": "56,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753159",
-      "published": "2026-12-01T17:30+09:00",
-      "collected": "2026-12-01T17:30+09:00"
-    },
-    {
-      "id": "pp-cc7131af9b",
-      "source": "뽐뿌",
-      "title": "[롯데온] 낫소 어그 털슬리퍼 (9,890원/무료)",
-      "shop": "롯데온",
-      "price": "9,890원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=753158",
-      "published": "2026-12-01T17:26+09:00",
-      "collected": "2026-12-01T17:26+09:00"
     },
     {
       "id": "gn-1342fcd108",
