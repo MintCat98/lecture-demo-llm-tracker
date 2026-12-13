@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:08+09:00",
+  "updated": "2026-12-14T08:53+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,7 +7,12 @@
     "COS 할인",
     "COS -gomu"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
     {
       "id": "pp-0c8f7ef168",
@@ -370,16 +375,16 @@
       "collected": "2026-12-13T04:29+09:00"
     },
     {
-      "id": "gn-3f5c7baaa2",
+      "id": "gn-f21e51a28b",
       "source": "뉴스",
       "title": "컴투스홀딩스, ‘가이더스 제로’ 닌텐도 스위치 출시…'20% 할인 이벤트'",
       "shop": "비즈월드",
       "price": "",
       "category": "닌텐도 스위치 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUOWdTblpmOGxtcnFhV2dvLS0yWnMxaFdpWk9lX3NtOEQ2czhKNl9vTFRtWWIyd3UxZC1MZEYxQUZDd3pZaFNWd0tYT3NDTm5yemN2eXg0a3kwc3ZpbG9ZYmZMcEVlNk1WQXpz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fYnNHV1Y2U0lRQ3Jsc2NHemxVR0RlTTlYMUtjajIyNWxSYnZfWmlPZkNQRmowdUJlNVlHWmMxd202bndDcmZuZTdQWG1RSHJIeWZfNVZ3ZXVaV2xNTjZpLVVSdTJXRGhaZHc?oc=5",
       "published": "2026-12-12T14:01+09:00",
-      "collected": "2026-12-13T17:08+09:00"
+      "collected": "2026-12-14T08:53+09:00"
     },
     {
       "id": "pp-f55c5e9fad",
