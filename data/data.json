@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:50+09:00",
+  "updated": "2026-12-15T20:00+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,8 +7,25 @@
     "COS 할인",
     "COS -gomu"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-3baaa815d8",
+      "source": "뉴스",
+      "title": "AI 에이전트 성과, 매출·손익으로 따진다…인포뱅크, 굿닥 창업자 영입",
+      "shop": "디지털데일리",
+      "price": "",
+      "category": "COS -gomu",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUUp4NEJnb1lHSmtaM0xUX3RaMXE2a0xqM3gyQ2ZsM2h0RFZrWlY3bXl1YkhJNUotUVVyOHJNUnZmblBYREpwSml1ZjZiNlQ3TmdnUGtsRW5ubEVxZnhBX2t1WWQ?oc=5",
+      "published": "2026-12-15T10:37+09:00",
+      "collected": "2026-12-15T20:00+09:00"
+    },
     {
       "id": "pp-1c3f56805b",
       "source": "뽐뿌",
