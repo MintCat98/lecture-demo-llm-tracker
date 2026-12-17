@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:59+09:00",
+  "updated": "2026-12-17T12:09+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,8 +7,25 @@
     "COS 할인",
     "COS -gomu"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-3c79732b66",
+      "source": "뉴스",
+      "title": "무신사, 유즈드 페스티벌 개최…9개 브랜드 재고 최대 90% 할인",
+      "shop": "핀포인트뉴스",
+      "price": "",
+      "category": "SPA 브랜드 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSUlVvNTBkNElHYk0tWFNXdmczMEhReHctbl9Edkt0TGVpX2dQZ3Q3dHl5NlZ3enBsQTlXRVFQVDhNZ0pacFYzVGpJNjV4SFF2NXp1d3hzM05XSlM3aWRod29sOXNMbklwOUNYS0Y2ZHdXSUXSAXdBVV95cUxQellmMXNMMnUzVHhyUTMwN2l4aWV2VFFLNURicFN0S1RXZ3FBSTduTnhPRHBRdF9lbTd5a1VZTk5ILUFLR1BNX2YxRDNJa2d3V1N6U21yWlhQckh1V1JGQjRGbWRCUVVpb1dkNzBwX2RJcVhvV0V4NA?oc=5",
+      "published": "2026-12-17T08:01+09:00",
+      "collected": "2026-12-17T12:09+09:00"
+    },
     {
       "id": "pp-e11738f12e",
       "source": "뽐뿌",
@@ -322,16 +339,16 @@
       "collected": "2026-12-17T00:54+09:00"
     },
     {
-      "id": "gn-713781adc4",
+      "id": "gn-f7171dfa83",
       "source": "뉴스",
       "title": "CFK 스팀·닌텐도 스위치 겨울 할인 프로모션 진행, 최대 80% 할인",
       "shop": "게임포커스",
       "price": "",
       "category": "닌텐도 스위치 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCOHh3OEE2Ui1uTXFqajMtX3pLdl82cGd6N2NhWlB5dGRvNnE3bkJ2aG1YMmJHcmRWZm1lWjhySjB0djMyMjc5a3l0QUhNaWNYYkxvTjZyVGpKaUJuT0p2OE93?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zN29Kc1hFN2YyRy04OHFkbVFoNm9xNGM1YmxiemZFX0QyRUV2MmFTbHFqNjczcGY5VTYyb1JXYVhXdlVjWG4tMFVlajVKQzNHTG1uZ3V1a2VHOFZMZ3NyMw?oc=5",
       "published": "2026-12-16T14:17+09:00",
-      "collected": "2026-12-17T00:54+09:00"
+      "collected": "2026-12-17T12:09+09:00"
     },
     {
       "id": "pp-279be794b4",
@@ -514,16 +531,16 @@
       "collected": "2026-12-16T13:59+09:00"
     },
     {
-      "id": "gn-e1eca9054e",
+      "id": "gn-53053fac6f",
       "source": "뉴스",
       "title": "CFK, 스팀·닌텐도 스위치 대상 겨울 할인 프로모션 진행",
       "shop": "게임어바웃",
       "price": "",
       "category": "닌텐도 스위치 할인",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yR0ZBUlU0V3FDVjRKSEpUWWNPdUt0Vk9kTU9qWjJ4RV9TNm1LLUg2OXR4VHZfMDNIZlg1Yy1aY0s5TjFZcWRnTzlENm1INE1ld3BmT2dGRGhvanpjTnZrRTFKdHZnNlpScWgxbQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vVXhmZzFBUlRVT2tfSWpBWU1EajRQUjJ0bDdpaXQ5VktsVDdfOGxBOVh6dXlFaU42TnM4T2dscXdhQ1R2VEdaSFJZVFJ2MEZnZWotRDFGbWhmSlJtbmV6NGhtZ3Azb1RvVHZN0gFvQVVfeXFMUGFwYWY1T3ltMGprSXFwYmV2RFB1MXhFdG9PckJrMk92MXRyXzJLRFRWbDV0VnVfNUtYTGYyanZxdzlwV2dDNjdLZlNQRDdPQjZNWElxVVJHejRac2RVQU9OT284bi0tNy1nREdjYWNB?oc=5",
       "published": "2026-12-16T11:00+09:00",
-      "collected": "2026-12-17T00:54+09:00"
+      "collected": "2026-12-17T12:09+09:00"
     },
     {
       "id": "gn-b7554f6286",
