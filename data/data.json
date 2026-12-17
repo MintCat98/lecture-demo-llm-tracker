@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:43+09:00",
+  "updated": "2026-12-18T08:55+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -9,6 +9,54 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-deea6ebd0a",
+      "source": "뽐뿌",
+      "title": "토스",
+      "shop": "",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757345",
+      "published": "2026-12-18T08:31+09:00",
+      "collected": "2026-12-18T08:55+09:00"
+    },
+    {
+      "id": "pp-48fca9fc9d",
+      "source": "뽐뿌",
+      "title": "[지마켓] 뚜레쥬르 홀리데이 스트로베리 퀸 28,880원 (24%)",
+      "shop": "지마켓",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757344",
+      "published": "2026-12-18T08:25+09:00",
+      "collected": "2026-12-18T08:55+09:00"
+    },
+    {
+      "id": "pp-e4dc9a2526",
+      "source": "뽐뿌",
+      "title": "[지마켓] 롯데 PTC 저소음 이동식 온풍기 EH-2500 (68,400원/무료)",
+      "shop": "지마켓",
+      "price": "68,400원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757343",
+      "published": "2026-12-18T08:24+09:00",
+      "collected": "2026-12-18T08:55+09:00"
+    },
+    {
+      "id": "pp-0e945bd29b",
+      "source": "뽐뿌",
+      "title": "[종근당건강몰]락토핏 코어 360일분+30포 외 아임비타 이뮨샷 모니모링크(39,548원/무료)",
+      "shop": "종근당건강몰",
+      "price": "39,548원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757341",
+      "published": "2026-12-18T06:43+09:00",
+      "collected": "2026-12-18T08:55+09:00"
+    },
     {
       "id": "pp-404c0561ba",
       "source": "뽐뿌",
@@ -3859,54 +3907,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754415",
       "published": "2026-12-06T16:42+09:00",
-      "collected": "2026-12-06T17:42+09:00"
-    },
-    {
-      "id": "pp-89b0281096",
-      "source": "뽐뿌",
-      "title": "[카카오] 인생순대 찰순대, 떙초순대 400g (2,000/유료)",
-      "shop": "카카오",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754414",
-      "published": "2026-12-06T16:25+09:00",
-      "collected": "2026-12-06T17:42+09:00"
-    },
-    {
-      "id": "pp-31dbe20393",
-      "source": "뽐뿌",
-      "title": "[네이버] 네이버멤버십_ 퍼실 세제, 화산송이 클렌징폼 (다양/무료)",
-      "shop": "네이버",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754413",
-      "published": "2026-12-06T16:20+09:00",
-      "collected": "2026-12-06T17:42+09:00"
-    },
-    {
-      "id": "pp-33288d4be7",
-      "source": "뽐뿌",
-      "title": "[지마켓] 콘초 초코가나슈 66g 18봉 (15,680원/무료)",
-      "shop": "지마켓",
-      "price": "15,680원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754412",
-      "published": "2026-12-06T16:17+09:00",
-      "collected": "2026-12-06T17:42+09:00"
-    },
-    {
-      "id": "pp-7e7db4c9cd",
-      "source": "뽐뿌",
-      "title": "[롯데온] 두메산골 냉장 닭가슴살 1kg*5개 총 5kg (24,900원/무료)",
-      "shop": "롯데온",
-      "price": "24,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754411",
-      "published": "2026-12-06T16:09+09:00",
       "collected": "2026-12-06T17:42+09:00"
     },
     {
