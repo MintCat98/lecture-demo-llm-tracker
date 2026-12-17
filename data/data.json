@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:26+09:00",
+  "updated": "2026-12-18T05:43+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -9,6 +9,18 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-404c0561ba",
+      "source": "뽐뿌",
+      "title": "[스팀] Train Simulator Classic DLC 외 (무료/무료)",
+      "shop": "스팀",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757340",
+      "published": "2026-12-18T04:33+09:00",
+      "collected": "2026-12-18T05:43+09:00"
+    },
     {
       "id": "pp-b916cbd590",
       "source": "뽐뿌",
@@ -3895,18 +3907,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754411",
       "published": "2026-12-06T16:09+09:00",
-      "collected": "2026-12-06T17:42+09:00"
-    },
-    {
-      "id": "pp-605b90728d",
-      "source": "뽐뿌",
-      "title": "[롯데온] 블랙야크 패턴 플리스 자켓 (38,760/무료)",
-      "shop": "롯데온",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754410",
-      "published": "2026-12-06T16:06+09:00",
       "collected": "2026-12-06T17:42+09:00"
     },
     {
