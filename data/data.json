@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:49+09:00",
+  "updated": "2026-12-19T05:51+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -9,6 +9,18 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-960d3ec20d",
+      "source": "뽐뿌",
+      "title": "[스팀] Vampire Party 외 (무료/무료)",
+      "shop": "스팀",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757550",
+      "published": "2026-12-19T02:01+09:00",
+      "collected": "2026-12-19T05:51+09:00"
+    },
     {
       "id": "pp-bbb85eeb34",
       "source": "뽐뿌",
@@ -3919,18 +3931,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754572",
       "published": "2026-12-07T12:35+09:00",
-      "collected": "2026-12-07T13:34+09:00"
-    },
-    {
-      "id": "pp-3364fa2aed",
-      "source": "뽐뿌",
-      "title": "[당진팜] 당진 해나루쌀 삼광미 특등급 10kg (28,880원/무료배송) 20kg (52,280원/무료배송)",
-      "shop": "당진팜",
-      "price": "28,880원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754571",
-      "published": "2026-12-07T12:34+09:00",
       "collected": "2026-12-07T13:34+09:00"
     },
     {
