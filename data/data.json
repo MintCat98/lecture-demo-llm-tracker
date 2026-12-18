@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:51+09:00",
+  "updated": "2026-12-19T08:56+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -9,6 +9,30 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-abe8a0850b",
+      "source": "뽐뿌",
+      "title": "[댄블] 에어워크 스포츠 선글라스 (17,960원/무료)",
+      "shop": "댄블",
+      "price": "17,960원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757552",
+      "published": "2026-12-19T08:54+09:00",
+      "collected": "2026-12-19T08:56+09:00"
+    },
+    {
+      "id": "pp-730ad06252",
+      "source": "뽐뿌",
+      "title": "[오늘의집] 쿤달 네이처 샴푸 500ml 2개 (11,900원/무료)",
+      "shop": "오늘의집",
+      "price": "11,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757551",
+      "published": "2026-12-19T08:18+09:00",
+      "collected": "2026-12-19T08:56+09:00"
+    },
     {
       "id": "pp-960d3ec20d",
       "source": "뽐뿌",
@@ -3907,30 +3931,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754574",
       "published": "2026-12-07T12:39+09:00",
-      "collected": "2026-12-07T13:34+09:00"
-    },
-    {
-      "id": "pp-6267ccb38c",
-      "source": "뽐뿌",
-      "title": "[롯데온] 유혜광 수제통등심돈까스 16장 8팩 (21,950원/무료)",
-      "shop": "롯데온",
-      "price": "21,950원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754573",
-      "published": "2026-12-07T12:35+09:00",
-      "collected": "2026-12-07T13:34+09:00"
-    },
-    {
-      "id": "pp-915d132cee",
-      "source": "뽐뿌",
-      "title": "[롯데온] 바르온 갈비탕 600g x 5팩 (17,900원/무료)",
-      "shop": "롯데온",
-      "price": "17,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754572",
-      "published": "2026-12-07T12:35+09:00",
       "collected": "2026-12-07T13:34+09:00"
     },
     {
