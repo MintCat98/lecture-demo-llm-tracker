@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:37+09:00",
+  "updated": "2026-12-20T04:21+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -9,6 +9,30 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-6658e6bf84",
+      "source": "뽐뿌",
+      "title": "[네이버] 북앤라이프 도서문화상품권 5만원권 (46,350원/무료)",
+      "shop": "네이버",
+      "price": "46,350원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757675",
+      "published": "2026-12-20T03:47+09:00",
+      "collected": "2026-12-20T04:21+09:00"
+    },
+    {
+      "id": "pp-d5ae390236",
+      "source": "뽐뿌",
+      "title": "[옥션] 메가커피 아이스아메리카노 20% 할인 외 (1,600원 등/무료)",
+      "shop": "옥션",
+      "price": "1,600원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757674",
+      "published": "2026-12-20T01:08+09:00",
+      "collected": "2026-12-20T04:21+09:00"
+    },
     {
       "id": "pp-04aa8eaec2",
       "source": "뽐뿌",
@@ -3835,30 +3859,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755045",
       "published": "2026-12-09T00:29+09:00",
-      "collected": "2026-12-09T01:31+09:00"
-    },
-    {
-      "id": "pp-f890450164",
-      "source": "뽐뿌",
-      "title": "[톡딜] 크리스마스 스노우볼 조명, 오르골, 머그컵 13종 (7,900원~/무배)",
-      "shop": "톡딜",
-      "price": "7,900원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755044",
-      "published": "2026-12-09T00:28+09:00",
-      "collected": "2026-12-09T01:31+09:00"
-    },
-    {
-      "id": "pp-92b5747077",
-      "source": "뽐뿌",
-      "title": "[하림몰]치킨너겟2 1kg 3개 총 3kg 외(23,775원/무료)",
-      "shop": "하림몰",
-      "price": "23,775원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755043",
-      "published": "2026-12-09T00:26+09:00",
       "collected": "2026-12-09T01:31+09:00"
     },
     {
