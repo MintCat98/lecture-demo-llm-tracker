@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:39+09:00",
+  "updated": "2026-12-21T08:55+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -10,10 +10,58 @@
   "errors": [],
   "items": [
     {
+      "id": "pp-e70c71e7b8",
+      "source": "뽐뿌",
+      "title": "[종근당건강몰]아임비타 멀티비타민 이뮨샷 52병 모니모링크(53,196원/무료)",
+      "shop": "종근당건강몰",
+      "price": "53,196원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757839",
+      "published": "2026-12-21T08:13+09:00",
+      "collected": "2026-12-21T08:55+09:00"
+    },
+    {
+      "id": "pp-54d7e44f07",
+      "source": "뽐뿌",
+      "title": "[토스] 파리생제르맹 남성 시그니쳐 드로즈 팬티 10종 + 파우치 세트, 100, 1세트(29665/무료)",
+      "shop": "토스",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757838",
+      "published": "2026-12-21T08:04+09:00",
+      "collected": "2026-12-21T08:55+09:00"
+    },
+    {
+      "id": "pp-a38961ea74",
+      "source": "뽐뿌",
+      "title": "[T딜] 코트니 입오버 6팩 총 24p (14,900원/무배)",
+      "shop": "T딜",
+      "price": "14,900원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757837",
+      "published": "2026-12-21T07:45+09:00",
+      "collected": "2026-12-21T08:55+09:00"
+    },
+    {
+      "id": "pp-dd512c7eaa",
+      "source": "뽐뿌",
+      "title": "[지마켓]양계장사람들 난각번호 2번 파손보장 계란 60구 (유정란/특대란) (16,880원/무료)",
+      "shop": "지마켓",
+      "price": "16,880원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757836",
+      "published": "2026-12-21T07:02+09:00",
+      "collected": "2026-12-21T08:55+09:00"
+    },
+    {
       "id": "pp-0001514f46",
       "source": "뽐뿌",
-      "title": "제주 서귀포 고당도 노지 조생감귤 4.5kg 중대과 (10,700원 / 무배)",
-      "shop": "",
+      "title": "[카카오] 제주 서귀포 고당도 노지 조생감귤 4.5kg 중대과 (10,700원 / 무배)",
+      "shop": "카카오",
       "price": "10,700원",
       "category": "",
       "summary": "",
@@ -3799,54 +3847,6 @@
       "summary": "",
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755670",
       "published": "2026-12-11T01:14+09:00",
-      "collected": "2026-12-11T05:59+09:00"
-    },
-    {
-      "id": "pp-b7ac730753",
-      "source": "뽐뿌",
-      "title": "[그리팅몰] 26년 햅쌀 한토래 고시히카리, 양평 추청쌀 특등급, 수향미(32,130원 외/무료)",
-      "shop": "그리팅몰",
-      "price": "32,130원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755669",
-      "published": "2026-12-11T01:08+09:00",
-      "collected": "2026-12-11T05:59+09:00"
-    },
-    {
-      "id": "pp-cda96f4663",
-      "source": "뽐뿌",
-      "title": "[에픽게임즈] Skull and Bones Deluxe Edition (무료/무료)",
-      "shop": "에픽게임즈",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755668",
-      "published": "2026-12-11T00:59+09:00",
-      "collected": "2026-12-11T05:59+09:00"
-    },
-    {
-      "id": "pp-bb16575e37",
-      "source": "뽐뿌",
-      "title": "[옥션] 오레오 100g 12개 골라담기 (11,460원/무배)",
-      "shop": "옥션",
-      "price": "11,460원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755667",
-      "published": "2026-12-11T00:49+09:00",
-      "collected": "2026-12-11T05:59+09:00"
-    },
-    {
-      "id": "pp-98a1934416",
-      "source": "뽐뿌",
-      "title": "[지마켓] 키즈 멀티비타민 꾸미 어린이 비타민 영양제 2박스 + 증정 (22,570원/무료)",
-      "shop": "지마켓",
-      "price": "22,570원",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=755666",
-      "published": "2026-12-11T00:32+09:00",
       "collected": "2026-12-11T05:59+09:00"
     },
     {
