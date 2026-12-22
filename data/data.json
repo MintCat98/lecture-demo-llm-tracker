@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:59+09:00",
+  "updated": "2026-12-23T02:29+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,7 +7,12 @@
     "COS 할인",
     "COS -gomu"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
     {
       "id": "pp-22deef8750",
