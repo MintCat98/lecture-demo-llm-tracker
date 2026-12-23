@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:42+09:00",
+  "updated": "2026-12-24T06:37+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,12 +7,7 @@
     "COS 할인",
     "COS -gomu"
   ],
-  "errors": [
-    {
-      "source": "뉴스: COS -gomu",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "items": [
     {
       "id": "pp-281c5bc429",
