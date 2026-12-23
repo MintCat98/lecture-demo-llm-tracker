@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:21+09:00",
+  "updated": "2026-12-23T11:38+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,8 +7,37 @@
     "COS 할인",
     "COS -gomu"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-4df6883e59",
+      "source": "뉴스",
+      "title": "내무부, 운영 기술 사이버 보안 위험 겨냥한 해양 규정 개정안 제시 - 뉴스 및 통계",
+      "shop": "IndexBox",
+      "price": "",
+      "category": "COS -gomu",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa1FmbnV3UjlkZWN0MV9leWEtWGFhRXlnUDdseVd6TUlhZXVDaS05cnRhQkFlZFZKcUNVUW5XYlZfWE5IMXJUcTllV2FhUnhXcjduNm5QVlRIOGlOVkNhc1dRclRmem9wajdRSlFicXZlcy14Mm9JSDRadjJOOVdEa2NhLTk3NDE2ZlZJZXNLWVVnVm9mdlFVb3laNC0xb09lY1RQbWtiYTdqeGc2RTFSQWs4NA?oc=5",
+      "published": "2026-12-23T08:22+09:00",
+      "collected": "2026-12-23T11:38+09:00"
+    },
+    {
+      "id": "gn-11a7344c49",
+      "source": "뉴스",
+      "title": "닌텐도 스위치 2·스위치 연말연시 파격 세일···게임 최대 90% 할인",
+      "shop": "캠페인 인사이트",
+      "price": "",
+      "category": "닌텐도 스위치 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FZjFxLU11SUczUGQyZkJ4VjI4RGF5NWNQZUExaHBIUVdra085LU9SRlE2VU85VjJJSTRQT2VjSnYzZXRwVjNJTUIxbm5HQjlsNm1YVWNQckNGazZHNDc1c2ctU2wtclY1OXRaRlVQY05GenlH?oc=5",
+      "published": "2026-12-23T08:00+09:00",
+      "collected": "2026-12-23T11:38+09:00"
+    },
     {
       "id": "pp-eed6ff5459",
       "source": "뽐뿌",
