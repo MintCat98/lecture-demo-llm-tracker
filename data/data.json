@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:37+09:00",
+  "updated": "2026-12-24T10:58+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,7 +7,12 @@
     "COS 할인",
     "COS -gomu"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
     {
       "id": "pp-281c5bc429",
@@ -368,6 +373,18 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758543",
       "published": "2026-12-23T17:15+09:00",
       "collected": "2026-12-23T18:11+09:00"
+    },
+    {
+      "id": "gn-3bb865c1ef",
+      "source": "뉴스",
+      "title": "최대 90%, 용과 같이·페르소나 등 세가 겨울 할인 시작",
+      "shop": "게임메카",
+      "price": "",
+      "category": "닌텐도 스위치 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56MmI1dW9la1lsNGJCR1hCMkN1Q0F4WGlLMFF0YVZfdmhxdjQ4M0hRaXlycWZ6dHBQV3RFSVBOUHNsTnU2ZDkzS1BXS05iMTIxdkszSGFDWXnSAVtBVV95cUxNNi1TTldpeTZKZ2hONkN6M0tRUUhrbkFVRGNvQUtIcWNVOUx0R1ZsYzRteUhiVDdWeFdFLTk3UmdIYUk2VWk5LVJLaC1LWDZTWDFQWHNuQmtsWTNr?oc=5",
+      "published": "2026-12-23T16:42+09:00",
+      "collected": "2026-12-24T10:58+09:00"
     },
     {
       "id": "gn-eefc864c91",
