@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:57+09:00",
+  "updated": "2026-12-25T06:14+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -9,6 +9,30 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "pp-88b715be5e",
+      "source": "뽐뿌",
+      "title": "네이버] 컬쳐랜드상품권(모바일문화상품권) 5만원 (46,500원/무료)",
+      "shop": "",
+      "price": "46,500원",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758841",
+      "published": "2026-12-25T02:25+09:00",
+      "collected": "2026-12-25T06:14+09:00"
+    },
+    {
+      "id": "pp-5741ec0599",
+      "source": "뽐뿌",
+      "title": "[에픽게임즈] Sea of Stars: Sunset Edition (무료/무료)",
+      "shop": "에픽게임즈",
+      "price": "",
+      "category": "",
+      "summary": "",
+      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758840",
+      "published": "2026-12-25T01:00+09:00",
+      "collected": "2026-12-25T06:14+09:00"
+    },
     {
       "id": "pp-88251c0d44",
       "source": "뽐뿌",
@@ -3704,30 +3728,6 @@
       "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757341",
       "published": "2026-12-18T06:43+09:00",
       "collected": "2026-12-18T08:55+09:00"
-    },
-    {
-      "id": "pp-404c0561ba",
-      "source": "뽐뿌",
-      "title": "[스팀] Train Simulator Classic DLC 외 (무료/무료)",
-      "shop": "스팀",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757340",
-      "published": "2026-12-18T04:33+09:00",
-      "collected": "2026-12-18T05:43+09:00"
-    },
-    {
-      "id": "pp-b916cbd590",
-      "source": "뽐뿌",
-      "title": "[에픽게임즈] My Time at Sandrock (무료/무료)",
-      "shop": "에픽게임즈",
-      "price": "",
-      "category": "",
-      "summary": "",
-      "link": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757339",
-      "published": "2026-12-18T01:00+09:00",
-      "collected": "2026-12-18T01:26+09:00"
     },
     {
       "id": "gn-fbfdbd9689",
