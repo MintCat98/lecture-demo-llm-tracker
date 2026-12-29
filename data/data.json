@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:58+09:00",
+  "updated": "2026-12-30T07:07+09:00",
   "note": "",
   "queries": [
     "닌텐도 스위치 할인",
@@ -7,8 +7,25 @@
     "COS 할인",
     "COS -gomu"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "뽐뿌",
+      "message": "no element found: line 1, column 0"
+    }
+  ],
   "items": [
+    {
+      "id": "gn-5efca68b63",
+      "source": "뉴스",
+      "title": "'페르소나'부터 '용과 같이'까지… 세가 윈터 세일 주요 할인 혜택은?",
+      "shop": "금강일보",
+      "price": "",
+      "category": "닌텐도 스위치 할인",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wazR1N05HQ1B5R085NFBxazh2M3hCUzZRMkNuMzhuc2RLcmVQeW5ybzI0ZmtpTnBWYWNxYTJlU0NtSHNRMlpJbEM1RGlYUk1XYnpGcVdscHpmWFhOYlRBVUhZYnFMZGd5?oc=5",
+      "published": "2026-12-30T03:05+09:00",
+      "collected": "2026-12-30T07:07+09:00"
+    },
     {
       "id": "pp-694fd9b0f7",
       "source": "뽐뿌",
